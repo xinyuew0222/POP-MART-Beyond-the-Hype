@@ -1,0 +1,3108 @@
+{
+ "files": {
+  "SRC-01": "969f692851db812b76da12d8f06cc8902db3060c256b29197da9a22c824beb20",
+  "SRC-02": "113a569cdaac64d528ccd5d78b5da00d7d4d2aeeff3eb95cb8bb926f26b099ce",
+  "SRC-03": "01851445d285cd53606f7f6d329c3e6c1475d272f0a9abb8c5aed459cd21a14d",
+  "SRC-04": "9b89a4686ffb5fe838abd5ae8df9e7683b1de2019480e112420e49154fcfde19",
+  "SRC-05": "5e3552e3a46c7ca5998e822692dded7c8d97bccfd28406aad5f68be4887bdd87",
+  "SRC-06": "47095a39c6425b11e5aaa091f456e178498d20a77d4ff6a969e351e4f5dfaaf7",
+  "SRC-07": "4d3a04bfaefb0173cd9e1639e8e8d6df3fdf789c261202e28c2cc0c29a01d65e",
+  "SRC-08": "92234424087f455a786558f9a9c6c900573392160a63f4720371b07ee3197490",
+  "SRC-09": "3dfd53d74d23aab4045a5c2fa2f59a4647f9472b0d6465774ba77a7970b01c81",
+  "SRC-10": "01b68f6b1c14e53d235bf8cb476d87db1345f00eeeabc10533c820ae00894d44"
+ },
+ "register": [
+  [
+   "SRC-01",
+   "POP MART (09992.HK)",
+   "Annual Results Announcement (FY2022, incl. FY2021)",
+   "FY2021–FY2022",
+   "2023-03-29",
+   "Annual results. Audited accounts, non-IFRS and operating metrics separate.",
+   "RMB'000",
+   "P&L 2, balance sheet 4–5, regions 18, IP 22, adjusted profit 25, days 26",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0329/2023032900311.pdf",
+   "02_Sources/Annual_Reports/POPMART_2022_Annual_Results_Announcement.pdf",
+   "Legacy IP basis (Proprietary / Exclusive / Non-exclusive) & Legacy 2-region basis"
+  ],
+  [
+   "SRC-02",
+   "POP MART (09992.HK)",
+   "Annual Report 2022 (Full Audited)",
+   "FY2021–FY2022",
+   "2023-04-21",
+   "Audited",
+   "RMB'000",
+   "Cash flows 186 (printed 185)",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0421/2023042100897.pdf",
+   "02_Sources/Annual_Reports/POPMART_2022_Annual_Report.pdf",
+   "Primary source for FY2021–FY2022 OCF and CapEx"
+  ],
+  [
+   "SRC-03",
+   "POP MART (09992.HK)",
+   "Annual Results Announcement (FY2024, incl. FY2023)",
+   "FY2023–FY2024",
+   "2025-03-26",
+   "Annual results. Audited accounts, non-IFRS and operating metrics separate.",
+   "RMB'000",
+   "P&L 2, balance sheet 4–5, regions 25, IP 30, adjusted profit and days 34–35",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0326/2025032600227.pdf",
+   "02_Sources/Annual_Reports/POPMART_2024_Annual_Results_Announcement.pdf",
+   "New IP basis (Artist IPs vs Licensed IPs); Legacy 2-region basis (Mainland China vs HKMT & Overseas)"
+  ],
+  [
+   "SRC-04",
+   "POP MART (09992.HK)",
+   "Annual Report 2024 (Full Audited)",
+   "FY2023–FY2024",
+   "2025-04-23",
+   "Audited",
+   "RMB'000",
+   "Cash flows 196–197 (printed 195–196)",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0423/2025042300687.pdf",
+   "02_Sources/Annual_Reports/POPMART_2024_Annual_Report.pdf",
+   "Primary source for FY2023–FY2024 OCF and CapEx"
+  ],
+  [
+   "SRC-05",
+   "POP MART (09992.HK)",
+   "Annual Results Announcement (FY2025, incl. FY2024)",
+   "FY2024–FY2025",
+   "2026-03-25",
+   "Annual results. Audited accounts, non-IFRS and operating metrics separate.",
+   "RMB'000",
+   "P&L 2, balance sheet 4–5, regions and stores 28–32, IP 33, adjusted profit 37, days 38–39",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0325/2026032500285.pdf",
+   "02_Sources/Annual_Reports/POPMART_2025_Annual_Results_Announcement.pdf",
+   "New 4-region basis (The PRC incl. HKMT, Asia Pacific, Americas, Europe & other regions); FY2024 restated"
+  ],
+  [
+   "SRC-06",
+   "POP MART (09992.HK)",
+   "Annual Report 2025 (Full Audited)",
+   "FY2024–FY2025",
+   "2026-04-21",
+   "Audited",
+   "RMB'000",
+   "Cash flows 226 (printed 225)",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0421/2026042100394.pdf",
+   "02_Sources/Annual_Reports/POPMART_2025_Annual_Report.pdf",
+   "Primary source for FY2024–FY2025 OCF and CapEx"
+  ],
+  [
+   "SRC-07",
+   "POP MART (09992.HK)",
+   "Interim Results Announcement (2026 H1, incl. 2025 H1)",
+   "2025 H1 & 2026 H1",
+   "2026-08-20",
+   "Unaudited",
+   "RMB'000",
+   "P&L 2, balance sheet 4–5, regions and stores 25–29, IP 30, adjusted profit 34, days 35, capex 36",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0820/2026082000353.pdf",
+   "02_Sources/Interim_Reports/POPMART_2026_Interim_Results_Announcement.pdf",
+   "Use SRC-10 for operating cash flow. Compare inventory days with SRC-09."
+  ],
+  [
+   "SRC-08",
+   "POP MART (09992.HK)",
+   "Latest Business Update for 2026 Q3",
+   "2026 Q3 vs 2025 Q3",
+   "2026-10-27",
+   "Unaudited (Ranges)",
+   "YoY % Range",
+   "Group, regions and PRC channels 1",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1027/2026102700268.pdf",
+   "02_Sources/Quarterly_Updates/POPMART_2026_Q3_Business_Update.pdf",
+   "Voluntary update; unaudited YoY % ranges only; no IP-level breakdown disclosed"
+  ],
+  [
+   "SRC-09",
+   "POP MART (09992.HK)",
+   "Interim Report 2025",
+   "2025 H1",
+   "2025-09-25",
+   "Unaudited",
+   "RMB’000",
+   "IP 24, turnover 30, balance sheet 56–57, cash flows 60 (printed 23, 29, 55–56, 59)",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0925/2025092500443.pdf",
+   "02_Sources/Interim_Reports/POPMART_2025_Interim_Report.pdf",
+   "FY2024 payables comparator of 74 days conflicts with 61 in both annual releases. Use 61 for FY2024."
+  ],
+  [
+   "SRC-10",
+   "POP MART (09992.HK)",
+   "Interim Report 2026",
+   "2026 H1",
+   "2026-09-24",
+   "Unaudited",
+   "RMB’000",
+   "Cash flows 70 (printed 69), both half years",
+   "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092400544.pdf",
+   "02_Sources/Interim_Reports/POPMART_2026_Interim_Report.pdf",
+   "Exact cash flow amounts supersede rounded MD&A."
+  ]
+ ],
+ "cells": {
+  "02_Raw_Financials!B6": [
+   4490651,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C6": [
+   4617324,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D6": [
+   6301002,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E6": [
+   13037749,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F6": [
+   37120052,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G6": [
+   13876276,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H6": [
+   17172921,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B7": [
+   -1732027,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C7": [
+   -1962781,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D7": [
+   -2436931,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E7": [
+   -4329984,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F7": [
+   -10355136,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G7": [
+   -4115212,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H7": [
+   -5207181,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B8": [
+   2758624,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C8": [
+   2654543,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D8": [
+   3864071,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E8": [
+   8707765,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F8": [
+   26764916,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G8": [
+   9761064,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H8": [
+   11965740,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B9": [
+   -1106078,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C9": [
+   -1470753,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D9": [
+   -2004706,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E9": [
+   -3650464,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F9": [
+   -8082433,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G9": [
+   -3192590,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H9": [
+   -3931123,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B10": [
+   -557509,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C10": [
+   -686280,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D10": [
+   -707300,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E10": [
+   -947093,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F10": [
+   -1770114,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G10": [
+   -770405,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H10": [
+   -926526,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B11": [
+   -1435,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C11": [
+   -4500,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D11": [
+   -745,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E11": [
+   -3446,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F11": [
+   -11805,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G11": [
+   -746,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H11": [
+   2651,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B12": [
+   54425,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C12": [
+   45572,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D12": [
+   74900,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E12": [
+   84288,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F12": [
+   149921,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G12": [
+   67232,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H12": [
+   302837,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B13": [
+   1785,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C13": [
+   44798,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D13": [
+   4426,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E13": [
+   -36778,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F13": [
+   -160011,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G13": [
+   179186,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H13": [
+   -688833,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B14": [
+   1149812,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C14": [
+   583380,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D14": [
+   1230646,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E14": [
+   4154272,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F14": [
+   16890474,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G14": [
+   6043741,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H14": [
+   6724746,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B15": [
+   7363,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C15": [
+   29103,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D15": [
+   151880,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E15": [
+   163352,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F15": [
+   76495,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G15": [
+   65506,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H15": [
+   11479,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B16": [
+   14016,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C16": [
+   27046,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D16": [
+   33229,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E16": [
+   48188,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F16": [
+   69653,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G16": [
+   47625,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H16": [
+   30633,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B17": [
+   1171191,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C17": [
+   639529,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D17": [
+   1415755,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E17": [
+   4365812,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F17": [
+   17036622,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G17": [
+   6156872,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H17": [
+   6766858,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B18": [
+   -316624,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C18": [
+   -163728,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D18": [
+   -326984,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E18": [
+   -1057467,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F18": [
+   -4024580,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G18": [
+   -1475159,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H18": [
+   -1666548,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B19": [
+   854567,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C19": [
+   475801,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D19": [
+   1088771,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E19": [
+   3308345,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F19": [
+   13012042,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G19": [
+   4681713,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H19": [
+   5100310,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B20": [
+   854339,
+   1,
+   2
+  ],
+  "02_Raw_Financials!C20": [
+   475660,
+   1,
+   2
+  ],
+  "02_Raw_Financials!D20": [
+   1082344,
+   3,
+   2
+  ],
+  "02_Raw_Financials!E20": [
+   3125473,
+   3,
+   2
+  ],
+  "02_Raw_Financials!F20": [
+   12775689,
+   5,
+   2
+  ],
+  "02_Raw_Financials!G20": [
+   4574368,
+   7,
+   2
+  ],
+  "02_Raw_Financials!H20": [
+   5038384,
+   7,
+   2
+  ],
+  "02_Raw_Financials!B21": [
+   147068,
+   1,
+   25
+  ],
+  "02_Raw_Financials!C21": [
+   97739,
+   1,
+   25
+  ],
+  "02_Raw_Financials!D21": [
+   101748,
+   3,
+   34
+  ],
+  "02_Raw_Financials!E21": [
+   94817,
+   3,
+   34
+  ],
+  "02_Raw_Financials!F21": [
+   71604,
+   5,
+   37
+  ],
+  "02_Raw_Financials!G21": [
+   27917,
+   7,
+   34
+  ],
+  "02_Raw_Financials!H21": [
+   55467,
+   7,
+   34
+  ],
+  "02_Raw_Financials!B22": [
+   1001635,
+   1,
+   25
+  ],
+  "02_Raw_Financials!C22": [
+   573540,
+   1,
+   25
+  ],
+  "02_Raw_Financials!D22": [
+   1190519,
+   3,
+   34
+  ],
+  "02_Raw_Financials!E22": [
+   3403162,
+   3,
+   34
+  ],
+  "02_Raw_Financials!F22": [
+   13083646,
+   5,
+   37
+  ],
+  "02_Raw_Financials!G22": [
+   4709630,
+   7,
+   34
+  ],
+  "02_Raw_Financials!H22": [
+   5155777,
+   7,
+   34
+  ],
+  "02_Raw_Financials!B24": [
+   5264710,
+   1,
+   4
+  ],
+  "02_Raw_Financials!C24": [
+   685314,
+   1,
+   4
+  ],
+  "02_Raw_Financials!D24": [
+   2077927,
+   3,
+   4
+  ],
+  "02_Raw_Financials!E24": [
+   6109017,
+   3,
+   4
+  ],
+  "02_Raw_Financials!F24": [
+   13775087,
+   5,
+   4
+  ],
+  "02_Raw_Financials!G24": [
+   11922694,
+   9,
+   56
+  ],
+  "02_Raw_Financials!H24": [
+   12442065,
+   7,
+   4
+  ],
+  "02_Raw_Financials!B25": [
+   0,
+   1,
+   4
+  ],
+  "02_Raw_Financials!C25": [
+   4356220,
+   1,
+   4
+  ],
+  "02_Raw_Financials!D25": [
+   3885362,
+   3,
+   4
+  ],
+  "02_Raw_Financials!E25": [
+   3511143,
+   3,
+   4
+  ],
+  "02_Raw_Financials!F25": [
+   3449922,
+   5,
+   4
+  ],
+  "02_Raw_Financials!G25": [
+   1843017,
+   9,
+   56
+  ],
+  "02_Raw_Financials!H25": [
+   1520187,
+   7,
+   4
+  ],
+  "02_Raw_Financials!B26": [
+   171334,
+   1,
+   4
+  ],
+  "02_Raw_Financials!C26": [
+   194369,
+   1,
+   4
+  ],
+  "02_Raw_Financials!D26": [
+   321337,
+   3,
+   4
+  ],
+  "02_Raw_Financials!E26": [
+   477723,
+   3,
+   4
+  ],
+  "02_Raw_Financials!F26": [
+   921240,
+   5,
+   4
+  ],
+  "02_Raw_Financials!G26": [
+   971579,
+   9,
+   56
+  ],
+  "02_Raw_Financials!H26": [
+   627306,
+   7,
+   4
+  ],
+  "02_Raw_Financials!B27": [
+   788829,
+   1,
+   4
+  ],
+  "02_Raw_Financials!C27": [
+   866985,
+   1,
+   4
+  ],
+  "02_Raw_Financials!D27": [
+   904708,
+   3,
+   4
+  ],
+  "02_Raw_Financials!E27": [
+   1524521,
+   3,
+   4
+  ],
+  "02_Raw_Financials!F27": [
+   5472839,
+   5,
+   4
+  ],
+  "02_Raw_Financials!G27": [
+   2273691,
+   9,
+   56
+  ],
+  "02_Raw_Financials!H27": [
+   6101530,
+   7,
+   4
+  ],
+  "02_Raw_Financials!B28": [
+   6757289,
+   1,
+   4
+  ],
+  "02_Raw_Financials!C28": [
+   6615535,
+   1,
+   4
+  ],
+  "02_Raw_Financials!D28": [
+   7683469,
+   3,
+   4
+  ],
+  "02_Raw_Financials!E28": [
+   12236081,
+   3,
+   4
+  ],
+  "02_Raw_Financials!F28": [
+   24914643,
+   5,
+   4
+  ],
+  "02_Raw_Financials!G28": [
+   17850582,
+   9,
+   56
+  ],
+  "02_Raw_Financials!H28": [
+   22092339,
+   7,
+   4
+  ],
+  "02_Raw_Financials!B29": [
+   609517,
+   1,
+   4
+  ],
+  "02_Raw_Financials!C29": [
+   701627,
+   1,
+   4
+  ],
+  "02_Raw_Financials!D29": [
+   726053,
+   3,
+   4
+  ],
+  "02_Raw_Financials!E29": [
+   927558,
+   3,
+   4
+  ],
+  "02_Raw_Financials!F29": [
+   2791171,
+   5,
+   4
+  ],
+  "02_Raw_Financials!G29": [
+   1366773,
+   9,
+   56
+  ],
+  "02_Raw_Financials!H29": [
+   3602656,
+   7,
+   4
+  ],
+  "02_Raw_Financials!B30": [
+   1566337,
+   1,
+   4
+  ],
+  "02_Raw_Financials!C30": [
+   1964527,
+   1,
+   4
+  ],
+  "02_Raw_Financials!D30": [
+   2285394,
+   3,
+   4
+  ],
+  "02_Raw_Financials!E30": [
+   2634591,
+   3,
+   4
+  ],
+  "02_Raw_Financials!F30": [
+   7186711,
+   5,
+   4
+  ],
+  "02_Raw_Financials!G30": [
+   3506097,
+   9,
+   56
+  ],
+  "02_Raw_Financials!H30": [
+   8935797,
+   7,
+   4
+  ],
+  "02_Raw_Financials!B31": [
+   8323626,
+   1,
+   4
+  ],
+  "02_Raw_Financials!C31": [
+   8580062,
+   1,
+   4
+  ],
+  "02_Raw_Financials!D31": [
+   9968863,
+   3,
+   4
+  ],
+  "02_Raw_Financials!E31": [
+   14870672,
+   3,
+   4
+  ],
+  "02_Raw_Financials!F31": [
+   32101354,
+   5,
+   4
+  ],
+  "02_Raw_Financials!G31": [
+   21356679,
+   9,
+   56
+  ],
+  "02_Raw_Financials!H31": [
+   31028136,
+   7,
+   4
+  ],
+  "02_Raw_Financials!B32": [
+   266098,
+   1,
+   5
+  ],
+  "02_Raw_Financials!C32": [
+   259006,
+   1,
+   5
+  ],
+  "02_Raw_Financials!D32": [
+   444944,
+   3,
+   5
+  ],
+  "02_Raw_Financials!E32": [
+   1010109,
+   3,
+   5
+  ],
+  "02_Raw_Financials!F32": [
+   1858216,
+   5,
+   5
+  ],
+  "02_Raw_Financials!G32": [
+   1627664,
+   9,
+   57
+  ],
+  "02_Raw_Financials!H32": [
+   905150,
+   7,
+   5
+  ],
+  "02_Raw_Financials!B33": [
+   256909,
+   1,
+   5
+  ],
+  "02_Raw_Financials!C33": [
+   293567,
+   1,
+   5
+  ],
+  "02_Raw_Financials!D33": [
+   351799,
+   3,
+   5
+  ],
+  "02_Raw_Financials!E33": [
+   363092,
+   3,
+   5
+  ],
+  "02_Raw_Financials!F33": [
+   586274,
+   5,
+   5
+  ],
+  "02_Raw_Financials!G33": [
+   414939,
+   9,
+   57
+  ],
+  "02_Raw_Financials!H33": [
+   665736,
+   7,
+   5
+  ],
+  "02_Raw_Financials!B34": [
+   1092706,
+   1,
+   5
+  ],
+  "02_Raw_Financials!C34": [
+   1130747,
+   1,
+   5
+  ],
+  "02_Raw_Financials!D34": [
+   1733301,
+   3,
+   5
+  ],
+  "02_Raw_Financials!E34": [
+   3370028,
+   3,
+   5
+  ],
+  "02_Raw_Financials!F34": [
+   7168161,
+   5,
+   5
+  ],
+  "02_Raw_Financials!G34": [
+   5923198,
+   9,
+   57
+  ],
+  "02_Raw_Financials!H34": [
+   4672550,
+   7,
+   5
+  ],
+  "02_Raw_Financials!B35": [
+   364543,
+   1,
+   5
+  ],
+  "02_Raw_Financials!C35": [
+   447564,
+   1,
+   5
+  ],
+  "02_Raw_Financials!D35": [
+   425954,
+   3,
+   5
+  ],
+  "02_Raw_Financials!E35": [
+   601469,
+   3,
+   5
+  ],
+  "02_Raw_Financials!F35": [
+   2275301,
+   5,
+   5
+  ],
+  "02_Raw_Financials!G35": [
+   996260,
+   9,
+   57
+  ],
+  "02_Raw_Financials!H35": [
+   3061836,
+   7,
+   5
+  ],
+  "02_Raw_Financials!B36": [
+   410914,
+   1,
+   5
+  ],
+  "02_Raw_Financials!C36": [
+   483990,
+   1,
+   5
+  ],
+  "02_Raw_Financials!D36": [
+   455180,
+   3,
+   5
+  ],
+  "02_Raw_Financials!E36": [
+   616005,
+   3,
+   5
+  ],
+  "02_Raw_Financials!F36": [
+   2280826,
+   5,
+   5
+  ],
+  "02_Raw_Financials!G36": [
+   1003907,
+   9,
+   57
+  ],
+  "02_Raw_Financials!H36": [
+   3067111,
+   7,
+   5
+  ],
+  "02_Raw_Financials!B37": [
+   1503620,
+   1,
+   5
+  ],
+  "02_Raw_Financials!C37": [
+   1614737,
+   1,
+   5
+  ],
+  "02_Raw_Financials!D37": [
+   2188481,
+   3,
+   5
+  ],
+  "02_Raw_Financials!E37": [
+   3986033,
+   3,
+   5
+  ],
+  "02_Raw_Financials!F37": [
+   9448987,
+   5,
+   5
+  ],
+  "02_Raw_Financials!G37": [
+   6927105,
+   9,
+   57
+  ],
+  "02_Raw_Financials!H37": [
+   7739661,
+   7,
+   5
+  ],
+  "02_Raw_Financials!B38": [
+   6820006,
+   1,
+   5
+  ],
+  "02_Raw_Financials!C38": [
+   6965325,
+   1,
+   5
+  ],
+  "02_Raw_Financials!D38": [
+   7780382,
+   3,
+   5
+  ],
+  "02_Raw_Financials!E38": [
+   10884639,
+   3,
+   5
+  ],
+  "02_Raw_Financials!F38": [
+   22652367,
+   5,
+   5
+  ],
+  "02_Raw_Financials!G38": [
+   14429574,
+   9,
+   56
+  ],
+  "02_Raw_Financials!H38": [
+   23288475,
+   7,
+   5
+  ],
+  "02_Raw_Financials!B40": [
+   779097,
+   2,
+   186
+  ],
+  "02_Raw_Financials!C40": [
+   891022,
+   2,
+   186
+  ],
+  "02_Raw_Financials!D40": [
+   1990596,
+   4,
+   196
+  ],
+  "02_Raw_Financials!E40": [
+   4954220,
+   4,
+   196
+  ],
+  "02_Raw_Financials!F40": [
+   10865152,
+   6,
+   226
+  ],
+  "02_Raw_Financials!G40": [
+   5977473,
+   10,
+   70
+  ],
+  "02_Raw_Financials!H40": [
+   3637324,
+   10,
+   70
+  ],
+  "02_Raw_Financials!B41": [
+   -287502,
+   2,
+   186
+  ],
+  "02_Raw_Financials!C41": [
+   -266132,
+   2,
+   186
+  ],
+  "02_Raw_Financials!D41": [
+   -324179,
+   4,
+   196
+  ],
+  "02_Raw_Financials!E41": [
+   -372668,
+   4,
+   196
+  ],
+  "02_Raw_Financials!F41": [
+   -985250,
+   6,
+   226
+  ],
+  "02_Raw_Financials!G41": [
+   -353623,
+   10,
+   70
+  ],
+  "02_Raw_Financials!H41": [
+   -673560,
+   10,
+   70
+  ],
+  "02_Raw_Financials!B42": [
+   -46246,
+   2,
+   186
+  ],
+  "02_Raw_Financials!C42": [
+   -81491,
+   2,
+   186
+  ],
+  "02_Raw_Financials!D42": [
+   -68287,
+   4,
+   196
+  ],
+  "02_Raw_Financials!E42": [
+   -144022,
+   4,
+   196
+  ],
+  "02_Raw_Financials!F42": [
+   -186287,
+   6,
+   226
+  ],
+  "02_Raw_Financials!G42": [
+   -20900,
+   10,
+   70
+  ],
+  "02_Raw_Financials!H42": [
+   -50579,
+   10,
+   70
+  ],
+  "02_Raw_Financials!B43": [
+   128,
+   1,
+   26
+  ],
+  "02_Raw_Financials!C43": [
+   156,
+   1,
+   26
+  ],
+  "02_Raw_Financials!D43": [
+   133,
+   3,
+   34
+  ],
+  "02_Raw_Financials!E43": [
+   102,
+   3,
+   34
+  ],
+  "02_Raw_Financials!F43": [
+   123,
+   5,
+   38
+  ],
+  "02_Raw_Financials!G43": [
+   83,
+   9,
+   30
+  ],
+  "02_Raw_Financials!H43": [
+   201,
+   7,
+   35
+  ],
+  "02_Raw_Financials!B44": [
+   10,
+   1,
+   26
+  ],
+  "02_Raw_Financials!C44": [
+   15,
+   1,
+   26
+  ],
+  "02_Raw_Financials!D44": [
+   15,
+   3,
+   34
+  ],
+  "02_Raw_Financials!E44": [
+   11,
+   3,
+   34
+  ],
+  "02_Raw_Financials!F44": [
+   7,
+   5,
+   38
+  ],
+  "02_Raw_Financials!G44": [
+   10,
+   9,
+   30
+  ],
+  "02_Raw_Financials!H44": [
+   8,
+   7,
+   35
+  ],
+  "02_Raw_Financials!B45": [
+   40,
+   1,
+   26
+  ],
+  "02_Raw_Financials!C45": [
+   49,
+   1,
+   26
+  ],
+  "02_Raw_Financials!D45": [
+   53,
+   3,
+   35
+  ],
+  "02_Raw_Financials!E45": [
+   61,
+   3,
+   35
+  ],
+  "02_Raw_Financials!F45": [
+   51,
+   5,
+   39
+  ],
+  "02_Raw_Financials!G45": [
+   73,
+   9,
+   30
+  ],
+  "02_Raw_Financials!H45": [
+   48,
+   7,
+   35
+  ],
+  "02_Raw_Financials!G48": [
+   6975420,
+   10,
+   70
+  ],
+  "02_Raw_Financials!H48": [
+   6764282,
+   10,
+   70
+  ],
+  "02_Raw_Financials!G49": [
+   191679,
+   10,
+   70
+  ],
+  "02_Raw_Financials!H49": [
+   92716,
+   10,
+   70
+  ],
+  "02_Raw_Financials!G50": [
+   -1189626,
+   10,
+   70
+  ],
+  "02_Raw_Financials!H50": [
+   -3219674,
+   10,
+   70
+  ],
+  "03_Raw_IP!B6": [
+   304431,
+   1,
+   22
+  ],
+  "03_Raw_IP!C6": [
+   263002,
+   1,
+   22
+  ],
+  "03_Raw_IP!D6": [
+   367871,
+   3,
+   30
+  ],
+  "03_Raw_IP!E6": [
+   3040664,
+   3,
+   30
+  ],
+  "03_Raw_IP!F6": [
+   14161064,
+   5,
+   33
+  ],
+  "03_Raw_IP!G6": [
+   4814017,
+   7,
+   30
+  ],
+  "03_Raw_IP!H6": [
+   4454361,
+   7,
+   30
+  ],
+  "03_Raw_IP!B7": [
+   705098,
+   1,
+   22
+  ],
+  "03_Raw_IP!C7": [
+   802155,
+   1,
+   22
+  ],
+  "03_Raw_IP!D7": [
+   1020305,
+   3,
+   30
+  ],
+  "03_Raw_IP!E7": [
+   2093172,
+   3,
+   30
+  ],
+  "03_Raw_IP!F7": [
+   2897084,
+   5,
+   33
+  ],
+  "03_Raw_IP!G7": [
+   1357248,
+   7,
+   30
+  ],
+  "03_Raw_IP!H7": [
+   900631,
+   7,
+   30
+  ],
+  "03_Raw_IP!B8": [
+   595256,
+   1,
+   22
+  ],
+  "03_Raw_IP!C8": [
+   851611,
+   1,
+   22
+  ],
+  "03_Raw_IP!D8": [
+   1024788,
+   3,
+   30
+  ],
+  "03_Raw_IP!E8": [
+   1308262,
+   3,
+   30
+  ],
+  "03_Raw_IP!F8": [
+   3539542,
+   5,
+   33
+  ],
+  "03_Raw_IP!G8": [
+   1220504,
+   7,
+   30
+  ],
+  "03_Raw_IP!H8": [
+   1551211,
+   7,
+   30
+  ],
+  "03_Raw_IP!B9": [
+   566735,
+   1,
+   22
+  ],
+  "03_Raw_IP!C9": [
+   577948,
+   1,
+   22
+  ],
+  "03_Raw_IP!D9": [
+   737666,
+   3,
+   30
+  ],
+  "03_Raw_IP!E9": [
+   909561,
+   3,
+   30
+  ],
+  "03_Raw_IP!F9": [
+   2776695,
+   5,
+   33
+  ],
+  "03_Raw_IP!G9": [
+   1105135,
+   7,
+   30
+  ],
+  "03_Raw_IP!H9": [
+   1619217,
+   7,
+   30
+  ],
+  "03_Raw_IP!D10": [
+   71149,
+   3,
+   30
+  ],
+  "03_Raw_IP!E10": [
+   1164885,
+   3,
+   30
+  ],
+  "03_Raw_IP!F10": [
+   2929006,
+   5,
+   33
+  ],
+  "03_Raw_IP!G10": [
+   1218170,
+   7,
+   30
+  ],
+  "03_Raw_IP!H10": [
+   1632570,
+   7,
+   30
+  ],
+  "03_Raw_IP!B11": [
+   52253,
+   1,
+   22
+  ],
+  "03_Raw_IP!C11": [
+   140768,
+   1,
+   22
+  ],
+  "03_Raw_IP!D11": [
+   351201,
+   3,
+   30
+  ],
+  "03_Raw_IP!E11": [
+   726525,
+   3,
+   30
+  ],
+  "03_Raw_IP!F11": [
+   1735235,
+   5,
+   33
+  ],
+  "03_Raw_IP!G11": [
+   728420,
+   7,
+   30
+  ],
+  "03_Raw_IP!H11": [
+   1008855,
+   7,
+   30
+  ],
+  "03_Raw_IP!E12": [
+   120788,
+   5,
+   33
+  ],
+  "03_Raw_IP!F12": [
+   2055580,
+   5,
+   33
+  ],
+  "03_Raw_IP!G12": [
+   389363,
+   7,
+   30
+  ],
+  "03_Raw_IP!H12": [
+   2649969,
+   7,
+   30
+  ],
+  "03_Raw_IP!D13": [
+   151758,
+   3,
+   30
+  ],
+  "03_Raw_IP!E13": [
+   224288,
+   3,
+   30
+  ],
+  "03_Raw_IP!F13": [
+   848021,
+   5,
+   33
+  ],
+  "03_Raw_IP!G13": [
+   332122,
+   9,
+   24
+  ],
+  "03_Raw_IP!D14": [
+   99777,
+   3,
+   30
+  ],
+  "03_Raw_IP!E14": [
+   244519,
+   3,
+   30
+  ],
+  "03_Raw_IP!G14": [
+   211256,
+   7,
+   30
+  ],
+  "03_Raw_IP!H14": [
+   298341,
+   7,
+   30
+  ],
+  "03_Raw_IP!B15": [
+   161526,
+   1,
+   22
+  ],
+  "03_Raw_IP!C15": [
+   147940,
+   1,
+   22
+  ],
+  "03_Raw_IP!B16": [
+   182245,
+   1,
+   22
+  ],
+  "03_Raw_IP!C16": [
+   119130,
+   1,
+   22
+  ],
+  "03_Raw_IP!D17": [
+   997711,
+   3,
+   30
+  ],
+  "03_Raw_IP!F17": [
+   2464023,
+   5,
+   33
+  ],
+  "03_Raw_IP!H17": [
+   1174314,
+   7,
+   30
+  ],
+  "03_Raw_IP!B20": [
+   620463,
+   1,
+   22
+  ],
+  "03_Raw_IP!C20": [
+   550266,
+   1,
+   22
+  ],
+  "03_Raw_IP!D20": [
+   1035731,
+   3,
+   30
+  ],
+  "03_Raw_IP!E20": [
+   1600658,
+   3,
+   30
+  ],
+  "03_Raw_IP!F20": [
+   3381994,
+   5,
+   33
+  ],
+  "03_Raw_IP!G20": [
+   1524840,
+   7,
+   30
+  ],
+  "03_Raw_IP!H20": [
+   1771199,
+   7,
+   30
+  ],
+  "03_Raw_IP!D22": [
+   443045,
+   3,
+   30
+  ],
+  "03_Raw_IP!E22": [
+   316243,
+   3,
+   30
+  ],
+  "03_Raw_IP!F22": [
+   331808,
+   5,
+   33
+  ],
+  "03_Raw_IP!G22": [
+   122871,
+   7,
+   30
+  ],
+  "03_Raw_IP!H22": [
+   112253,
+   7,
+   30
+  ],
+  "03_Raw_IP!B26": [
+   505959,
+   1,
+   22
+  ],
+  "03_Raw_IP!C26": [
+   480328,
+   1,
+   22
+  ],
+  "03_Raw_IP!B27": [
+   283831,
+   1,
+   22
+  ],
+  "03_Raw_IP!C27": [
+   256823,
+   1,
+   22
+  ],
+  "03_Raw_IP!B28": [
+   442886,
+   1,
+   22
+  ],
+  "03_Raw_IP!C28": [
+   402685,
+   1,
+   22
+  ],
+  "03_Raw_IP!B29": [
+   69968,
+   1,
+   22
+  ],
+  "03_Raw_IP!C29": [
+   24668,
+   1,
+   22
+  ],
+  "03_Raw_IP!E30": [
+   1408972,
+   3,
+   30
+  ],
+  "03_Raw_IP!G30": [
+   1184452,
+   7,
+   30
+  ],
+  "04_Raw_Geography!B5": [
+   4306936,
+   1,
+   18
+  ],
+  "04_Raw_Geography!C5": [
+   4163386,
+   1,
+   18
+  ],
+  "04_Raw_Geography!D5": [
+   5234901,
+   3,
+   25
+  ],
+  "04_Raw_Geography!E5": [
+   7972074,
+   3,
+   25
+  ],
+  "04_Raw_Geography!B6": [
+   183715,
+   1,
+   18
+  ],
+  "04_Raw_Geography!C6": [
+   453938,
+   1,
+   18
+  ],
+  "04_Raw_Geography!D6": [
+   1066101,
+   3,
+   25
+  ],
+  "04_Raw_Geography!E6": [
+   5065675,
+   3,
+   25
+  ],
+  "04_Raw_Geography!B13": [
+   8886483,
+   5,
+   28
+  ],
+  "04_Raw_Geography!C13": [
+   20851717,
+   5,
+   28
+  ],
+  "04_Raw_Geography!D13": [
+   8282812,
+   7,
+   25
+  ],
+  "04_Raw_Geography!E13": [
+   12200509,
+   7,
+   25
+  ],
+  "04_Raw_Geography!G13": [
+   "-25% to -30%",
+   8,
+   1
+  ],
+  "04_Raw_Geography!B14": [
+   3109700,
+   5,
+   30
+  ],
+  "04_Raw_Geography!C14": [
+   8011027,
+   5,
+   30
+  ],
+  "04_Raw_Geography!D14": [
+   2850902,
+   7,
+   27
+  ],
+  "04_Raw_Geography!E14": [
+   2575045,
+   7,
+   27
+  ],
+  "04_Raw_Geography!G14": [
+   "-65% to -70%",
+   8,
+   1
+  ],
+  "04_Raw_Geography!B15": [
+   802219,
+   5,
+   31
+  ],
+  "04_Raw_Geography!C15": [
+   6806189,
+   5,
+   31
+  ],
+  "04_Raw_Geography!D15": [
+   2264882,
+   7,
+   28
+  ],
+  "04_Raw_Geography!E15": [
+   1891637,
+   7,
+   28
+  ],
+  "04_Raw_Geography!G15": [
+   "-70% to -75%",
+   8,
+   1
+  ],
+  "04_Raw_Geography!B16": [
+   239347,
+   5,
+   32
+  ],
+  "04_Raw_Geography!C16": [
+   1451119,
+   5,
+   32
+  ],
+  "04_Raw_Geography!D16": [
+   477680,
+   7,
+   29
+  ],
+  "04_Raw_Geography!E16": [
+   505730,
+   7,
+   29
+  ],
+  "04_Raw_Geography!G16": [
+   "-50% to -55%",
+   8,
+   1
+  ],
+  "04_Raw_Geography!G17": [
+   "-45% to -50%",
+   8,
+   1
+  ],
+  "04_Raw_Geography!B21": [
+   5351613,
+   5,
+   28
+  ],
+  "04_Raw_Geography!C21": [
+   11421362,
+   5,
+   28
+  ],
+  "04_Raw_Geography!D21": [
+   5084246,
+   7,
+   25
+  ],
+  "04_Raw_Geography!E21": [
+   6868639,
+   7,
+   25
+  ],
+  "04_Raw_Geography!G21": [
+   "-5% to -10%",
+   8,
+   1
+  ],
+  "04_Raw_Geography!B22": [
+   2771950,
+   5,
+   28
+  ],
+  "04_Raw_Geography!C22": [
+   8522321,
+   5,
+   28
+  ],
+  "04_Raw_Geography!D22": [
+   2937255,
+   7,
+   25
+  ],
+  "04_Raw_Geography!E22": [
+   4778746,
+   7,
+   25
+  ],
+  "04_Raw_Geography!G22": [
+   "-45% to -50%",
+   8,
+   1
+  ],
+  "04_Raw_Geography!B23": [
+   1707736,
+   5,
+   30
+  ],
+  "04_Raw_Geography!C23": [
+   4414062,
+   5,
+   30
+  ],
+  "04_Raw_Geography!D23": [
+   1525588,
+   7,
+   27
+  ],
+  "04_Raw_Geography!E23": [
+   1772694,
+   7,
+   27
+  ],
+  "04_Raw_Geography!B24": [
+   971631,
+   5,
+   30
+  ],
+  "04_Raw_Geography!C24": [
+   3052963,
+   5,
+   30
+  ],
+  "04_Raw_Geography!D24": [
+   1069214,
+   7,
+   27
+  ],
+  "04_Raw_Geography!E24": [
+   643551,
+   7,
+   27
+  ],
+  "04_Raw_Geography!B25": [
+   379581,
+   5,
+   31
+  ],
+  "04_Raw_Geography!C25": [
+   2235529,
+   5,
+   31
+  ],
+  "04_Raw_Geography!D25": [
+   842390,
+   7,
+   28
+  ],
+  "04_Raw_Geography!E25": [
+   1007007,
+   7,
+   28
+  ],
+  "04_Raw_Geography!B26": [
+   364345,
+   5,
+   31
+  ],
+  "04_Raw_Geography!C26": [
+   4353581,
+   5,
+   31
+  ],
+  "04_Raw_Geography!D26": [
+   1326565,
+   7,
+   28
+  ],
+  "04_Raw_Geography!E26": [
+   722144,
+   7,
+   28
+  ],
+  "04_Raw_Geography!B27": [
+   159294,
+   5,
+   32
+  ],
+  "04_Raw_Geography!C27": [
+   872819,
+   5,
+   32
+  ],
+  "04_Raw_Geography!D27": [
+   276527,
+   7,
+   29
+  ],
+  "04_Raw_Geography!E27": [
+   414172,
+   7,
+   29
+  ],
+  "04_Raw_Geography!B28": [
+   55156,
+   5,
+   32
+  ],
+  "04_Raw_Geography!C28": [
+   504964,
+   5,
+   32
+  ],
+  "04_Raw_Geography!D28": [
+   164963,
+   7,
+   29
+  ],
+  "04_Raw_Geography!E28": [
+   67631,
+   7,
+   29
+  ],
+  "04_Raw_Geography!B30": [
+   431,
+   5,
+   28
+  ],
+  "04_Raw_Geography!C30": [
+   445,
+   5,
+   28
+  ],
+  "04_Raw_Geography!D30": [
+   443,
+   7,
+   25
+  ],
+  "04_Raw_Geography!E30": [
+   455,
+   7,
+   25
+  ],
+  "04_Raw_Geography!B31": [
+   54,
+   5,
+   30
+  ],
+  "04_Raw_Geography!C31": [
+   85,
+   5,
+   30
+  ],
+  "04_Raw_Geography!D31": [
+   69,
+   7,
+   27
+  ],
+  "04_Raw_Geography!E31": [
+   90,
+   7,
+   27
+  ],
+  "04_Raw_Geography!B32": [
+   22,
+   5,
+   31
+  ],
+  "04_Raw_Geography!C32": [
+   64,
+   5,
+   31
+  ],
+  "04_Raw_Geography!D32": [
+   41,
+   7,
+   28
+  ],
+  "04_Raw_Geography!E32": [
+   86,
+   7,
+   28
+  ],
+  "04_Raw_Geography!B33": [
+   14,
+   5,
+   32
+  ],
+  "04_Raw_Geography!C33": [
+   36,
+   5,
+   32
+  ],
+  "04_Raw_Geography!D33": [
+   18,
+   7,
+   29
+  ],
+  "04_Raw_Geography!E33": [
+   45,
+   7,
+   29
+  ],
+  "04_Raw_Geography!B37": [
+   762920,
+   5,
+   28
+  ],
+  "04_Raw_Geography!C37": [
+   908034,
+   5,
+   28
+  ],
+  "04_Raw_Geography!D37": [
+   261311,
+   7,
+   25
+  ],
+  "04_Raw_Geography!E37": [
+   553124,
+   7,
+   25
+  ],
+  "04_Raw_Geography!B38": [
+   430333,
+   5,
+   30
+  ],
+  "04_Raw_Geography!C38": [
+   544002,
+   5,
+   30
+  ],
+  "04_Raw_Geography!D38": [
+   256100,
+   7,
+   27
+  ],
+  "04_Raw_Geography!E38": [
+   158800,
+   7,
+   27
+  ],
+  "04_Raw_Geography!B39": [
+   58293,
+   5,
+   31
+  ],
+  "04_Raw_Geography!C39": [
+   217079,
+   5,
+   31
+  ],
+  "04_Raw_Geography!D39": [
+   95927,
+   7,
+   28
+  ],
+  "04_Raw_Geography!E39": [
+   162486,
+   7,
+   28
+  ],
+  "04_Raw_Geography!B40": [
+   24897,
+   5,
+   32
+  ],
+  "04_Raw_Geography!C40": [
+   73336,
+   5,
+   32
+  ],
+  "04_Raw_Geography!D40": [
+   36190,
+   7,
+   29
+  ],
+  "04_Raw_Geography!E40": [
+   23927,
+   7,
+   29
+  ]
+ },
+ "formulas": {
+  "02_Raw_Financials!G51": "=SUM(G48:G50)",
+  "02_Raw_Financials!H51": "=SUM(H48:H50)",
+  "03_Raw_IP!B17": "=B26+B27",
+  "03_Raw_IP!C17": "=C26+C27",
+  "03_Raw_IP!E17": "=E30-E12",
+  "03_Raw_IP!G17": "=G30-G13",
+  "03_Raw_IP!B18": "=SUM(B6:B17)",
+  "03_Raw_IP!C18": "=SUM(C6:C17)",
+  "03_Raw_IP!D18": "=SUM(D6:D17)",
+  "03_Raw_IP!E18": "=SUM(E6:E17)",
+  "03_Raw_IP!F18": "=SUM(F6:F17)",
+  "03_Raw_IP!G18": "=SUM(G6:G17)",
+  "03_Raw_IP!H18": "=SUM(H6:H17)",
+  "03_Raw_IP!B21": "=B18+B20",
+  "03_Raw_IP!C21": "=C18+C20",
+  "03_Raw_IP!D21": "=D18+D20",
+  "03_Raw_IP!E21": "=E18+E20",
+  "03_Raw_IP!F21": "=F18+F20",
+  "03_Raw_IP!G21": "=G18+G20",
+  "03_Raw_IP!H21": "=H18+H20",
+  "03_Raw_IP!B22": "=B28+B29",
+  "03_Raw_IP!C22": "=C28+C29",
+  "03_Raw_IP!B23": "=B21+B22",
+  "03_Raw_IP!C23": "=C21+C22",
+  "03_Raw_IP!D23": "=D21+D22",
+  "03_Raw_IP!E23": "=E21+E22",
+  "03_Raw_IP!F23": "=F21+F22",
+  "03_Raw_IP!G23": "=G21+G22",
+  "03_Raw_IP!H23": "=H21+H22",
+  "04_Raw_Geography!B7": "=SUM(B5:B6)",
+  "04_Raw_Geography!C7": "=SUM(C5:C6)",
+  "04_Raw_Geography!D7": "=SUM(D5:D6)",
+  "04_Raw_Geography!E7": "=SUM(E5:E6)",
+  "04_Raw_Geography!B8": "=B6/B7",
+  "04_Raw_Geography!C8": "=C6/C7",
+  "04_Raw_Geography!D8": "=D6/D7",
+  "04_Raw_Geography!E8": "=E6/E7",
+  "04_Raw_Geography!F13": "=E13/D13-1",
+  "04_Raw_Geography!F14": "=E14/D14-1",
+  "04_Raw_Geography!F15": "=E15/D15-1",
+  "04_Raw_Geography!F16": "=E16/D16-1",
+  "04_Raw_Geography!B17": "=SUM(B13:B16)",
+  "04_Raw_Geography!C17": "=SUM(C13:C16)",
+  "04_Raw_Geography!D17": "=SUM(D13:D16)",
+  "04_Raw_Geography!E17": "=SUM(E13:E16)",
+  "04_Raw_Geography!F17": "=E17/D17-1",
+  "04_Raw_Geography!B18": "=SUM(B14:B16)",
+  "04_Raw_Geography!C18": "=SUM(C14:C16)",
+  "04_Raw_Geography!D18": "=SUM(D14:D16)",
+  "04_Raw_Geography!E18": "=SUM(E14:E16)",
+  "04_Raw_Geography!F18": "=E18/D18-1",
+  "04_Raw_Geography!B19": "=B18/B17",
+  "04_Raw_Geography!C19": "=C18/C17",
+  "04_Raw_Geography!D19": "=D18/D17",
+  "04_Raw_Geography!E19": "=E18/E17",
+  "04_Raw_Geography!F19": "=(E19-D19)*100",
+  "04_Raw_Geography!F21": "=E21/D21-1",
+  "04_Raw_Geography!F22": "=E22/D22-1",
+  "04_Raw_Geography!F23": "=E23/D23-1",
+  "04_Raw_Geography!F24": "=E24/D24-1",
+  "04_Raw_Geography!F25": "=E25/D25-1",
+  "04_Raw_Geography!F26": "=E26/D26-1",
+  "04_Raw_Geography!F27": "=E27/D27-1",
+  "04_Raw_Geography!F28": "=E28/D28-1",
+  "04_Raw_Geography!F30": "=E30/D30-1",
+  "04_Raw_Geography!F31": "=E31/D31-1",
+  "04_Raw_Geography!F32": "=E32/D32-1",
+  "04_Raw_Geography!F33": "=E33/D33-1",
+  "04_Raw_Geography!B34": "=SUM(B30:B33)",
+  "04_Raw_Geography!C34": "=SUM(C30:C33)",
+  "04_Raw_Geography!D34": "=SUM(D30:D33)",
+  "04_Raw_Geography!E34": "=SUM(E30:E33)",
+  "04_Raw_Geography!F34": "=E34/D34-1",
+  "05_IP_Analysis!B6": "=IF(ISNUMBER('03_Raw_IP'!B6),'03_Raw_IP'!B6/'03_Raw_IP'!B23,\"\")",
+  "05_IP_Analysis!C6": "=IF(ISNUMBER('03_Raw_IP'!C6),'03_Raw_IP'!C6/'03_Raw_IP'!C23,\"\")",
+  "05_IP_Analysis!D6": "=IF(ISNUMBER('03_Raw_IP'!D6),'03_Raw_IP'!D6/'03_Raw_IP'!D23,\"\")",
+  "05_IP_Analysis!E6": "=IF(ISNUMBER('03_Raw_IP'!E6),'03_Raw_IP'!E6/'03_Raw_IP'!E23,\"\")",
+  "05_IP_Analysis!F6": "=IF(ISNUMBER('03_Raw_IP'!F6),'03_Raw_IP'!F6/'03_Raw_IP'!F23,\"\")",
+  "05_IP_Analysis!G6": "=IF(ISNUMBER('03_Raw_IP'!G6),'03_Raw_IP'!G6/'03_Raw_IP'!G23,\"\")",
+  "05_IP_Analysis!H6": "=IF(ISNUMBER('03_Raw_IP'!H6),'03_Raw_IP'!H6/'03_Raw_IP'!H23,\"\")",
+  "05_IP_Analysis!B7": "=IF(ISNUMBER('03_Raw_IP'!B7),'03_Raw_IP'!B7/'03_Raw_IP'!B23,\"\")",
+  "05_IP_Analysis!C7": "=IF(ISNUMBER('03_Raw_IP'!C7),'03_Raw_IP'!C7/'03_Raw_IP'!C23,\"\")",
+  "05_IP_Analysis!D7": "=IF(ISNUMBER('03_Raw_IP'!D7),'03_Raw_IP'!D7/'03_Raw_IP'!D23,\"\")",
+  "05_IP_Analysis!E7": "=IF(ISNUMBER('03_Raw_IP'!E7),'03_Raw_IP'!E7/'03_Raw_IP'!E23,\"\")",
+  "05_IP_Analysis!F7": "=IF(ISNUMBER('03_Raw_IP'!F7),'03_Raw_IP'!F7/'03_Raw_IP'!F23,\"\")",
+  "05_IP_Analysis!G7": "=IF(ISNUMBER('03_Raw_IP'!G7),'03_Raw_IP'!G7/'03_Raw_IP'!G23,\"\")",
+  "05_IP_Analysis!H7": "=IF(ISNUMBER('03_Raw_IP'!H7),'03_Raw_IP'!H7/'03_Raw_IP'!H23,\"\")",
+  "05_IP_Analysis!B8": "=IF(ISNUMBER('03_Raw_IP'!B8),'03_Raw_IP'!B8/'03_Raw_IP'!B23,\"\")",
+  "05_IP_Analysis!C8": "=IF(ISNUMBER('03_Raw_IP'!C8),'03_Raw_IP'!C8/'03_Raw_IP'!C23,\"\")",
+  "05_IP_Analysis!D8": "=IF(ISNUMBER('03_Raw_IP'!D8),'03_Raw_IP'!D8/'03_Raw_IP'!D23,\"\")",
+  "05_IP_Analysis!E8": "=IF(ISNUMBER('03_Raw_IP'!E8),'03_Raw_IP'!E8/'03_Raw_IP'!E23,\"\")",
+  "05_IP_Analysis!F8": "=IF(ISNUMBER('03_Raw_IP'!F8),'03_Raw_IP'!F8/'03_Raw_IP'!F23,\"\")",
+  "05_IP_Analysis!G8": "=IF(ISNUMBER('03_Raw_IP'!G8),'03_Raw_IP'!G8/'03_Raw_IP'!G23,\"\")",
+  "05_IP_Analysis!H8": "=IF(ISNUMBER('03_Raw_IP'!H8),'03_Raw_IP'!H8/'03_Raw_IP'!H23,\"\")",
+  "05_IP_Analysis!B9": "=IF(ISNUMBER('03_Raw_IP'!B9),'03_Raw_IP'!B9/'03_Raw_IP'!B23,\"\")",
+  "05_IP_Analysis!C9": "=IF(ISNUMBER('03_Raw_IP'!C9),'03_Raw_IP'!C9/'03_Raw_IP'!C23,\"\")",
+  "05_IP_Analysis!D9": "=IF(ISNUMBER('03_Raw_IP'!D9),'03_Raw_IP'!D9/'03_Raw_IP'!D23,\"\")",
+  "05_IP_Analysis!E9": "=IF(ISNUMBER('03_Raw_IP'!E9),'03_Raw_IP'!E9/'03_Raw_IP'!E23,\"\")",
+  "05_IP_Analysis!F9": "=IF(ISNUMBER('03_Raw_IP'!F9),'03_Raw_IP'!F9/'03_Raw_IP'!F23,\"\")",
+  "05_IP_Analysis!G9": "=IF(ISNUMBER('03_Raw_IP'!G9),'03_Raw_IP'!G9/'03_Raw_IP'!G23,\"\")",
+  "05_IP_Analysis!H9": "=IF(ISNUMBER('03_Raw_IP'!H9),'03_Raw_IP'!H9/'03_Raw_IP'!H23,\"\")",
+  "05_IP_Analysis!B10": "=IF(ISNUMBER('03_Raw_IP'!B10),'03_Raw_IP'!B10/'03_Raw_IP'!B23,\"\")",
+  "05_IP_Analysis!C10": "=IF(ISNUMBER('03_Raw_IP'!C10),'03_Raw_IP'!C10/'03_Raw_IP'!C23,\"\")",
+  "05_IP_Analysis!D10": "=IF(ISNUMBER('03_Raw_IP'!D10),'03_Raw_IP'!D10/'03_Raw_IP'!D23,\"\")",
+  "05_IP_Analysis!E10": "=IF(ISNUMBER('03_Raw_IP'!E10),'03_Raw_IP'!E10/'03_Raw_IP'!E23,\"\")",
+  "05_IP_Analysis!F10": "=IF(ISNUMBER('03_Raw_IP'!F10),'03_Raw_IP'!F10/'03_Raw_IP'!F23,\"\")",
+  "05_IP_Analysis!G10": "=IF(ISNUMBER('03_Raw_IP'!G10),'03_Raw_IP'!G10/'03_Raw_IP'!G23,\"\")",
+  "05_IP_Analysis!H10": "=IF(ISNUMBER('03_Raw_IP'!H10),'03_Raw_IP'!H10/'03_Raw_IP'!H23,\"\")",
+  "05_IP_Analysis!B11": "=IF(ISNUMBER('03_Raw_IP'!B11),'03_Raw_IP'!B11/'03_Raw_IP'!B23,\"\")",
+  "05_IP_Analysis!C11": "=IF(ISNUMBER('03_Raw_IP'!C11),'03_Raw_IP'!C11/'03_Raw_IP'!C23,\"\")",
+  "05_IP_Analysis!D11": "=IF(ISNUMBER('03_Raw_IP'!D11),'03_Raw_IP'!D11/'03_Raw_IP'!D23,\"\")",
+  "05_IP_Analysis!E11": "=IF(ISNUMBER('03_Raw_IP'!E11),'03_Raw_IP'!E11/'03_Raw_IP'!E23,\"\")",
+  "05_IP_Analysis!F11": "=IF(ISNUMBER('03_Raw_IP'!F11),'03_Raw_IP'!F11/'03_Raw_IP'!F23,\"\")",
+  "05_IP_Analysis!G11": "=IF(ISNUMBER('03_Raw_IP'!G11),'03_Raw_IP'!G11/'03_Raw_IP'!G23,\"\")",
+  "05_IP_Analysis!H11": "=IF(ISNUMBER('03_Raw_IP'!H11),'03_Raw_IP'!H11/'03_Raw_IP'!H23,\"\")",
+  "05_IP_Analysis!B12": "=IF(ISNUMBER('03_Raw_IP'!B12),'03_Raw_IP'!B12/'03_Raw_IP'!B23,\"\")",
+  "05_IP_Analysis!C12": "=IF(ISNUMBER('03_Raw_IP'!C12),'03_Raw_IP'!C12/'03_Raw_IP'!C23,\"\")",
+  "05_IP_Analysis!D12": "=IF(ISNUMBER('03_Raw_IP'!D12),'03_Raw_IP'!D12/'03_Raw_IP'!D23,\"\")",
+  "05_IP_Analysis!E12": "=IF(ISNUMBER('03_Raw_IP'!E12),'03_Raw_IP'!E12/'03_Raw_IP'!E23,\"\")",
+  "05_IP_Analysis!F12": "=IF(ISNUMBER('03_Raw_IP'!F12),'03_Raw_IP'!F12/'03_Raw_IP'!F23,\"\")",
+  "05_IP_Analysis!G12": "=IF(ISNUMBER('03_Raw_IP'!G12),'03_Raw_IP'!G12/'03_Raw_IP'!G23,\"\")",
+  "05_IP_Analysis!H12": "=IF(ISNUMBER('03_Raw_IP'!H12),'03_Raw_IP'!H12/'03_Raw_IP'!H23,\"\")",
+  "05_IP_Analysis!B15": "=MAX('03_Raw_IP'!B6:B16)/'03_Raw_IP'!B23",
+  "05_IP_Analysis!C15": "=MAX('03_Raw_IP'!C6:C16)/'03_Raw_IP'!C23",
+  "05_IP_Analysis!D15": "=MAX('03_Raw_IP'!D6:D16)/'03_Raw_IP'!D23",
+  "05_IP_Analysis!E15": "=MAX('03_Raw_IP'!E6:E16)/'03_Raw_IP'!E23",
+  "05_IP_Analysis!F15": "=MAX('03_Raw_IP'!F6:F16)/'03_Raw_IP'!F23",
+  "05_IP_Analysis!G15": "=MAX('03_Raw_IP'!G6:G16)/'03_Raw_IP'!G23",
+  "05_IP_Analysis!H15": "=MAX('03_Raw_IP'!H6:H16)/'03_Raw_IP'!H23",
+  "05_IP_Analysis!B16": "=(LARGE('03_Raw_IP'!B6:B16,1)+LARGE('03_Raw_IP'!B6:B16,2)+LARGE('03_Raw_IP'!B6:B16,3))/'03_Raw_IP'!B23",
+  "05_IP_Analysis!C16": "=(LARGE('03_Raw_IP'!C6:C16,1)+LARGE('03_Raw_IP'!C6:C16,2)+LARGE('03_Raw_IP'!C6:C16,3))/'03_Raw_IP'!C23",
+  "05_IP_Analysis!D16": "=(LARGE('03_Raw_IP'!D6:D16,1)+LARGE('03_Raw_IP'!D6:D16,2)+LARGE('03_Raw_IP'!D6:D16,3))/'03_Raw_IP'!D23",
+  "05_IP_Analysis!E16": "=(LARGE('03_Raw_IP'!E6:E16,1)+LARGE('03_Raw_IP'!E6:E16,2)+LARGE('03_Raw_IP'!E6:E16,3))/'03_Raw_IP'!E23",
+  "05_IP_Analysis!F16": "=(LARGE('03_Raw_IP'!F6:F16,1)+LARGE('03_Raw_IP'!F6:F16,2)+LARGE('03_Raw_IP'!F6:F16,3))/'03_Raw_IP'!F23",
+  "05_IP_Analysis!G16": "=(LARGE('03_Raw_IP'!G6:G16,1)+LARGE('03_Raw_IP'!G6:G16,2)+LARGE('03_Raw_IP'!G6:G16,3))/'03_Raw_IP'!G23",
+  "05_IP_Analysis!H16": "=(LARGE('03_Raw_IP'!H6:H16,1)+LARGE('03_Raw_IP'!H6:H16,2)+LARGE('03_Raw_IP'!H6:H16,3))/'03_Raw_IP'!H23",
+  "05_IP_Analysis!B17": "='03_Raw_IP'!B18/'03_Raw_IP'!B23",
+  "05_IP_Analysis!C17": "='03_Raw_IP'!C18/'03_Raw_IP'!C23",
+  "05_IP_Analysis!D17": "='03_Raw_IP'!D18/'03_Raw_IP'!D23",
+  "05_IP_Analysis!E17": "='03_Raw_IP'!E18/'03_Raw_IP'!E23",
+  "05_IP_Analysis!F17": "='03_Raw_IP'!F18/'03_Raw_IP'!F23",
+  "05_IP_Analysis!G17": "='03_Raw_IP'!G18/'03_Raw_IP'!G23",
+  "05_IP_Analysis!H17": "='03_Raw_IP'!H18/'03_Raw_IP'!H23",
+  "05_IP_Analysis!C20": "=IF(AND(ISNUMBER('03_Raw_IP'!C6),ISNUMBER('03_Raw_IP'!B6),'03_Raw_IP'!B6>0),'03_Raw_IP'!C6/'03_Raw_IP'!B6-1,\"\")",
+  "05_IP_Analysis!D20": "=IF(AND(ISNUMBER('03_Raw_IP'!D6),ISNUMBER('03_Raw_IP'!C6),'03_Raw_IP'!C6>0),'03_Raw_IP'!D6/'03_Raw_IP'!C6-1,\"\")",
+  "05_IP_Analysis!E20": "=IF(AND(ISNUMBER('03_Raw_IP'!E6),ISNUMBER('03_Raw_IP'!D6),'03_Raw_IP'!D6>0),'03_Raw_IP'!E6/'03_Raw_IP'!D6-1,\"\")",
+  "05_IP_Analysis!F20": "=IF(AND(ISNUMBER('03_Raw_IP'!F6),ISNUMBER('03_Raw_IP'!E6),'03_Raw_IP'!E6>0),'03_Raw_IP'!F6/'03_Raw_IP'!E6-1,\"\")",
+  "05_IP_Analysis!H20": "=IF(AND(ISNUMBER('03_Raw_IP'!H6),ISNUMBER('03_Raw_IP'!G6),'03_Raw_IP'!G6>0),'03_Raw_IP'!H6/'03_Raw_IP'!G6-1,\"\")",
+  "05_IP_Analysis!C21": "=IF(AND(ISNUMBER('03_Raw_IP'!C7),ISNUMBER('03_Raw_IP'!B7),'03_Raw_IP'!B7>0),'03_Raw_IP'!C7/'03_Raw_IP'!B7-1,\"\")",
+  "05_IP_Analysis!D21": "=IF(AND(ISNUMBER('03_Raw_IP'!D7),ISNUMBER('03_Raw_IP'!C7),'03_Raw_IP'!C7>0),'03_Raw_IP'!D7/'03_Raw_IP'!C7-1,\"\")",
+  "05_IP_Analysis!E21": "=IF(AND(ISNUMBER('03_Raw_IP'!E7),ISNUMBER('03_Raw_IP'!D7),'03_Raw_IP'!D7>0),'03_Raw_IP'!E7/'03_Raw_IP'!D7-1,\"\")",
+  "05_IP_Analysis!F21": "=IF(AND(ISNUMBER('03_Raw_IP'!F7),ISNUMBER('03_Raw_IP'!E7),'03_Raw_IP'!E7>0),'03_Raw_IP'!F7/'03_Raw_IP'!E7-1,\"\")",
+  "05_IP_Analysis!H21": "=IF(AND(ISNUMBER('03_Raw_IP'!H7),ISNUMBER('03_Raw_IP'!G7),'03_Raw_IP'!G7>0),'03_Raw_IP'!H7/'03_Raw_IP'!G7-1,\"\")",
+  "05_IP_Analysis!C22": "=IF(AND(ISNUMBER('03_Raw_IP'!C8),ISNUMBER('03_Raw_IP'!B8),'03_Raw_IP'!B8>0),'03_Raw_IP'!C8/'03_Raw_IP'!B8-1,\"\")",
+  "05_IP_Analysis!D22": "=IF(AND(ISNUMBER('03_Raw_IP'!D8),ISNUMBER('03_Raw_IP'!C8),'03_Raw_IP'!C8>0),'03_Raw_IP'!D8/'03_Raw_IP'!C8-1,\"\")",
+  "05_IP_Analysis!E22": "=IF(AND(ISNUMBER('03_Raw_IP'!E8),ISNUMBER('03_Raw_IP'!D8),'03_Raw_IP'!D8>0),'03_Raw_IP'!E8/'03_Raw_IP'!D8-1,\"\")",
+  "05_IP_Analysis!F22": "=IF(AND(ISNUMBER('03_Raw_IP'!F8),ISNUMBER('03_Raw_IP'!E8),'03_Raw_IP'!E8>0),'03_Raw_IP'!F8/'03_Raw_IP'!E8-1,\"\")",
+  "05_IP_Analysis!H22": "=IF(AND(ISNUMBER('03_Raw_IP'!H8),ISNUMBER('03_Raw_IP'!G8),'03_Raw_IP'!G8>0),'03_Raw_IP'!H8/'03_Raw_IP'!G8-1,\"\")",
+  "05_IP_Analysis!C23": "=IF(AND(ISNUMBER('03_Raw_IP'!C9),ISNUMBER('03_Raw_IP'!B9),'03_Raw_IP'!B9>0),'03_Raw_IP'!C9/'03_Raw_IP'!B9-1,\"\")",
+  "05_IP_Analysis!D23": "=IF(AND(ISNUMBER('03_Raw_IP'!D9),ISNUMBER('03_Raw_IP'!C9),'03_Raw_IP'!C9>0),'03_Raw_IP'!D9/'03_Raw_IP'!C9-1,\"\")",
+  "05_IP_Analysis!E23": "=IF(AND(ISNUMBER('03_Raw_IP'!E9),ISNUMBER('03_Raw_IP'!D9),'03_Raw_IP'!D9>0),'03_Raw_IP'!E9/'03_Raw_IP'!D9-1,\"\")",
+  "05_IP_Analysis!F23": "=IF(AND(ISNUMBER('03_Raw_IP'!F9),ISNUMBER('03_Raw_IP'!E9),'03_Raw_IP'!E9>0),'03_Raw_IP'!F9/'03_Raw_IP'!E9-1,\"\")",
+  "05_IP_Analysis!H23": "=IF(AND(ISNUMBER('03_Raw_IP'!H9),ISNUMBER('03_Raw_IP'!G9),'03_Raw_IP'!G9>0),'03_Raw_IP'!H9/'03_Raw_IP'!G9-1,\"\")",
+  "05_IP_Analysis!C24": "=IF(AND(ISNUMBER('03_Raw_IP'!C10),ISNUMBER('03_Raw_IP'!B10),'03_Raw_IP'!B10>0),'03_Raw_IP'!C10/'03_Raw_IP'!B10-1,\"\")",
+  "05_IP_Analysis!D24": "=IF(AND(ISNUMBER('03_Raw_IP'!D10),ISNUMBER('03_Raw_IP'!C10),'03_Raw_IP'!C10>0),'03_Raw_IP'!D10/'03_Raw_IP'!C10-1,\"\")",
+  "05_IP_Analysis!E24": "=IF(AND(ISNUMBER('03_Raw_IP'!E10),ISNUMBER('03_Raw_IP'!D10),'03_Raw_IP'!D10>0),'03_Raw_IP'!E10/'03_Raw_IP'!D10-1,\"\")",
+  "05_IP_Analysis!F24": "=IF(AND(ISNUMBER('03_Raw_IP'!F10),ISNUMBER('03_Raw_IP'!E10),'03_Raw_IP'!E10>0),'03_Raw_IP'!F10/'03_Raw_IP'!E10-1,\"\")",
+  "05_IP_Analysis!H24": "=IF(AND(ISNUMBER('03_Raw_IP'!H10),ISNUMBER('03_Raw_IP'!G10),'03_Raw_IP'!G10>0),'03_Raw_IP'!H10/'03_Raw_IP'!G10-1,\"\")",
+  "05_IP_Analysis!C25": "=IF(AND(ISNUMBER('03_Raw_IP'!C11),ISNUMBER('03_Raw_IP'!B11),'03_Raw_IP'!B11>0),'03_Raw_IP'!C11/'03_Raw_IP'!B11-1,\"\")",
+  "05_IP_Analysis!D25": "=IF(AND(ISNUMBER('03_Raw_IP'!D11),ISNUMBER('03_Raw_IP'!C11),'03_Raw_IP'!C11>0),'03_Raw_IP'!D11/'03_Raw_IP'!C11-1,\"\")",
+  "05_IP_Analysis!E25": "=IF(AND(ISNUMBER('03_Raw_IP'!E11),ISNUMBER('03_Raw_IP'!D11),'03_Raw_IP'!D11>0),'03_Raw_IP'!E11/'03_Raw_IP'!D11-1,\"\")",
+  "05_IP_Analysis!F25": "=IF(AND(ISNUMBER('03_Raw_IP'!F11),ISNUMBER('03_Raw_IP'!E11),'03_Raw_IP'!E11>0),'03_Raw_IP'!F11/'03_Raw_IP'!E11-1,\"\")",
+  "05_IP_Analysis!H25": "=IF(AND(ISNUMBER('03_Raw_IP'!H11),ISNUMBER('03_Raw_IP'!G11),'03_Raw_IP'!G11>0),'03_Raw_IP'!H11/'03_Raw_IP'!G11-1,\"\")",
+  "05_IP_Analysis!C26": "=IF(AND(ISNUMBER('03_Raw_IP'!C12),ISNUMBER('03_Raw_IP'!B12),'03_Raw_IP'!B12>0),'03_Raw_IP'!C12/'03_Raw_IP'!B12-1,\"\")",
+  "05_IP_Analysis!D26": "=IF(AND(ISNUMBER('03_Raw_IP'!D12),ISNUMBER('03_Raw_IP'!C12),'03_Raw_IP'!C12>0),'03_Raw_IP'!D12/'03_Raw_IP'!C12-1,\"\")",
+  "05_IP_Analysis!E26": "=IF(AND(ISNUMBER('03_Raw_IP'!E12),ISNUMBER('03_Raw_IP'!D12),'03_Raw_IP'!D12>0),'03_Raw_IP'!E12/'03_Raw_IP'!D12-1,\"\")",
+  "05_IP_Analysis!F26": "=IF(AND(ISNUMBER('03_Raw_IP'!F12),ISNUMBER('03_Raw_IP'!E12),'03_Raw_IP'!E12>0),'03_Raw_IP'!F12/'03_Raw_IP'!E12-1,\"\")",
+  "05_IP_Analysis!H26": "=IF(AND(ISNUMBER('03_Raw_IP'!H12),ISNUMBER('03_Raw_IP'!G12),'03_Raw_IP'!G12>0),'03_Raw_IP'!H12/'03_Raw_IP'!G12-1,\"\")",
+  "05_IP_Analysis!C29": "='03_Raw_IP'!C23/'03_Raw_IP'!B23-1",
+  "05_IP_Analysis!D29": "='03_Raw_IP'!D23/'03_Raw_IP'!C23-1",
+  "05_IP_Analysis!E29": "='03_Raw_IP'!E23/'03_Raw_IP'!D23-1",
+  "05_IP_Analysis!F29": "='03_Raw_IP'!F23/'03_Raw_IP'!E23-1",
+  "05_IP_Analysis!H29": "='03_Raw_IP'!H23/'03_Raw_IP'!G23-1",
+  "05_IP_Analysis!C30": "=IF('03_Raw_IP'!C23='03_Raw_IP'!B23,\"\",('03_Raw_IP'!C6-'03_Raw_IP'!B6)/('03_Raw_IP'!C23-'03_Raw_IP'!B23))",
+  "05_IP_Analysis!D30": "=IF('03_Raw_IP'!D23='03_Raw_IP'!C23,\"\",('03_Raw_IP'!D6-'03_Raw_IP'!C6)/('03_Raw_IP'!D23-'03_Raw_IP'!C23))",
+  "05_IP_Analysis!E30": "=IF('03_Raw_IP'!E23='03_Raw_IP'!D23,\"\",('03_Raw_IP'!E6-'03_Raw_IP'!D6)/('03_Raw_IP'!E23-'03_Raw_IP'!D23))",
+  "05_IP_Analysis!F30": "=IF('03_Raw_IP'!F23='03_Raw_IP'!E23,\"\",('03_Raw_IP'!F6-'03_Raw_IP'!E6)/('03_Raw_IP'!F23-'03_Raw_IP'!E23))",
+  "05_IP_Analysis!H30": "=IF('03_Raw_IP'!H23='03_Raw_IP'!G23,\"\",('03_Raw_IP'!H6-'03_Raw_IP'!G6)/('03_Raw_IP'!H23-'03_Raw_IP'!G23))",
+  "05_IP_Analysis!C31": "=IF('03_Raw_IP'!C23='03_Raw_IP'!B23,\"\",IF(AND(ISNUMBER('03_Raw_IP'!C12),ISNUMBER('03_Raw_IP'!B12)),('03_Raw_IP'!C12-'03_Raw_IP'!B12)/('03_Raw_IP'!C23-'03_Raw_IP'!B23),\"\"))",
+  "05_IP_Analysis!D31": "=IF('03_Raw_IP'!D23='03_Raw_IP'!C23,\"\",IF(AND(ISNUMBER('03_Raw_IP'!D12),ISNUMBER('03_Raw_IP'!C12)),('03_Raw_IP'!D12-'03_Raw_IP'!C12)/('03_Raw_IP'!D23-'03_Raw_IP'!C23),\"\"))",
+  "05_IP_Analysis!E31": "=IF('03_Raw_IP'!E23='03_Raw_IP'!D23,\"\",IF(AND(ISNUMBER('03_Raw_IP'!E12),ISNUMBER('03_Raw_IP'!D12)),('03_Raw_IP'!E12-'03_Raw_IP'!D12)/('03_Raw_IP'!E23-'03_Raw_IP'!D23),\"\"))",
+  "05_IP_Analysis!F31": "=IF('03_Raw_IP'!F23='03_Raw_IP'!E23,\"\",IF(AND(ISNUMBER('03_Raw_IP'!F12),ISNUMBER('03_Raw_IP'!E12)),('03_Raw_IP'!F12-'03_Raw_IP'!E12)/('03_Raw_IP'!F23-'03_Raw_IP'!E23),\"\"))",
+  "05_IP_Analysis!H31": "=IF('03_Raw_IP'!H23='03_Raw_IP'!G23,\"\",IF(AND(ISNUMBER('03_Raw_IP'!H12),ISNUMBER('03_Raw_IP'!G12)),('03_Raw_IP'!H12-'03_Raw_IP'!G12)/('03_Raw_IP'!H23-'03_Raw_IP'!G23),\"\"))",
+  "05_IP_Analysis!C32": "=('03_Raw_IP'!C23-'03_Raw_IP'!C6)/('03_Raw_IP'!B23-'03_Raw_IP'!B6)-1",
+  "05_IP_Analysis!D32": "=('03_Raw_IP'!D23-'03_Raw_IP'!D6)/('03_Raw_IP'!C23-'03_Raw_IP'!C6)-1",
+  "05_IP_Analysis!E32": "=('03_Raw_IP'!E23-'03_Raw_IP'!E6)/('03_Raw_IP'!D23-'03_Raw_IP'!D6)-1",
+  "05_IP_Analysis!F32": "=('03_Raw_IP'!F23-'03_Raw_IP'!F6)/('03_Raw_IP'!E23-'03_Raw_IP'!E6)-1",
+  "05_IP_Analysis!H32": "=('03_Raw_IP'!H23-'03_Raw_IP'!H6)/('03_Raw_IP'!G23-'03_Raw_IP'!G6)-1",
+  "05_IP_Analysis!C33": "=IF(AND(ISNUMBER('03_Raw_IP'!C12),ISNUMBER('03_Raw_IP'!B12)),('03_Raw_IP'!C23-'03_Raw_IP'!C12)/('03_Raw_IP'!B23-'03_Raw_IP'!B12)-1,\"\")",
+  "05_IP_Analysis!D33": "=IF(AND(ISNUMBER('03_Raw_IP'!D12),ISNUMBER('03_Raw_IP'!C12)),('03_Raw_IP'!D23-'03_Raw_IP'!D12)/('03_Raw_IP'!C23-'03_Raw_IP'!C12)-1,\"\")",
+  "05_IP_Analysis!E33": "=IF(AND(ISNUMBER('03_Raw_IP'!E12),ISNUMBER('03_Raw_IP'!D12)),('03_Raw_IP'!E23-'03_Raw_IP'!E12)/('03_Raw_IP'!D23-'03_Raw_IP'!D12)-1,\"\")",
+  "05_IP_Analysis!F33": "=IF(AND(ISNUMBER('03_Raw_IP'!F12),ISNUMBER('03_Raw_IP'!E12)),('03_Raw_IP'!F23-'03_Raw_IP'!F12)/('03_Raw_IP'!E23-'03_Raw_IP'!E12)-1,\"\")",
+  "05_IP_Analysis!H33": "=IF(AND(ISNUMBER('03_Raw_IP'!H12),ISNUMBER('03_Raw_IP'!G12)),('03_Raw_IP'!H23-'03_Raw_IP'!H12)/('03_Raw_IP'!G23-'03_Raw_IP'!G12)-1,\"\")",
+  "05_IP_Analysis!C34": "=IF(AND(ISNUMBER('03_Raw_IP'!C12),ISNUMBER('03_Raw_IP'!B12)),('03_Raw_IP'!C23-'03_Raw_IP'!C6-'03_Raw_IP'!C12)/('03_Raw_IP'!B23-'03_Raw_IP'!B6-'03_Raw_IP'!B12)-1,\"\")",
+  "05_IP_Analysis!D34": "=IF(AND(ISNUMBER('03_Raw_IP'!D12),ISNUMBER('03_Raw_IP'!C12)),('03_Raw_IP'!D23-'03_Raw_IP'!D6-'03_Raw_IP'!D12)/('03_Raw_IP'!C23-'03_Raw_IP'!C6-'03_Raw_IP'!C12)-1,\"\")",
+  "05_IP_Analysis!E34": "=IF(AND(ISNUMBER('03_Raw_IP'!E12),ISNUMBER('03_Raw_IP'!D12)),('03_Raw_IP'!E23-'03_Raw_IP'!E6-'03_Raw_IP'!E12)/('03_Raw_IP'!D23-'03_Raw_IP'!D6-'03_Raw_IP'!D12)-1,\"\")",
+  "05_IP_Analysis!F34": "=IF(AND(ISNUMBER('03_Raw_IP'!F12),ISNUMBER('03_Raw_IP'!E12)),('03_Raw_IP'!F23-'03_Raw_IP'!F6-'03_Raw_IP'!F12)/('03_Raw_IP'!E23-'03_Raw_IP'!E6-'03_Raw_IP'!E12)-1,\"\")",
+  "05_IP_Analysis!H34": "=IF(AND(ISNUMBER('03_Raw_IP'!H12),ISNUMBER('03_Raw_IP'!G12)),('03_Raw_IP'!H23-'03_Raw_IP'!H6-'03_Raw_IP'!H12)/('03_Raw_IP'!G23-'03_Raw_IP'!G6-'03_Raw_IP'!G12)-1,\"\")",
+  "06_Financial_Quality!B6": "='02_Raw_Financials'!B8/'02_Raw_Financials'!B6",
+  "06_Financial_Quality!C6": "='02_Raw_Financials'!C8/'02_Raw_Financials'!C6",
+  "06_Financial_Quality!D6": "='02_Raw_Financials'!D8/'02_Raw_Financials'!D6",
+  "06_Financial_Quality!E6": "='02_Raw_Financials'!E8/'02_Raw_Financials'!E6",
+  "06_Financial_Quality!F6": "='02_Raw_Financials'!F8/'02_Raw_Financials'!F6",
+  "06_Financial_Quality!G6": "='02_Raw_Financials'!G8/'02_Raw_Financials'!G6",
+  "06_Financial_Quality!H6": "='02_Raw_Financials'!H8/'02_Raw_Financials'!H6",
+  "06_Financial_Quality!B7": "=ABS('02_Raw_Financials'!B9)/'02_Raw_Financials'!B6",
+  "06_Financial_Quality!C7": "=ABS('02_Raw_Financials'!C9)/'02_Raw_Financials'!C6",
+  "06_Financial_Quality!D7": "=ABS('02_Raw_Financials'!D9)/'02_Raw_Financials'!D6",
+  "06_Financial_Quality!E7": "=ABS('02_Raw_Financials'!E9)/'02_Raw_Financials'!E6",
+  "06_Financial_Quality!F7": "=ABS('02_Raw_Financials'!F9)/'02_Raw_Financials'!F6",
+  "06_Financial_Quality!G7": "=ABS('02_Raw_Financials'!G9)/'02_Raw_Financials'!G6",
+  "06_Financial_Quality!H7": "=ABS('02_Raw_Financials'!H9)/'02_Raw_Financials'!H6",
+  "06_Financial_Quality!B8": "=ABS('02_Raw_Financials'!B10)/'02_Raw_Financials'!B6",
+  "06_Financial_Quality!C8": "=ABS('02_Raw_Financials'!C10)/'02_Raw_Financials'!C6",
+  "06_Financial_Quality!D8": "=ABS('02_Raw_Financials'!D10)/'02_Raw_Financials'!D6",
+  "06_Financial_Quality!E8": "=ABS('02_Raw_Financials'!E10)/'02_Raw_Financials'!E6",
+  "06_Financial_Quality!F8": "=ABS('02_Raw_Financials'!F10)/'02_Raw_Financials'!F6",
+  "06_Financial_Quality!G8": "=ABS('02_Raw_Financials'!G10)/'02_Raw_Financials'!G6",
+  "06_Financial_Quality!H8": "=ABS('02_Raw_Financials'!H10)/'02_Raw_Financials'!H6",
+  "06_Financial_Quality!B9": "='02_Raw_Financials'!B14/'02_Raw_Financials'!B6",
+  "06_Financial_Quality!C9": "='02_Raw_Financials'!C14/'02_Raw_Financials'!C6",
+  "06_Financial_Quality!D9": "='02_Raw_Financials'!D14/'02_Raw_Financials'!D6",
+  "06_Financial_Quality!E9": "='02_Raw_Financials'!E14/'02_Raw_Financials'!E6",
+  "06_Financial_Quality!F9": "='02_Raw_Financials'!F14/'02_Raw_Financials'!F6",
+  "06_Financial_Quality!G9": "='02_Raw_Financials'!G14/'02_Raw_Financials'!G6",
+  "06_Financial_Quality!H9": "='02_Raw_Financials'!H14/'02_Raw_Financials'!H6",
+  "06_Financial_Quality!B10": "='02_Raw_Financials'!B19/'02_Raw_Financials'!B6",
+  "06_Financial_Quality!C10": "='02_Raw_Financials'!C19/'02_Raw_Financials'!C6",
+  "06_Financial_Quality!D10": "='02_Raw_Financials'!D19/'02_Raw_Financials'!D6",
+  "06_Financial_Quality!E10": "='02_Raw_Financials'!E19/'02_Raw_Financials'!E6",
+  "06_Financial_Quality!F10": "='02_Raw_Financials'!F19/'02_Raw_Financials'!F6",
+  "06_Financial_Quality!G10": "='02_Raw_Financials'!G19/'02_Raw_Financials'!G6",
+  "06_Financial_Quality!H10": "='02_Raw_Financials'!H19/'02_Raw_Financials'!H6",
+  "06_Financial_Quality!B11": "='02_Raw_Financials'!B22/'02_Raw_Financials'!B6",
+  "06_Financial_Quality!C11": "='02_Raw_Financials'!C22/'02_Raw_Financials'!C6",
+  "06_Financial_Quality!D11": "='02_Raw_Financials'!D22/'02_Raw_Financials'!D6",
+  "06_Financial_Quality!E11": "='02_Raw_Financials'!E22/'02_Raw_Financials'!E6",
+  "06_Financial_Quality!F11": "='02_Raw_Financials'!F22/'02_Raw_Financials'!F6",
+  "06_Financial_Quality!G11": "='02_Raw_Financials'!G22/'02_Raw_Financials'!G6",
+  "06_Financial_Quality!H11": "='02_Raw_Financials'!H22/'02_Raw_Financials'!H6",
+  "06_Financial_Quality!B13": "=IF(ISNUMBER('02_Raw_Financials'!B40),'02_Raw_Financials'!B40,\"\")",
+  "06_Financial_Quality!C13": "=IF(ISNUMBER('02_Raw_Financials'!C40),'02_Raw_Financials'!C40,\"\")",
+  "06_Financial_Quality!D13": "=IF(ISNUMBER('02_Raw_Financials'!D40),'02_Raw_Financials'!D40,\"\")",
+  "06_Financial_Quality!E13": "=IF(ISNUMBER('02_Raw_Financials'!E40),'02_Raw_Financials'!E40,\"\")",
+  "06_Financial_Quality!F13": "=IF(ISNUMBER('02_Raw_Financials'!F40),'02_Raw_Financials'!F40,\"\")",
+  "06_Financial_Quality!G13": "=IF(ISNUMBER('02_Raw_Financials'!G40),'02_Raw_Financials'!G40,\"\")",
+  "06_Financial_Quality!H13": "=IF(ISNUMBER('02_Raw_Financials'!H40),'02_Raw_Financials'!H40,\"\")",
+  "06_Financial_Quality!B14": "=IF(ISNUMBER('02_Raw_Financials'!B40),'02_Raw_Financials'!B40/'02_Raw_Financials'!B19,\"\")",
+  "06_Financial_Quality!C14": "=IF(ISNUMBER('02_Raw_Financials'!C40),'02_Raw_Financials'!C40/'02_Raw_Financials'!C19,\"\")",
+  "06_Financial_Quality!D14": "=IF(ISNUMBER('02_Raw_Financials'!D40),'02_Raw_Financials'!D40/'02_Raw_Financials'!D19,\"\")",
+  "06_Financial_Quality!E14": "=IF(ISNUMBER('02_Raw_Financials'!E40),'02_Raw_Financials'!E40/'02_Raw_Financials'!E19,\"\")",
+  "06_Financial_Quality!F14": "=IF(ISNUMBER('02_Raw_Financials'!F40),'02_Raw_Financials'!F40/'02_Raw_Financials'!F19,\"\")",
+  "06_Financial_Quality!G14": "=IF(ISNUMBER('02_Raw_Financials'!G40),'02_Raw_Financials'!G40/'02_Raw_Financials'!G19,\"\")",
+  "06_Financial_Quality!H14": "=IF(ISNUMBER('02_Raw_Financials'!H40),'02_Raw_Financials'!H40/'02_Raw_Financials'!H19,\"\")",
+  "06_Financial_Quality!B15": "=IF(COUNT('02_Raw_Financials'!B41:B42)=2,-SUM('02_Raw_Financials'!B41:B42),\"\")",
+  "06_Financial_Quality!C15": "=IF(COUNT('02_Raw_Financials'!C41:C42)=2,-SUM('02_Raw_Financials'!C41:C42),\"\")",
+  "06_Financial_Quality!D15": "=IF(COUNT('02_Raw_Financials'!D41:D42)=2,-SUM('02_Raw_Financials'!D41:D42),\"\")",
+  "06_Financial_Quality!E15": "=IF(COUNT('02_Raw_Financials'!E41:E42)=2,-SUM('02_Raw_Financials'!E41:E42),\"\")",
+  "06_Financial_Quality!F15": "=IF(COUNT('02_Raw_Financials'!F41:F42)=2,-SUM('02_Raw_Financials'!F41:F42),\"\")",
+  "06_Financial_Quality!G15": "=IF(COUNT('02_Raw_Financials'!G41:G42)=2,-SUM('02_Raw_Financials'!G41:G42),\"\")",
+  "06_Financial_Quality!H15": "=IF(COUNT('02_Raw_Financials'!H41:H42)=2,-SUM('02_Raw_Financials'!H41:H42),\"\")",
+  "06_Financial_Quality!B16": "=IF(COUNT(B13,B15)=2,B13-B15,\"\")",
+  "06_Financial_Quality!C16": "=IF(COUNT(C13,C15)=2,C13-C15,\"\")",
+  "06_Financial_Quality!D16": "=IF(COUNT(D13,D15)=2,D13-D15,\"\")",
+  "06_Financial_Quality!E16": "=IF(COUNT(E13,E15)=2,E13-E15,\"\")",
+  "06_Financial_Quality!F16": "=IF(COUNT(F13,F15)=2,F13-F15,\"\")",
+  "06_Financial_Quality!G16": "=IF(COUNT(G13,G15)=2,G13-G15,\"\")",
+  "06_Financial_Quality!H16": "=IF(COUNT(H13,H15)=2,H13-H15,\"\")",
+  "06_Financial_Quality!B17": "=IF(AND(COUNT(B16)=1,'02_Raw_Financials'!B6>0),B16/'02_Raw_Financials'!B6,\"\")",
+  "06_Financial_Quality!C17": "=IF(AND(COUNT(C16)=1,'02_Raw_Financials'!C6>0),C16/'02_Raw_Financials'!C6,\"\")",
+  "06_Financial_Quality!D17": "=IF(AND(COUNT(D16)=1,'02_Raw_Financials'!D6>0),D16/'02_Raw_Financials'!D6,\"\")",
+  "06_Financial_Quality!E17": "=IF(AND(COUNT(E16)=1,'02_Raw_Financials'!E6>0),E16/'02_Raw_Financials'!E6,\"\")",
+  "06_Financial_Quality!F17": "=IF(AND(COUNT(F16)=1,'02_Raw_Financials'!F6>0),F16/'02_Raw_Financials'!F6,\"\")",
+  "06_Financial_Quality!G17": "=IF(AND(COUNT(G16)=1,'02_Raw_Financials'!G6>0),G16/'02_Raw_Financials'!G6,\"\")",
+  "06_Financial_Quality!H17": "=IF(AND(COUNT(H16)=1,'02_Raw_Financials'!H6>0),H16/'02_Raw_Financials'!H6,\"\")",
+  "06_Financial_Quality!B19": "=IF(ISNUMBER('02_Raw_Financials'!B24),'02_Raw_Financials'!B24+'02_Raw_Financials'!B25,\"\")",
+  "06_Financial_Quality!C19": "=IF(ISNUMBER('02_Raw_Financials'!C24),'02_Raw_Financials'!C24+'02_Raw_Financials'!C25,\"\")",
+  "06_Financial_Quality!D19": "=IF(ISNUMBER('02_Raw_Financials'!D24),'02_Raw_Financials'!D24+'02_Raw_Financials'!D25,\"\")",
+  "06_Financial_Quality!E19": "=IF(ISNUMBER('02_Raw_Financials'!E24),'02_Raw_Financials'!E24+'02_Raw_Financials'!E25,\"\")",
+  "06_Financial_Quality!F19": "=IF(ISNUMBER('02_Raw_Financials'!F24),'02_Raw_Financials'!F24+'02_Raw_Financials'!F25,\"\")",
+  "06_Financial_Quality!G19": "=IF(ISNUMBER('02_Raw_Financials'!G24),'02_Raw_Financials'!G24+'02_Raw_Financials'!G25,\"\")",
+  "06_Financial_Quality!H19": "=IF(ISNUMBER('02_Raw_Financials'!H24),'02_Raw_Financials'!H24+'02_Raw_Financials'!H25,\"\")",
+  "06_Financial_Quality!B20": "=IF(ISNUMBER('02_Raw_Financials'!B33),'02_Raw_Financials'!B33+'02_Raw_Financials'!B35,\"\")",
+  "06_Financial_Quality!C20": "=IF(ISNUMBER('02_Raw_Financials'!C33),'02_Raw_Financials'!C33+'02_Raw_Financials'!C35,\"\")",
+  "06_Financial_Quality!D20": "=IF(ISNUMBER('02_Raw_Financials'!D33),'02_Raw_Financials'!D33+'02_Raw_Financials'!D35,\"\")",
+  "06_Financial_Quality!E20": "=IF(ISNUMBER('02_Raw_Financials'!E33),'02_Raw_Financials'!E33+'02_Raw_Financials'!E35,\"\")",
+  "06_Financial_Quality!F20": "=IF(ISNUMBER('02_Raw_Financials'!F33),'02_Raw_Financials'!F33+'02_Raw_Financials'!F35,\"\")",
+  "06_Financial_Quality!G20": "=IF(ISNUMBER('02_Raw_Financials'!G33),'02_Raw_Financials'!G33+'02_Raw_Financials'!G35,\"\")",
+  "06_Financial_Quality!H20": "=IF(ISNUMBER('02_Raw_Financials'!H33),'02_Raw_Financials'!H33+'02_Raw_Financials'!H35,\"\")",
+  "06_Financial_Quality!B21": "=IF(ISNUMBER('02_Raw_Financials'!B27),'02_Raw_Financials'!B27,\"\")",
+  "06_Financial_Quality!C21": "=IF(ISNUMBER('02_Raw_Financials'!C27),'02_Raw_Financials'!C27,\"\")",
+  "06_Financial_Quality!D21": "=IF(ISNUMBER('02_Raw_Financials'!D27),'02_Raw_Financials'!D27,\"\")",
+  "06_Financial_Quality!E21": "=IF(ISNUMBER('02_Raw_Financials'!E27),'02_Raw_Financials'!E27,\"\")",
+  "06_Financial_Quality!F21": "=IF(ISNUMBER('02_Raw_Financials'!F27),'02_Raw_Financials'!F27,\"\")",
+  "06_Financial_Quality!G21": "=IF(ISNUMBER('02_Raw_Financials'!G27),'02_Raw_Financials'!G27,\"\")",
+  "06_Financial_Quality!H21": "=IF(ISNUMBER('02_Raw_Financials'!H27),'02_Raw_Financials'!H27,\"\")",
+  "06_Financial_Quality!B22": "=IF(ISNUMBER('02_Raw_Financials'!B43),'02_Raw_Financials'!B43,\"\")",
+  "06_Financial_Quality!C22": "=IF(ISNUMBER('02_Raw_Financials'!C43),'02_Raw_Financials'!C43,\"\")",
+  "06_Financial_Quality!D22": "=IF(ISNUMBER('02_Raw_Financials'!D43),'02_Raw_Financials'!D43,\"\")",
+  "06_Financial_Quality!E22": "=IF(ISNUMBER('02_Raw_Financials'!E43),'02_Raw_Financials'!E43,\"\")",
+  "06_Financial_Quality!F22": "=IF(ISNUMBER('02_Raw_Financials'!F43),'02_Raw_Financials'!F43,\"\")",
+  "06_Financial_Quality!G22": "=IF(ISNUMBER('02_Raw_Financials'!G43),'02_Raw_Financials'!G43,\"\")",
+  "06_Financial_Quality!H22": "=IF(ISNUMBER('02_Raw_Financials'!H43),'02_Raw_Financials'!H43,\"\")",
+  "06_Financial_Quality!B23": "=IF(ISNUMBER('02_Raw_Financials'!B37),'02_Raw_Financials'!B37/'02_Raw_Financials'!B31,\"\")",
+  "06_Financial_Quality!C23": "=IF(ISNUMBER('02_Raw_Financials'!C37),'02_Raw_Financials'!C37/'02_Raw_Financials'!C31,\"\")",
+  "06_Financial_Quality!D23": "=IF(ISNUMBER('02_Raw_Financials'!D37),'02_Raw_Financials'!D37/'02_Raw_Financials'!D31,\"\")",
+  "06_Financial_Quality!E23": "=IF(ISNUMBER('02_Raw_Financials'!E37),'02_Raw_Financials'!E37/'02_Raw_Financials'!E31,\"\")",
+  "06_Financial_Quality!F23": "=IF(ISNUMBER('02_Raw_Financials'!F37),'02_Raw_Financials'!F37/'02_Raw_Financials'!F31,\"\")",
+  "06_Financial_Quality!G23": "=IF(ISNUMBER('02_Raw_Financials'!G37),'02_Raw_Financials'!G37/'02_Raw_Financials'!G31,\"\")",
+  "06_Financial_Quality!H23": "=IF(ISNUMBER('02_Raw_Financials'!H37),'02_Raw_Financials'!H37/'02_Raw_Financials'!H31,\"\")",
+  "08_Scenarios!B5": "='03_Raw_IP'!F6",
+  "08_Scenarios!C5": "=IF(AND(COUNT('07_Assumptions'!B5)=1,'07_Assumptions'!B5>=-1),$B5*(1+'07_Assumptions'!B5),\"\")",
+  "08_Scenarios!D5": "=IF(AND(COUNT('07_Assumptions'!C5)=1,'07_Assumptions'!C5>=-1),$B5*(1+'07_Assumptions'!C5),\"\")",
+  "08_Scenarios!E5": "=IF(AND(COUNT('07_Assumptions'!D5)=1,'07_Assumptions'!D5>=-1),$B5*(1+'07_Assumptions'!D5),\"\")",
+  "08_Scenarios!B6": "='03_Raw_IP'!F12",
+  "08_Scenarios!C6": "=IF(AND(COUNT('07_Assumptions'!B6)=1,'07_Assumptions'!B6>=-1),$B6*(1+'07_Assumptions'!B6),\"\")",
+  "08_Scenarios!D6": "=IF(AND(COUNT('07_Assumptions'!C6)=1,'07_Assumptions'!C6>=-1),$B6*(1+'07_Assumptions'!C6),\"\")",
+  "08_Scenarios!E6": "=IF(AND(COUNT('07_Assumptions'!D6)=1,'07_Assumptions'!D6>=-1),$B6*(1+'07_Assumptions'!D6),\"\")",
+  "08_Scenarios!B7": "='03_Raw_IP'!F23-'03_Raw_IP'!F6-'03_Raw_IP'!F12",
+  "08_Scenarios!C7": "=IF(AND(COUNT('07_Assumptions'!B7)=1,'07_Assumptions'!B7>=-1),$B7*(1+'07_Assumptions'!B7),\"\")",
+  "08_Scenarios!D7": "=IF(AND(COUNT('07_Assumptions'!C7)=1,'07_Assumptions'!C7>=-1),$B7*(1+'07_Assumptions'!C7),\"\")",
+  "08_Scenarios!E7": "=IF(AND(COUNT('07_Assumptions'!D7)=1,'07_Assumptions'!D7>=-1),$B7*(1+'07_Assumptions'!D7),\"\")",
+  "08_Scenarios!B8": "=SUM(B5:B7)",
+  "08_Scenarios!C8": "=IF(COUNT(C5:C7)=3,SUM(C5:C7),\"\")",
+  "08_Scenarios!D8": "=IF(COUNT(D5:D7)=3,SUM(D5:D7),\"\")",
+  "08_Scenarios!E8": "=IF(COUNT(E5:E7)=3,SUM(E5:E7),\"\")",
+  "08_Scenarios!C9": "=IF(COUNT(C8)=1,C8/$B$8-1,\"\")",
+  "08_Scenarios!D9": "=IF(COUNT(D8)=1,D8/$B$8-1,\"\")",
+  "08_Scenarios!E9": "=IF(COUNT(E8)=1,E8/$B$8-1,\"\")",
+  "08_Scenarios!B10": "='02_Raw_Financials'!F14/'02_Raw_Financials'!F6",
+  "08_Scenarios!C10": "=IF(COUNT('07_Assumptions'!B8)=1,$B$10+'07_Assumptions'!B8,\"\")",
+  "08_Scenarios!D10": "=IF(COUNT('07_Assumptions'!C8)=1,$B$10+'07_Assumptions'!C8,\"\")",
+  "08_Scenarios!E10": "=IF(COUNT('07_Assumptions'!D8)=1,$B$10+'07_Assumptions'!D8,\"\")",
+  "08_Scenarios!B11": "='02_Raw_Financials'!F14",
+  "08_Scenarios!C11": "=IF(COUNT(C8,C10)=2,C8*C10,\"\")",
+  "08_Scenarios!D11": "=IF(COUNT(D8,D10)=2,D8*D10,\"\")",
+  "08_Scenarios!E11": "=IF(COUNT(E8,E10)=2,E8*E10,\"\")",
+  "08_Scenarios!C12": "=IF(COUNT(C11)=1,C11/$B$11-1,\"\")",
+  "08_Scenarios!D12": "=IF(COUNT(D11)=1,D11/$B$11-1,\"\")",
+  "08_Scenarios!E12": "=IF(COUNT(E11)=1,E11/$B$11-1,\"\")",
+  "08_Scenarios!B16": "=$B$5*A16",
+  "08_Scenarios!C16": "=$B$8-$B$5",
+  "08_Scenarios!D16": "=-B16/C16",
+  "08_Scenarios!E16": "=($B$5*(1+A16))/$B$8",
+  "08_Scenarios!B17": "=$B$5*A17",
+  "08_Scenarios!C17": "=$B$8-$B$5",
+  "08_Scenarios!D17": "=-B17/C17",
+  "08_Scenarios!E17": "=($B$5*(1+A17))/$B$8",
+  "08_Scenarios!B18": "=$B$5*A18",
+  "08_Scenarios!C18": "=$B$8-$B$5",
+  "08_Scenarios!D18": "=-B18/C18",
+  "08_Scenarios!E18": "=($B$5*(1+A18))/$B$8",
+  "08_Scenarios!B19": "=$B$5*A19",
+  "08_Scenarios!C19": "=$B$8-$B$5",
+  "08_Scenarios!D19": "=-B19/C19",
+  "08_Scenarios!E19": "=($B$5*(1+A19))/$B$8",
+  "08_Scenarios!B20": "=$B$5*A20",
+  "08_Scenarios!C20": "=$B$8-$B$5",
+  "08_Scenarios!D20": "=-B20/C20",
+  "08_Scenarios!E20": "=($B$5*(1+A20))/$B$8",
+  "08_Scenarios!A22": "=IF(AND(COUNT('07_Assumptions'!B12)=1,'07_Assumptions'!B12>=-1,'07_Assumptions'!B12<=0),'07_Assumptions'!B12,\"\")",
+  "08_Scenarios!B22": "=IF(COUNT(A22)=1,$B$5*A22,\"\")",
+  "08_Scenarios!C22": "=$B$8-$B$5",
+  "08_Scenarios!D22": "=IF(COUNT(A22)=1,-B22/C22,\"\")",
+  "08_Scenarios!E22": "=IF(COUNT(A22)=1,($B$5*(1+A22))/$B$8,\"\")",
+  "09_Checks!B4": "=IF(COUNTIF(I7:I20,\"PASS\")=14,\"PASS\",\"FAIL\")",
+  "09_Checks!B7": "='02_Raw_Financials'!B6+'02_Raw_Financials'!B7-'02_Raw_Financials'!B8",
+  "09_Checks!C7": "='02_Raw_Financials'!C6+'02_Raw_Financials'!C7-'02_Raw_Financials'!C8",
+  "09_Checks!D7": "='02_Raw_Financials'!D6+'02_Raw_Financials'!D7-'02_Raw_Financials'!D8",
+  "09_Checks!E7": "='02_Raw_Financials'!E6+'02_Raw_Financials'!E7-'02_Raw_Financials'!E8",
+  "09_Checks!F7": "='02_Raw_Financials'!F6+'02_Raw_Financials'!F7-'02_Raw_Financials'!F8",
+  "09_Checks!G7": "='02_Raw_Financials'!G6+'02_Raw_Financials'!G7-'02_Raw_Financials'!G8",
+  "09_Checks!H7": "='02_Raw_Financials'!H6+'02_Raw_Financials'!H7-'02_Raw_Financials'!H8",
+  "09_Checks!I7": "=IF(AND(COUNT(B7:H7)=7,MAX(B7:H7)=0,MIN(B7:H7)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!B8": "=SUM('02_Raw_Financials'!B8:B13)-'02_Raw_Financials'!B14",
+  "09_Checks!C8": "=SUM('02_Raw_Financials'!C8:C13)-'02_Raw_Financials'!C14",
+  "09_Checks!D8": "=SUM('02_Raw_Financials'!D8:D13)-'02_Raw_Financials'!D14",
+  "09_Checks!E8": "=SUM('02_Raw_Financials'!E8:E13)-'02_Raw_Financials'!E14",
+  "09_Checks!F8": "=SUM('02_Raw_Financials'!F8:F13)-'02_Raw_Financials'!F14",
+  "09_Checks!G8": "=SUM('02_Raw_Financials'!G8:G13)-'02_Raw_Financials'!G14",
+  "09_Checks!H8": "=SUM('02_Raw_Financials'!H8:H13)-'02_Raw_Financials'!H14",
+  "09_Checks!I8": "=IF(AND(COUNT(B8:H8)=7,MAX(B8:H8)=0,MIN(B8:H8)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!B9": "='02_Raw_Financials'!B19+'02_Raw_Financials'!B21-'02_Raw_Financials'!B22",
+  "09_Checks!C9": "='02_Raw_Financials'!C19+'02_Raw_Financials'!C21-'02_Raw_Financials'!C22",
+  "09_Checks!D9": "='02_Raw_Financials'!D19+'02_Raw_Financials'!D21-'02_Raw_Financials'!D22",
+  "09_Checks!E9": "='02_Raw_Financials'!E19+'02_Raw_Financials'!E21-'02_Raw_Financials'!E22",
+  "09_Checks!F9": "='02_Raw_Financials'!F19+'02_Raw_Financials'!F21-'02_Raw_Financials'!F22",
+  "09_Checks!G9": "='02_Raw_Financials'!G19+'02_Raw_Financials'!G21-'02_Raw_Financials'!G22",
+  "09_Checks!H9": "='02_Raw_Financials'!H19+'02_Raw_Financials'!H21-'02_Raw_Financials'!H22",
+  "09_Checks!I9": "=IF(AND(COUNT(B9:H9)=7,MAX(B9:H9)=0,MIN(B9:H9)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!B10": "='02_Raw_Financials'!B31-('02_Raw_Financials'!B37+'02_Raw_Financials'!B38)",
+  "09_Checks!C10": "='02_Raw_Financials'!C31-('02_Raw_Financials'!C37+'02_Raw_Financials'!C38)",
+  "09_Checks!D10": "='02_Raw_Financials'!D31-('02_Raw_Financials'!D37+'02_Raw_Financials'!D38)",
+  "09_Checks!E10": "='02_Raw_Financials'!E31-('02_Raw_Financials'!E37+'02_Raw_Financials'!E38)",
+  "09_Checks!F10": "='02_Raw_Financials'!F31-('02_Raw_Financials'!F37+'02_Raw_Financials'!F38)",
+  "09_Checks!G10": "='02_Raw_Financials'!G31-'02_Raw_Financials'!G37-'02_Raw_Financials'!G38",
+  "09_Checks!H10": "='02_Raw_Financials'!H31-('02_Raw_Financials'!H37+'02_Raw_Financials'!H38)",
+  "09_Checks!I10": "=IF(AND(COUNT(B10:H10)=7,MAX(B10:H10)=0,MIN(B10:H10)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!B11": "='03_Raw_IP'!B23-'02_Raw_Financials'!B6",
+  "09_Checks!C11": "='03_Raw_IP'!C23-'02_Raw_Financials'!C6",
+  "09_Checks!D11": "='03_Raw_IP'!D23-'02_Raw_Financials'!D6",
+  "09_Checks!E11": "='03_Raw_IP'!E23-'02_Raw_Financials'!E6",
+  "09_Checks!F11": "='03_Raw_IP'!F23-'02_Raw_Financials'!F6",
+  "09_Checks!G11": "='03_Raw_IP'!G23-'02_Raw_Financials'!G6",
+  "09_Checks!H11": "='03_Raw_IP'!H23-'02_Raw_Financials'!H6",
+  "09_Checks!I11": "=IF(AND(COUNT(B11:H11)=7,MAX(B11:H11)=0,MIN(B11:H11)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!B12": "='04_Raw_Geography'!B7-'02_Raw_Financials'!B6",
+  "09_Checks!C12": "='04_Raw_Geography'!C7-'02_Raw_Financials'!C6",
+  "09_Checks!D12": "='04_Raw_Geography'!D7-'02_Raw_Financials'!D6",
+  "09_Checks!E12": "='04_Raw_Geography'!E7-'02_Raw_Financials'!E6",
+  "09_Checks!I12": "=IF(AND(COUNT(B12:H12)=4,MAX(B12:H12)=0,MIN(B12:H12)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!E13": "='04_Raw_Geography'!B17-'02_Raw_Financials'!E6",
+  "09_Checks!F13": "='04_Raw_Geography'!C17-'02_Raw_Financials'!F6",
+  "09_Checks!G13": "='04_Raw_Geography'!D17-'02_Raw_Financials'!G6",
+  "09_Checks!H13": "='04_Raw_Geography'!E17-'02_Raw_Financials'!H6",
+  "09_Checks!I13": "=IF(AND(COUNT(B13:H13)=4,MAX(B13:H13)=0,MIN(B13:H13)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!E14": "='04_Raw_Geography'!E7-'04_Raw_Geography'!B17",
+  "09_Checks!I14": "=IF(AND(COUNT(B14:H14)=1,MAX(B14:H14)=0,MIN(B14:H14)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!B15": "=38-COUNT('02_Raw_Financials'!B6:B22,'02_Raw_Financials'!B24:B38,'02_Raw_Financials'!B40:B45)",
+  "09_Checks!C15": "=38-COUNT('02_Raw_Financials'!C6:C22,'02_Raw_Financials'!C24:C38,'02_Raw_Financials'!C40:C45)",
+  "09_Checks!D15": "=38-COUNT('02_Raw_Financials'!D6:D22,'02_Raw_Financials'!D24:D38,'02_Raw_Financials'!D40:D45)",
+  "09_Checks!E15": "=38-COUNT('02_Raw_Financials'!E6:E22,'02_Raw_Financials'!E24:E38,'02_Raw_Financials'!E40:E45)",
+  "09_Checks!F15": "=38-COUNT('02_Raw_Financials'!F6:F22,'02_Raw_Financials'!F24:F38,'02_Raw_Financials'!F40:F45)",
+  "09_Checks!G15": "=38-COUNT('02_Raw_Financials'!G6:G22,'02_Raw_Financials'!G24:G38,'02_Raw_Financials'!G40:G45)",
+  "09_Checks!H15": "=38-COUNT('02_Raw_Financials'!H6:H22,'02_Raw_Financials'!H24:H38,'02_Raw_Financials'!H40:H45)",
+  "09_Checks!I15": "=IF(AND(COUNT(B15:H15)=7,MAX(B15:H15)=0,MIN(B15:H15)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!B16": "='02_Raw_Financials'!B17+'02_Raw_Financials'!B18-'02_Raw_Financials'!B19",
+  "09_Checks!C16": "='02_Raw_Financials'!C17+'02_Raw_Financials'!C18-'02_Raw_Financials'!C19",
+  "09_Checks!D16": "='02_Raw_Financials'!D17+'02_Raw_Financials'!D18-'02_Raw_Financials'!D19",
+  "09_Checks!E16": "='02_Raw_Financials'!E17+'02_Raw_Financials'!E18-'02_Raw_Financials'!E19",
+  "09_Checks!F16": "='02_Raw_Financials'!F17+'02_Raw_Financials'!F18-'02_Raw_Financials'!F19",
+  "09_Checks!G16": "='02_Raw_Financials'!G17+'02_Raw_Financials'!G18-'02_Raw_Financials'!G19",
+  "09_Checks!H16": "='02_Raw_Financials'!H17+'02_Raw_Financials'!H18-'02_Raw_Financials'!H19",
+  "09_Checks!I16": "=IF(AND(COUNT(B16:H16)=7,MAX(B16:H16)=0,MIN(B16:H16)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!B17": "=SUM('02_Raw_Financials'!B14:B16)-'02_Raw_Financials'!B17",
+  "09_Checks!C17": "=SUM('02_Raw_Financials'!C14:C16)-'02_Raw_Financials'!C17",
+  "09_Checks!D17": "=SUM('02_Raw_Financials'!D14:D16)-'02_Raw_Financials'!D17",
+  "09_Checks!E17": "=SUM('02_Raw_Financials'!E14:E16)-'02_Raw_Financials'!E17",
+  "09_Checks!F17": "=SUM('02_Raw_Financials'!F14:F16)-'02_Raw_Financials'!F17",
+  "09_Checks!G17": "=SUM('02_Raw_Financials'!G14:G16)-'02_Raw_Financials'!G17",
+  "09_Checks!H17": "=SUM('02_Raw_Financials'!H14:H16)-'02_Raw_Financials'!H17",
+  "09_Checks!I17": "=IF(AND(COUNT(B17:H17)=7,MAX(B17:H17)=0,MIN(B17:H17)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!E18": "=MAX(ABS('04_Raw_Geography'!B13-'04_Raw_Geography'!B21-'04_Raw_Geography'!B22-'04_Raw_Geography'!B37),ABS('04_Raw_Geography'!B14-'04_Raw_Geography'!B23-'04_Raw_Geography'!B24-'04_Raw_Geography'!B38),ABS('04_Raw_Geography'!B15-'04_Raw_Geography'!B25-'04_Raw_Geography'!B26-'04_Raw_Geography'!B39),ABS('04_Raw_Geography'!B16-'04_Raw_Geography'!B27-'04_Raw_Geography'!B28-'04_Raw_Geography'!B40))",
+  "09_Checks!F18": "=MAX(ABS('04_Raw_Geography'!C13-'04_Raw_Geography'!C21-'04_Raw_Geography'!C22-'04_Raw_Geography'!C37),ABS('04_Raw_Geography'!C14-'04_Raw_Geography'!C23-'04_Raw_Geography'!C24-'04_Raw_Geography'!C38),ABS('04_Raw_Geography'!C15-'04_Raw_Geography'!C25-'04_Raw_Geography'!C26-'04_Raw_Geography'!C39),ABS('04_Raw_Geography'!C16-'04_Raw_Geography'!C27-'04_Raw_Geography'!C28-'04_Raw_Geography'!C40))",
+  "09_Checks!G18": "=MAX(ABS('04_Raw_Geography'!D13-'04_Raw_Geography'!D21-'04_Raw_Geography'!D22-'04_Raw_Geography'!D37),ABS('04_Raw_Geography'!D14-'04_Raw_Geography'!D23-'04_Raw_Geography'!D24-'04_Raw_Geography'!D38),ABS('04_Raw_Geography'!D15-'04_Raw_Geography'!D25-'04_Raw_Geography'!D26-'04_Raw_Geography'!D39),ABS('04_Raw_Geography'!D16-'04_Raw_Geography'!D27-'04_Raw_Geography'!D28-'04_Raw_Geography'!D40))",
+  "09_Checks!H18": "=MAX(ABS('04_Raw_Geography'!E13-'04_Raw_Geography'!E21-'04_Raw_Geography'!E22-'04_Raw_Geography'!E37),ABS('04_Raw_Geography'!E14-'04_Raw_Geography'!E23-'04_Raw_Geography'!E24-'04_Raw_Geography'!E38),ABS('04_Raw_Geography'!E15-'04_Raw_Geography'!E25-'04_Raw_Geography'!E26-'04_Raw_Geography'!E39),ABS('04_Raw_Geography'!E16-'04_Raw_Geography'!E27-'04_Raw_Geography'!E28-'04_Raw_Geography'!E40))",
+  "09_Checks!I18": "=IF(AND(COUNT(B18:H18)=4,MAX(B18:H18)=0,MIN(B18:H18)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!B19": "=ROUND('06_Financial_Quality'!B17*'02_Raw_Financials'!B6-SUM('02_Raw_Financials'!B40:B42),6)",
+  "09_Checks!C19": "=ROUND('06_Financial_Quality'!C17*'02_Raw_Financials'!C6-SUM('02_Raw_Financials'!C40:C42),6)",
+  "09_Checks!D19": "=ROUND('06_Financial_Quality'!D17*'02_Raw_Financials'!D6-SUM('02_Raw_Financials'!D40:D42),6)",
+  "09_Checks!E19": "=ROUND('06_Financial_Quality'!E17*'02_Raw_Financials'!E6-SUM('02_Raw_Financials'!E40:E42),6)",
+  "09_Checks!F19": "=ROUND('06_Financial_Quality'!F17*'02_Raw_Financials'!F6-SUM('02_Raw_Financials'!F40:F42),6)",
+  "09_Checks!G19": "=ROUND('06_Financial_Quality'!G17*'02_Raw_Financials'!G6-SUM('02_Raw_Financials'!G40:G42),6)",
+  "09_Checks!H19": "=ROUND('06_Financial_Quality'!H17*'02_Raw_Financials'!H6-SUM('02_Raw_Financials'!H40:H42),6)",
+  "09_Checks!I19": "=IF(AND(COUNT(B19:H19)=7,MAX(B19:H19)=0,MIN(B19:H19)=0),\"PASS\",\"FAIL\")",
+  "09_Checks!G20": "='02_Raw_Financials'!G51-'02_Raw_Financials'!G40",
+  "09_Checks!H20": "='02_Raw_Financials'!H51-'02_Raw_Financials'!H40",
+  "09_Checks!I20": "=IF(AND(COUNT(G20:H20)=2,G20=0,H20=0),\"PASS\",\"FAIL\")"
+ },
+ "headers": {
+  "02_Raw_Financials!A1": "02. Raw Consolidated Financial Statements (Unit: RMB'000 unless noted)",
+  "02_Raw_Financials!A2": "Blue amounts follow the cited tables. Cash outflows are negative. B:C use SRC-01, D:E SRC-03, F SRC-05 and G:H SRC-07 unless noted.",
+  "02_Raw_Financials!A4": "Line Item (RMB'000)",
+  "02_Raw_Financials!B4": "FY2021",
+  "02_Raw_Financials!C4": "FY2022",
+  "02_Raw_Financials!D4": "FY2023",
+  "02_Raw_Financials!E4": "FY2024",
+  "02_Raw_Financials!F4": "FY2025",
+  "02_Raw_Financials!G4": "2025 H1",
+  "02_Raw_Financials!H4": "2026 H1",
+  "02_Raw_Financials!I4": "Source & Page",
+  "02_Raw_Financials!A5": "A. Consolidated Statement of Profit or Loss",
+  "02_Raw_Financials!A6": "Revenue",
+  "02_Raw_Financials!I6": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A7": "Cost of sales",
+  "02_Raw_Financials!I7": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A8": "Gross profit (Reported)",
+  "02_Raw_Financials!I8": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A9": "Distribution and selling expenses",
+  "02_Raw_Financials!I9": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A10": "General and administrative expenses",
+  "02_Raw_Financials!I10": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A11": "Impairment (losses)/reversal on financial assets",
+  "02_Raw_Financials!I11": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A12": "Other income",
+  "02_Raw_Financials!I12": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A13": "Other (losses)/gains - net",
+  "02_Raw_Financials!I13": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A14": "Operating profit (Reported)",
+  "02_Raw_Financials!I14": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A15": "Finance income - net",
+  "02_Raw_Financials!I15": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A16": "Share of profit of equity-accounted investments",
+  "02_Raw_Financials!I16": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A17": "Profit before income tax",
+  "02_Raw_Financials!I17": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A18": "Income tax expense",
+  "02_Raw_Financials!I18": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A19": "Profit for the year/period",
+  "02_Raw_Financials!I19": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A20": "Profit attributable to owners of the Company",
+  "02_Raw_Financials!I20": "SRC-01/03/05/07 p.2",
+  "02_Raw_Financials!A21": "Share-based payment expenses (Non-IFRS adj.)",
+  "02_Raw_Financials!I21": "01 p25, 03 p34, 05 p37, 07 p34",
+  "02_Raw_Financials!A22": "Non-IFRS adjusted net profit (Reported)",
+  "02_Raw_Financials!I22": "01 p25, 03 p34, 05 p37, 07 p34",
+  "02_Raw_Financials!A23": "B. Consolidated Balance Sheet Highlights (As at Period End)",
+  "02_Raw_Financials!A24": "Cash and cash equivalents",
+  "02_Raw_Financials!I24": "01/03/05/07 p4. G uses SRC-09 p56",
+  "02_Raw_Financials!A25": "Term deposits (>3m and <=1y)",
+  "02_Raw_Financials!I25": "01/03/05/07 p4. G uses SRC-09 p56",
+  "02_Raw_Financials!A26": "Trade receivables",
+  "02_Raw_Financials!I26": "01/03/05/07 p4. G uses SRC-09 p56",
+  "02_Raw_Financials!A27": "Inventories",
+  "02_Raw_Financials!I27": "01/03/05/07 p4. G uses SRC-09 p56",
+  "02_Raw_Financials!A28": "Total current assets",
+  "02_Raw_Financials!I28": "01/03/05/07 p4. G uses SRC-09 p56",
+  "02_Raw_Financials!A29": "Right-of-use assets",
+  "02_Raw_Financials!I29": "01/03/05/07 p4. G uses SRC-09 p56",
+  "02_Raw_Financials!A30": "Total non-current assets",
+  "02_Raw_Financials!I30": "01/03/05/07 p4. G uses SRC-09 p56",
+  "02_Raw_Financials!A31": "Total assets",
+  "02_Raw_Financials!I31": "01/03/05/07 p4. G uses SRC-09 p56",
+  "02_Raw_Financials!A32": "Trade payables",
+  "02_Raw_Financials!I32": "01/03/05/07 p5. G uses SRC-09 p57",
+  "02_Raw_Financials!A33": "Lease liabilities - current",
+  "02_Raw_Financials!I33": "01/03/05/07 p5. G uses SRC-09 p57",
+  "02_Raw_Financials!A34": "Total current liabilities",
+  "02_Raw_Financials!I34": "01/03/05/07 p5. G uses SRC-09 p57",
+  "02_Raw_Financials!A35": "Lease liabilities - non-current",
+  "02_Raw_Financials!I35": "01/03/05/07 p5. G uses SRC-09 p57",
+  "02_Raw_Financials!A36": "Total non-current liabilities",
+  "02_Raw_Financials!I36": "01/03/05/07 p5. G uses SRC-09 p57",
+  "02_Raw_Financials!A37": "Total liabilities",
+  "02_Raw_Financials!I37": "01/03/05/07 p5. G uses SRC-09 p57",
+  "02_Raw_Financials!A38": "Total equity",
+  "02_Raw_Financials!I38": "01/03/05/07 p5. G uses SRC-09 p56",
+  "02_Raw_Financials!A39": "C. Cash Flow & Working Capital Metrics",
+  "02_Raw_Financials!A40": "Net cash generated from operating activities (OCF)",
+  "02_Raw_Financials!I40": "02 p186, 04 p196, 06 p226, 10 p70",
+  "02_Raw_Financials!A41": "Purchases of property, plant and equipment (CapEx - PPE)",
+  "02_Raw_Financials!I41": "02 p186, 04 p196, 06 p226, 10 p70",
+  "02_Raw_Financials!A42": "Purchases of intangible assets (CapEx - Intangibles)",
+  "02_Raw_Financials!I42": "02 p186, 04 p196, 06 p226, 10 p70",
+  "02_Raw_Financials!A43": "Inventory turnover days (Disclosed, days)",
+  "02_Raw_Financials!I43": "01 p26, 03 p34, 05 p38, 09 p30, 07 p35",
+  "02_Raw_Financials!A44": "Trade receivables turnover days (Disclosed, days)",
+  "02_Raw_Financials!I44": "01 p26, 03 p34, 05 p38, 09 p30, 07 p35",
+  "02_Raw_Financials!A45": "Trade payables turnover days (Disclosed, days)",
+  "02_Raw_Financials!I45": "01 p26, 03 p35, 05 p39, 09 p30, 07 p35. See SRC-09 caveat.",
+  "02_Raw_Financials!A47": "D. Half-year operating cash flow (RMB thousands)",
+  "02_Raw_Financials!G47": "2025 H1",
+  "02_Raw_Financials!H47": "2026 H1",
+  "02_Raw_Financials!A48": "Cash generated from operations",
+  "02_Raw_Financials!I48": "SRC-10 PDF p70",
+  "02_Raw_Financials!A49": "Interest received",
+  "02_Raw_Financials!I49": "SRC-10 PDF p70",
+  "02_Raw_Financials!A50": "Income tax paid",
+  "02_Raw_Financials!I50": "SRC-10 PDF p70",
+  "02_Raw_Financials!A51": "Net operating cash flow reconstructed",
+  "02_Raw_Financials!I51": "Compare with reported cash flow in row 40.",
+  "03_Raw_IP!A1": "03. Raw Revenue Breakdown by IP (Unit: RMB'000)",
+  "03_Raw_IP!A2": "PDF pages by column: B:C SRC-01 p22, D:E SRC-03 p30, F SRC-05 p33, G:H SRC-07 p30. Exceptions below. Blanks mean no separate figure in these tables.",
+  "03_Raw_IP!A4": "IP / Product Category (RMB'000)",
+  "03_Raw_IP!B4": "FY2021",
+  "03_Raw_IP!C4": "FY2022",
+  "03_Raw_IP!D4": "FY2023",
+  "03_Raw_IP!E4": "FY2024",
+  "03_Raw_IP!F4": "FY2025",
+  "03_Raw_IP!G4": "2025 H1",
+  "03_Raw_IP!H4": "2026 H1",
+  "03_Raw_IP!I4": "Source & Classification Note",
+  "03_Raw_IP!A5": "A. Individually Disclosed Core Artist IPs (2021–2022: Proprietary + Exclusive Licensed IPs)",
+  "03_Raw_IP!A6": "THE MONSTERS",
+  "03_Raw_IP!I6": "2021–22 under Exclusive Licensed (SRC-01 p.22); 2023–26H1 under Artist IPs",
+  "03_Raw_IP!A7": "MOLLY",
+  "03_Raw_IP!I7": "Disclosed in all periods (SRC-01/03/05/07)",
+  "03_Raw_IP!A8": "SKULLPANDA",
+  "03_Raw_IP!I8": "Disclosed in all periods (SRC-01/03/05/07)",
+  "03_Raw_IP!A9": "DIMOO",
+  "03_Raw_IP!I9": "Disclosed in all periods (SRC-01/03/05/07)",
+  "03_Raw_IP!A10": "CRYBABY",
+  "03_Raw_IP!I10": "Separately disclosed from FY2023 onward (SRC-03 p.30)",
+  "03_Raw_IP!A11": "HIRONO",
+  "03_Raw_IP!I11": "Disclosed in all periods (SRC-01/03/05/07)",
+  "03_Raw_IP!A12": "Twinkle Twinkle",
+  "03_Raw_IP!I12": "E uses SRC-05 p33 comparative. First separate figure in this series.",
+  "03_Raw_IP!A13": "HACIPUPU",
+  "03_Raw_IP!I13": "G from SRC-09 p24. H has no separate amount.",
+  "03_Raw_IP!A14": "Zsiga",
+  "03_Raw_IP!I14": "Disclosed FY2023–24 (SRC-03 p.30) & 2025H1–26H1 (SRC-07 p.30)",
+  "03_Raw_IP!A15": "Sweet Bean",
+  "03_Raw_IP!I15": "No separate figure after FY2022 in these tables.",
+  "03_Raw_IP!A16": "PUCKY",
+  "03_Raw_IP!I16": "Disclosed FY2021–22 under Exclusive Licensed (SRC-01 p.22)",
+  "03_Raw_IP!A17": "Other Artist / Proprietary & Exclusive IPs (Residual)",
+  "03_Raw_IP!I17": "See rows 26–30 for combined and residual figures.",
+  "03_Raw_IP!A18": "Subtotal: Artist IPs (incl. 2021–22 Prop + Excl)",
+  "03_Raw_IP!I18": "Formula check: matches reported Artist IPs (2023–26H1) & Prop+Excl (2021–22)",
+  "03_Raw_IP!A19": "B. Licensed IPs & External Procurement",
+  "03_Raw_IP!A20": "Licensed IPs (2021–22: Non-exclusive Licensed IPs)",
+  "03_Raw_IP!I20": "SRC-01 p.22; SRC-03 p.30; SRC-05 p.33; SRC-07 p.30",
+  "03_Raw_IP!A21": "Subtotal: Proprietary Products",
+  "03_Raw_IP!I21": "Formula check: matches reported Proprietary Products",
+  "03_Raw_IP!A22": "External procurement, consignment & others",
+  "03_Raw_IP!I22": "Legacy figures combine external procurement and others.",
+  "03_Raw_IP!A23": "Total Group Revenue (Sum Check)",
+  "03_Raw_IP!I23": "Reconciled to 02_Raw_Financials Row 6 in 09_Checks",
+  "03_Raw_IP!A25": "Components for matching IP disclosures (RMB thousands)",
+  "03_Raw_IP!A26": "Other proprietary IPs",
+  "03_Raw_IP!I26": "SRC-01 p22",
+  "03_Raw_IP!A27": "Other exclusive IPs",
+  "03_Raw_IP!I27": "SRC-01 p22",
+  "03_Raw_IP!A28": "External procurement and consignment",
+  "03_Raw_IP!I28": "SRC-01 p22",
+  "03_Raw_IP!A29": "Others",
+  "03_Raw_IP!I29": "SRC-01 p22",
+  "03_Raw_IP!A30": "Other artist IPs before separate disclosure",
+  "03_Raw_IP!I30": "E from SRC-03 p30. G from SRC-07 p30.",
+  "04_Raw_Geography!A1": "04. Raw Geographic & Channel Breakdown (Unit: RMB'000)",
+  "04_Raw_Geography!A2": "CRITICAL: Presented as TWO separate tables because POP MART reclassified Hong Kong, Macao & Taiwan from Overseas into 'The PRC' starting FY2025.",
+  "04_Raw_Geography!A4": "Table A: Legacy 2-Region Basis (RMB'000)",
+  "04_Raw_Geography!B4": "FY2021",
+  "04_Raw_Geography!C4": "FY2022",
+  "04_Raw_Geography!D4": "FY2023",
+  "04_Raw_Geography!E4": "FY2024 (Orig)",
+  "04_Raw_Geography!F4": "Source & Page",
+  "04_Raw_Geography!A5": "Mainland China",
+  "04_Raw_Geography!F5": "01 p18, 03 p25",
+  "04_Raw_Geography!A6": "Hong Kong, Macao, Taiwan & Overseas",
+  "04_Raw_Geography!F6": "01 p18, 03 p25",
+  "04_Raw_Geography!A7": "Total Revenue (Legacy Basis Sum)",
+  "04_Raw_Geography!F7": "Reconciled in 09_Checks",
+  "04_Raw_Geography!A8": "Overseas & HKMT Share (%)",
+  "04_Raw_Geography!F8": "Formula",
+  "04_Raw_Geography!A11": "Table B: New 4-Region Basis (RMB'000)",
+  "04_Raw_Geography!B11": "FY2024 (Restated)",
+  "04_Raw_Geography!C11": "FY2025",
+  "04_Raw_Geography!D11": "2025 H1",
+  "04_Raw_Geography!E11": "2026 H1",
+  "04_Raw_Geography!F11": "2026 H1 YoY %",
+  "04_Raw_Geography!G11": "2026 Q3 YoY (Unaudited)",
+  "04_Raw_Geography!H11": "Source & Page",
+  "04_Raw_Geography!A12": "1. Revenue by Region (RMB'000)",
+  "04_Raw_Geography!A13": "The PRC (Chinese Mainland + HK, Macao & Taiwan)",
+  "04_Raw_Geography!H13": "SRC-05 p.28; SRC-07 p.25; SRC-08 p.1",
+  "04_Raw_Geography!A14": "Asia Pacific (ex-PRC Asia & Oceania)",
+  "04_Raw_Geography!H14": "SRC-05 p.30; SRC-07 p.27; SRC-08 p.1",
+  "04_Raw_Geography!A15": "Americas",
+  "04_Raw_Geography!H15": "SRC-05 p.31; SRC-07 p.28; SRC-08 p.1",
+  "04_Raw_Geography!A16": "Europe and other regions",
+  "04_Raw_Geography!H16": "SRC-05 p.32; SRC-07 p.29; SRC-08 p.1",
+  "04_Raw_Geography!A17": "Total Group Revenue (4-Region Sum)",
+  "04_Raw_Geography!H17": "Q3 range from SRC-08 p1",
+  "04_Raw_Geography!A18": "Non-PRC Overseas Subtotal (APAC + Americas + Europe)",
+  "04_Raw_Geography!G18": "N/A (see regions)",
+  "04_Raw_Geography!H18": "Formula",
+  "04_Raw_Geography!A19": "Non-PRC revenue share (F shows change in pp)",
+  "04_Raw_Geography!G19": "",
+  "04_Raw_Geography!H19": "Formula",
+  "04_Raw_Geography!A20": "2. Online vs. Offline Channel Divergence by Region (RMB'000)",
+  "04_Raw_Geography!A21": "PRC - Offline Channels",
+  "04_Raw_Geography!H21": "SRC-05 p.28; SRC-07 p.25; SRC-08 p.1",
+  "04_Raw_Geography!A22": "PRC - Online Channels",
+  "04_Raw_Geography!H22": "SRC-05 p.28; SRC-07 p.25; SRC-08 p.1",
+  "04_Raw_Geography!A23": "Asia Pacific - Offline Channels",
+  "04_Raw_Geography!G23": "Not disclosed",
+  "04_Raw_Geography!H23": "SRC-05 p.30; SRC-07 p.27",
+  "04_Raw_Geography!A24": "Asia Pacific - Online Channels",
+  "04_Raw_Geography!G24": "Not disclosed",
+  "04_Raw_Geography!H24": "SRC-05 p.30; SRC-07 p.27",
+  "04_Raw_Geography!A25": "Americas - Offline Channels",
+  "04_Raw_Geography!G25": "Not disclosed",
+  "04_Raw_Geography!H25": "SRC-05 p.31; SRC-07 p.28",
+  "04_Raw_Geography!A26": "Americas - Online Channels",
+  "04_Raw_Geography!G26": "Not disclosed",
+  "04_Raw_Geography!H26": "SRC-05 p31, SRC-07 p28",
+  "04_Raw_Geography!A27": "Europe & Other Regions - Offline Channels",
+  "04_Raw_Geography!G27": "Not disclosed",
+  "04_Raw_Geography!H27": "SRC-05 p.32; SRC-07 p.29",
+  "04_Raw_Geography!A28": "Europe & Other Regions - Online Channels",
+  "04_Raw_Geography!G28": "Not disclosed",
+  "04_Raw_Geography!H28": "SRC-05 p32, SRC-07 p29",
+  "04_Raw_Geography!A29": "3. Retail Store Counts by Region (End of Period)",
+  "04_Raw_Geography!A30": "The PRC Retail Stores (Mainland + HKMT)",
+  "04_Raw_Geography!G30": "",
+  "04_Raw_Geography!H30": "SRC-05 p.28; SRC-07 p.25",
+  "04_Raw_Geography!A31": "Asia Pacific Retail Stores",
+  "04_Raw_Geography!G31": "",
+  "04_Raw_Geography!H31": "SRC-05 p.30; SRC-07 p.27",
+  "04_Raw_Geography!A32": "Americas Retail Stores",
+  "04_Raw_Geography!G32": "",
+  "04_Raw_Geography!H32": "SRC-05 p.31; SRC-07 p.28",
+  "04_Raw_Geography!A33": "Europe & Other Regions Retail Stores",
+  "04_Raw_Geography!G33": "",
+  "04_Raw_Geography!H33": "SRC-05 p.32; SRC-07 p.29",
+  "04_Raw_Geography!A34": "Total Global Retail Stores",
+  "04_Raw_Geography!G34": "",
+  "04_Raw_Geography!H34": "Matches 676 global stores as at 30 June 2026",
+  "04_Raw_Geography!A36": "Wholesale and others (RMB thousands)",
+  "04_Raw_Geography!A37": "PRC",
+  "04_Raw_Geography!H37": "SRC-05 p.28; SRC-07 p.25",
+  "04_Raw_Geography!A38": "Asia Pacific",
+  "04_Raw_Geography!H38": "SRC-05 p.30; SRC-07 p.27",
+  "04_Raw_Geography!A39": "Americas",
+  "04_Raw_Geography!H39": "SRC-05 p.31; SRC-07 p.28",
+  "04_Raw_Geography!A40": "Europe and other regions",
+  "04_Raw_Geography!H40": "SRC-05 p.32; SRC-07 p.29"
+ }
+}
