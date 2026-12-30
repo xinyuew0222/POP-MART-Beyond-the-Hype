@@ -27,7 +27,7 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def audit():
+def audit(online=False):
     baseline = json.loads((HERE / 'audit_baseline.json').read_text(encoding='utf8'))
     book = openpyxl.load_workbook(MODEL)
     cache = openpyxl.load_workbook(MODEL, data_only=True)
@@ -42,7 +42,7 @@ def audit():
         path = ROOT / row[9]
         binary = path.read_bytes()
         require(hashlib.sha256(binary).hexdigest() == baseline['files'][row[0]], row[0]+' file mismatch')
-        if '--online' in sys.argv:
+        if online:
             with urlopen(row[8], timeout=60) as response:
                 require(binary == response.read(), row[0]+' HKEX bytes differ')
         docs[n] = pypdf.PdfReader(path)
@@ -229,7 +229,7 @@ def audit():
 
 if __name__=='__main__':
     try:
-        report=audit()
+        report=audit(online="--online" in sys.argv)
     except Exception as exc:
         REPORT.write_text(f'# POP MART validation FAILED\n\n{exc}\n', encoding='utf8')
         raise

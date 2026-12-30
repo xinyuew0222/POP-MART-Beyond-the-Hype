@@ -1,36 +1,35 @@
-# Dated Research Hypothesis & Tracking Log
-**Project:** POP MART — Beyond the Hype  
-**Purpose:** Maintain an honest, time-stamped record of working hypotheses, evidence status, and forward-looking falsification criteria so that future official filings (starting with the FY2026 Annual Results Announcement) can be used for genuine real-time thesis updates.
+# Hypothesis log
 
-> **Strict Phase 1 Rule:** Do NOT pre-bake final conclusions before completing full data analysis, peer benchmarking, and London fieldwork. Entries below are **working hypotheses to be tested**, not final verdicts.
+**Baseline revised 30 December 2026.** The archive covers FY2021–25, both interim reports and the unaudited Q3 2026 update. The last release in scope is dated 27 October 2026. All hypotheses remain open.
 
----
+These thresholds are analytical choices informed by the baseline. Evaluate them only on subsequent disclosures. The earlier wording is preserved in repository history at `e546567`. This revision fixes the IP pair, replaces a threshold range with explicit tests and separates comparable-store demand from channel totals.
 
-## Entry #01 — Project Initiation Baseline
-- **Date:** December 30, 2026
-- **Information Cutoff:** FY2021–FY2025 Audited Annual Reports, 2026 H1 Interim Results Announcement (Aug 20, 2026), 2026 Q3 Latest Business Update (Oct 27, 2026).
+## H1 · Dependence on a replacement hit
 
-### Working Hypotheses Under Investigation
+**Prediction.** Weakness in THE MONSTERS will leave growth concentrated in a single successor.
 
-| ID | Working Hypothesis | Preliminary Evidence (as of Dec 30, 2026) | Status | What Evidence Would Falsify / Challenge This? |
-| :--- | :--- | :--- | :--- | :--- |
-| **H1** | **Hit-Replacement Risk:** Lowering `CR1` (THE MONSTERS from 34.7% in 2025 H1 to 26.0% in 2026 H1) reflects *hit replacement* (Twinkle Twinkle contributing 68.6% of net new revenue) rather than broad-based portfolio stability. | 2026 H1 ex-Twinkle Twinkle revenue grew only +7.7%; MOLLY declined -33.6% YoY; however, CRYBABY (+34.0%), DIMOO (+46.5%), SKULLPANDA (+27.1%), and HIRONO (+38.5%) all grew solidly. | **Under Investigation** | If ex-top-2-IP revenue maintains >15–20% YoY growth in FY2026 full year & 2027 H1, and Twinkle Twinkle retains >80% of peak sales in year 2. |
-| **H2** | **Overseas Channel Divergence:** 2026 overseas contraction is concentrated in speculative/traffic-driven online channels (Americas online -45.6%, Europe online -59.0% in H1), while physical retail stores retain healthier underlying demand—though Q3 (-70% to -75% Americas) suggests broader pressure. | 2026 H1 offline revenue rose +19.5% (Americas) and +49.8% (Europe & others) alongside rapid store openings; Q3 lacked online/offline split for overseas. | **Under Investigation** | FY2026 full-year regional online vs. offline breakdown and same-store sales / revenue-per-store trends showing whether store productivity held up or deteriorated in H2. |
-| **H3** | **Inventory & Operating Leverage Risk:** Rapid inventory expansion (RMB 1.52B in 2024 → RMB 6.10B in 2026 H1; 201 turnover days) combined with higher fixed lease liabilities (RMB 3.73B total lease liabilities as of June 30, 2026) creates margin compression risk if H2 2026 revenue slows sharply. | 2026 Q3 group revenue dropped 45%–50% YoY; gross margin in 2026 H1 was still strong at 69.7%, but operating profit growth (+11.3%) lagged revenue growth (+23.8%). | **Under Investigation** | FY2026 inventory write-down provisions staying minimal, inventory turnover days normalizing toward <140 days, and FY2026 operating margin staying >35%. |
+**Evidence.** In 2025 H1 and 2026 H1, CR1 moved from 34.69% to 25.94% and CR3 from 53.27% to 50.88%. Twinkle Twinkle contributed 68.57% of group net growth. Revenue grew 7.68% excluding Twinkle Twinkle and 16.09% excluding both focal IPs. MOLLY declined 33.64% while SKULLPANDA, DIMOO, CRYBABY, HIRONO and Zsiga each grew by more than 20%. See `05_IP_Analysis`, rows 15–16, 20–26 and 29–34.
 
----
+**Reject** if, in both FY2026 and 2027 H1 against their respective prior periods, revenue excluding the fixed pair grows at least 15%, group growth is positive and no separately disclosed IP supplies 50% or more of net growth. Require both-period data for the fixed pair and every named IP used in the contribution comparison. Report changes in the set of named IPs. If coverage changes prevent bounding a possible majority contributor, mark the test inconclusive.
 
-## Forward-Looking Tracking Plan (To Be Updated Upon Next Official Annual Results Release)
-*Note: Update timing will follow the Company's official HKEX filing dates (without locking a fixed calendar date in advance).*
+**Separate durability check.** Compare Twinkle Twinkle's 2027 H1 sales with 80% of its 2026 H1 sales. This is an early signal. The annual durability test follows the [framework](Research_Framework.md).
 
-### Three Key Metrics to Track in the FY2026 Annual Results:
-1. **Ex-Top-2-IP Revenue Growth & MOLLY/THE MONSTERS Stabilization** — tests whether the mid-tier IP engine can carry the group through a mega-hit cooldown.
-2. **Inventory Balance, Turnover Days & Any Inventory Impairment Provision** — tests whether RMB 6.10B of 2026 H1 inventory clears smoothly at full price or forces discounting/write-downs.
-3. **Overseas Revenue per Store & Operating Margin Resilience in 2026 H2** — tests how badly fixed retail costs hit profitability during a 45%–50% Q3 revenue contraction.
+## H2 · Overseas store demand is more resilient than online demand
 
----
+**Prediction.** In the Americas and in Europe and other regions, comparable-store sales will hold up better than online revenue.
 
-## Revision History
-| Version | Date | Trigger Event | Summary of Changes |
-| :--- | :--- | :--- | :--- |
-| v1.0 | 2026-12-30 | Project Kickoff (Phase 1) | Established initial working hypotheses and tracking framework based on 2021–2026 Q3 official HKEX disclosures. |
+**Evidence.** In 2026 H1, online revenue fell 45.56% and 59.00% respectively, while offline revenue grew 19.54% and 49.78%. New stores affect the offline totals. Q3 provides regional ranges without overseas channel splits. See `04_Raw_Geography`, rows 15–16, 25–28 and 32–33.
+
+**Reject for each region** if FY2026 comparable-store YoY growth is at or below online YoY growth on matching geographic and time bases. A failure in either region rejects the claim that both outperform. If comparable-store figures are unavailable, leave that region unresolved. Average-store productivity is contextual evidence only. Channel data cannot establish speculative buying.
+
+## H3 · Stock and fixed costs put pressure on profitability
+
+**Prediction.** Inventory stress or weak operating margins will persist through FY2026.
+
+**Evidence.** Inventory turnover rose from **83 days in 2025 H1 to 201 days in 2026 H1**. FY2025's 123 days are an annual benchmark. In the same half-year comparison operating margin fell from 43.55% to 39.16%, while cash conversion fell from 127.68% to 71.32%. Cash taxes explain most of the OCF change arithmetically. See `02_Raw_Financials`, rows 40–51, and `06_Financial_Quality`, rows 9–22.
+
+**Reject** if FY2026 inventory days are below 140, operating margin exceeds 35% and the net inventory write-down charge divided by cost of sales is no higher than FY2025. Use the same accounting definition in both years and positive cost magnitudes. An absent charge disclosure is unknown. The first two thresholds allow some deterioration from FY2025. A failed threshold alone cannot identify inventory or rent as the cause.
+
+## Update protocol
+
+At each relevant filing append the release date, source page, period, observed values, applicable thresholds, evidence against the prediction and decision. Use **rejected**, **not rejected** or **inconclusive**. Keep pending tests open until their specified windows close. Never revise a threshold retroactively. Log any change as a new prospective version and retain the original result.

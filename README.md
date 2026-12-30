@@ -1,59 +1,52 @@
 # POP MART — Beyond the Hype
-## Can POP MART Build a Sustainable IP Portfolio?
 
-**Project Type:** Independent Equity Research & Business Strategy Case Study  
-**Target Subject:** POP MART INTERNATIONAL GROUP LIMITED (HKEX: 09992)  
-**Benchmark References:** Sanrio Co., Ltd. (Long-life IP licensing) & MINISO Group Holding Ltd. (Global retail channel expansion)  
-**Research Coverage:** FY2021 – FY2025 (Audited Annual), 2025 H1 & 2026 H1 (Unaudited Interim), 2026 Q3 (Unaudited Business Update)  
-**Project Start Date:** December 30, 2026  
-**Current Stage:** Phase 1 — Research Infrastructure, Official Data Verification & Excel Model Foundation  
+**Can POP MART sustain a portfolio of successful characters as its biggest seller slows?**
 
----
+Independent equity research and business strategy case study on POP MART International Group Limited (HKEX 9992). The evidence covers FY2021–FY2025, the first halves of 2025 and 2026, and the unaudited Q3 2026 trading update. The latest filing in this snapshot is dated 27 October 2026.
 
-## Core Research Question
+## What changed in the first half of 2026?
 
-> **Can POP MART build a sustainable, repeatable IP portfolio — or is it simply replacing one unpredictable hit IP with another?**
+Group revenue grew **23.76%**, even as THE MONSTERS revenue fell **7.47%**. The largest disclosed IP accounted for a smaller share of sales, yet Twinkle Twinkle supplied **68.57% of the net increase**. The two measures answer different questions. One describes the current sales mix. The other identifies where the change came from.
 
-Following explosive growth in 2024–2025 (revenue surging from RMB 13.04B to RMB 37.12B), 2026 brought a sharp inflection:
-- In **2026 H1**, group revenue still rose +23.8% YoY to RMB 17.17B, but **THE MONSTERS** (incl. LABUBU) fell **-7.5% YoY**, while **Twinkle Twinkle** surged **+580.6% YoY** (contributing **68.6%** of group net incremental revenue). Meanwhile, Americas online revenue fell **-45.6%** and inventory turnover days stretched from **123 days (FY2025)** to **201 days (2026 H1)**.
-- In **2026 Q3**, unaudited group revenue dropped **45%–50% YoY** (PRC -25% to -30%; Asia-Pacific -65% to -70%; Americas -70% to -75%; Europe & other regions -50% to -55%).
+| Measure | 2025 H1 | 2026 H1 |
+|---|---:|---:|
+| Revenue (RMB billion) | 13.88 | 17.17 |
+| Largest named IP share | 34.69% | 25.94% |
+| Three largest named IPs combined | 53.27% | 50.88% |
+| Operating margin | 43.55% | 39.16% |
+| Operating cash flow / consolidated profit | 127.68% | 71.32% |
+| Free cash flow margin | 40.38% | 16.96% |
+| Inventory turnover days | 83 | 201 |
 
----
+Excluding Twinkle Twinkle from both halves leaves **7.68%** revenue growth. Excluding both Twinkle Twinkle and THE MONSTERS leaves **16.09%**. The latter calculation also removes a declining business. Both measures retain changes in store count, product mix, pricing and exchange rates.
 
-## Directory Structure
+Inventory days rose by 118 days on a like-period basis. FY2025's 123 days provide a separate annual reference. Higher cash taxes account for about 87% of the decline in operating cash flow by arithmetic reconciliation. The cash flow statement alone cannot explain the timing of those payments.
 
-```text
-POP-MART-Beyond-the-Hype/
-├── 01_Research/                  # Research questions, 6-module framework, dated hypothesis log
-│   ├── Research_Questions.md
-│   ├── Research_Framework.md
-│   └── Hypothesis_Log.md
-├── 02_Sources/                   # Primary HKEX official filings (PDFs) & Source Register
-│   ├── Annual_Reports/
-│   ├── Interim_Reports/
-│   ├── Quarterly_Updates/
-│   └── Source_Register.xlsx
-├── 03_Data/                      # Extracted raw text, structured datasets & Data Dictionary
-│   ├── Raw/
-│   ├── Processed/
-│   └── Data_Dictionary.xlsx
-├── 04_Financial_Model/           # Formula-driven Excel workbook with automated checks
-│   └── POPMART_Analysis.xlsx
-├── 05_Analysis/                  # Reproducible Python scripts & validation reports
-│   ├── Python/
-│   └── Validation/
-├── 06_London_Fieldwork/          # Independent UK retail observation protocol & field notes
-│   ├── Research_Protocol/
-│   └── Observations/
-├── 07_Report/                    # Final 5–8 page English executive brief (Phase 3)
-├── 08_Website/                   # Interactive web report & stress test (Phase 3)
-└── README.md
+The [Q3 update](02_Sources/Quarterly_Updates/POPMART_2026_Q3_Business_Update.pdf) reported a **45–50%** year-on-year group revenue decline. It gives no character-level breakdown. Tests of portfolio durability remain open.
+
+**Evidence** · [2025 interim report](02_Sources/Interim_Reports/POPMART_2025_Interim_Report.pdf#page=30) (PDF 30), [2026 interim results](02_Sources/Interim_Reports/POPMART_2026_Interim_Results_Announcement.pdf#page=30) (PDF 2, 25–30, 35–36) and [2026 interim report](02_Sources/Interim_Reports/POPMART_2026_Interim_Report.pdf#page=70) (PDF 70). Full references appear in the [source register](02_Sources/Source_Register.xlsx).
+
+## Reproduce the analysis
+
+Run from the repository root with Python 3.10 or later. A clean environment needs network access to install the pinned packages. The default run then works offline.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python 05_Analysis/reproduce.py
+.venv/bin/python 05_Analysis/reproduce.py --check
+.venv/bin/python -m unittest discover -s 05_Analysis -p 'test_*.py'
 ```
 
----
+The starting point is the [reviewed Excel model](04_Financial_Model/POPMART_Analysis.xlsx) with its saved results, the source register, ten archived PDFs and the [reviewed cell map](05_Analysis/Validation/audit_baseline.json). The script verifies source hashes and page tokens, compares the registers and formula text, independently recomputes 468 results and checks 14 reconciliation rows. Only a successful run writes the [report](05_Analysis/Validation/validation_report.md) and [processed data](03_Data/Processed/). The report and exports can be rebuilt without opening Excel.
 
-## Quality & Verification Standards
-1. **Primary-Source Traceability:** Every financial and operating figure traces directly to official HKEX filings with exact PDF page numbers and reporting definitions. Financial media is never used as a primary numerical source.
-2. **Strict Separation of Inputs, Formulas & Assumptions:** Raw filing inputs (blue), formula-calculated outputs (black), and scenario assumptions (shaded) are strictly separated in `04_Financial_Model/POPMART_Analysis.xlsx`.
-3. **Automated Consistency Checks:** All totals, regional sums, IP breakdowns, and accounting restatements/reclassifications are verified via `09_Checks` and Python validation scripts.
-4. **Intellectual Honesty:** Disclosure limitations, period-basis differences (e.g., FY2025 vs. 2026 H1 inventory days), and segment reclassifications (2021–2024 vs. 2025–2026) are explicitly documented.
+- `--check` compares all generated bytes without changing files. A missing or stale output returns a nonzero exit code.
+- Add `--online` to compare the archived PDFs with live HKEX downloads.
+- Excel stores the formulas and their last calculated values. Recalculate and save edits in Excel before validation. New periods or corrected facts require a separately reviewed update to the cell map, period definitions and tests. Do not derive a new expected baseline from an unverified workbook.
+- The historical script under `05_Analysis/Python/` produces only pre-review replicas. The reproducible workflow starts with the reviewed inputs. Source classification and transcription remain review decisions.
+
+## Explore the study
+
+[Research questions](01_Research/Research_Questions.md) · [Methods and peer comparisons](01_Research/Research_Framework.md) · [Hypotheses and rejection criteria](01_Research/Hypothesis_Log.md) · [Data contract](03_Data/Processed/README.md)
+
+The [JSON download](03_Data/Processed/popmart.json) and equivalent CSV tables carry separate historical, scenario and disclosure fields. London observations, the executive brief and the interactive presentation are future work.
