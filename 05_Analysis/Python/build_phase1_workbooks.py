@@ -1,4 +1,5 @@
 """
+Historical pre-audit replica only. Never use these outputs as current data.
 Build Phase 1 Excel deliverables for:
 POP MART — Beyond the Hype: Can POP MART Build a Sustainable IP Portfolio?
 
@@ -16,7 +17,13 @@ import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+# Isolate the historical generator from the reviewed model, including when imported.
+# Reproduce the current audit via ../Validation/validate_phase1_model.py instead.
+from tempfile import mkdtemp
+
+BASE_DIR = mkdtemp(prefix="popmart_pre_audit_")
+for folder in ("02_Sources", "03_Data", "04_Financial_Model"):
+    os.makedirs(os.path.join(BASE_DIR, folder))
 
 # --- Shared Visual Styling (Clean Institutional / Consulting Palette) ---
 NAVY = "1B365D"
@@ -1013,7 +1020,7 @@ if __name__ == "__main__":
     p1 = build_source_register()
     p2 = build_data_dictionary()
     p3 = build_popmart_model()
-    print("Generated successfully:")
+    print("Historical replicas only. Reviewed files are unchanged.")
     print(" -", p1)
     print(" -", p2)
     print(" -", p3)
