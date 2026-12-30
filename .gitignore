@@ -1,0 +1,14 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+~$*.xlsx
+*.tmp
+
+# Python caches
+__pycache__/
+*.pyc
+.venv/
+
+# Scratch extraction & private workflow notes
+03_Data/Raw/extracted_text/
+COLLAB_RULES.md
