@@ -205,6 +205,37 @@
   }
 
   /* ------------------------------------------------------------------------
+     Reader-Facing Method Notes & Complete Source Citations (Modules 01–06)
+     ------------------------------------------------------------------------ */
+
+  const PUBLIC_MODULE_META = {
+    '01': {
+      method: 'Percentage points equal each component\u2019s revenue change divided by prior-period group revenue; contribution share equals each component\u2019s share of net group revenue change.',
+      sources: ['SRC-07 pp. 2, 30']
+    },
+    '02': {
+      method: 'PRC includes Hong Kong, Macao and Taiwan. Unaudited Q3 2026 estimated ranges are displayed separately with no midpoint or IP attribution.',
+      sources: ['SRC-05 pp. 28, 30\u201332 (FY2024\u2013FY2025 stores)', 'SRC-07 pp. 25, 27\u201329 (H1 2026)', 'SRC-08 p. 1 (Q3 2026 update)']
+    },
+    '03': {
+      method: 'Disclosed IPs are ranked against consolidated group sales, with annual (FY) and interim (H1) periods shown separately. Coverage begins at first disclosure and undisclosed periods remain blank. The 10% hit threshold is a study convention; annual lifecycle stages classify YoY growth as Growth (>+20%), Stable (\u221220% to +20%), or Decline (<\u221220%).',
+      sources: ['SRC-01 p. 22', 'SRC-03 p. 30', 'SRC-05 p. 33', 'SRC-07 p. 30', 'SRC-09 p. 24']
+    },
+    '04': {
+      method: 'Cash conversion uses consolidated profit including non-controlling interests. Free cash flow is stated before lease principal repayments; cash taxes paid and accrued tax expense can differ.',
+      sources: ['SRC-01 pp. 2, 4\u20135', 'SRC-02 p. 186', 'SRC-03 pp. 2, 4\u20135', 'SRC-04 p. 196', 'SRC-05 pp. 2, 4\u20135', 'SRC-06 p. 226', 'SRC-07 pp. 2, 4\u20135, 35', 'SRC-09 pp. 30, 56\u201357', 'SRC-10 p. 70']
+    },
+    '05': {
+      method: 'Revenue breakeven includes Twinkle Twinkle within the remainder base. The three illustrative FY2026 scenarios model Twinkle Twinkle separately and assign no probabilities.',
+      sources: ['SRC-05 pp. 2, 33 (FY2025 baseline)', 'Illustrative Scenario Model']
+    },
+    '06': {
+      method: 'London store observations will be added following completion and review of repeat fieldwork visits. Uncollected fields are displayed as dashes rather than zero.',
+      sources: ['London Retail Fieldwork Protocol (Pending)']
+    }
+  };
+
+  /* ------------------------------------------------------------------------
      Render Editorial Copy & Executive Strip
      ------------------------------------------------------------------------ */
 
@@ -220,8 +251,11 @@
       `Data as of ${asOfPretty} \u00B7 Reporting Currency: RMB`;
     document.getElementById('footer-as-of').textContent = `As of ${asOfPretty}`;
 
-    // Executive Key Figures Strip
+    // Executive Key Figures Strip (all deltas derived dynamically from popmart.json)
+    const revH125 = getFact('02_Raw_Financials', 'G6').value;
     const revH126 = getFact('02_Raw_Financials', 'H6').value;
+    const twH125 = getFact('03_Raw_IP', 'G12').value;
+    const twH126 = getFact('03_Raw_IP', 'H12').value;
     const revYoY = getFact('05_IP_Analysis', 'H29').value;
     const twContrib = getFact('05_IP_Analysis', 'H31').value;
     const cashConv26 = getFact('06_Financial_Quality', 'H14').value;
@@ -241,7 +275,7 @@
         label: 'Twinkle Twinkle Share of Net Growth',
         value: fmtPct(twContrib, 1),
         cls: '',
-        note: '+RMB 2.26bn of +RMB 3.30bn net rise'
+        note: `${fmtBn(twH126 - twH125, 2, true)} of ${fmtBn(revH126 - revH125, 2, true)} net rise`
       },
       {
         label: 'H1 2026 Cash Conversion',
@@ -274,7 +308,7 @@
       )
       .join('');
 
-    // Render all 6 module copy blocks verbatim from Web_Copy.json
+    // Render all 6 module copy blocks from Web_Copy.json with reader-facing footers
     for (const mod of COPY.modules) {
       const copyEl = document.getElementById(`copy-${mod.id}`);
       if (copyEl) {
@@ -293,20 +327,19 @@
         titleEl.textContent = mod.visual.title;
       }
 
+      const meta = PUBLIC_MODULE_META[mod.id] || { method: mod.method_note, sources: mod.sources };
       const footerEl = document.getElementById(`footer-${mod.id}`);
       if (footerEl) {
         footerEl.innerHTML = `
-          <div><strong>Method:</strong> ${escapeHtml(mod.method_note)}</div>
-          <div><strong>Sources:</strong> ${escapeHtml(mod.sources.join(' \u00B7 '))}</div>
+          <div><strong>Method:</strong> ${escapeHtml(meta.method)}</div>
+          <div><strong>Sources:</strong> ${escapeHtml(meta.sources.join(' \u00B7 '))}</div>
         `;
       }
     }
 
-    // Module 06 empty state
-    const mod06 = COPY.modules.find((m) => m.id === '06');
-    if (mod06) {
-      document.getElementById('fieldwork-empty-state').textContent = mod06.empty_state;
-    }
+    // Module 06 concise public pending notice
+    document.getElementById('fieldwork-empty-state').textContent =
+      'London store observations are pending. Findings will be added following fieldwork.';
   }
 
   /* ------------------------------------------------------------------------
@@ -618,12 +651,14 @@
     const ov26 = g26 - prc26;
     const am25 = getFact('04_Raw_Geography', 'D32').value;
     const am26 = getFact('04_Raw_Geography', 'E32').value;
+    const prcYoY = getFact('04_Raw_Geography', 'F13').value;
+    const amYoY = getFact('04_Raw_Geography', 'F15').value;
 
     document.getElementById('store-strip-02').innerHTML = [
-      { label: 'Global Stores', val: `${g25} \u2192 ${g26}`, sub: `+${g26 - g25} stores YoY` },
-      { label: 'Overseas Stores', val: `${ov25} \u2192 ${ov26}`, sub: `+${ov26 - ov25} stores (+${(((ov26 - ov25) / ov25) * 100).toFixed(1)}%)` },
-      { label: 'Americas Stores', val: `${am25} \u2192 ${am26}`, sub: `+${am26 - am25} stores; sales \u221216.5%` },
-      { label: 'PRC Stores', val: `${prc25} \u2192 ${prc26}`, sub: `+${prc26 - prc25} stores; sales +47.3%` }
+      { label: 'Global Stores (H1 25\u219226)', val: `${g25} \u2192 ${g26}`, sub: `+${g26 - g25} stores YoY` },
+      { label: 'Overseas Stores (H1 25\u219226)', val: `${ov25} \u2192 ${ov26}`, sub: `+${ov26 - ov25} stores (${fmtPct((ov26 - ov25) / ov25, 1, true)})` },
+      { label: 'Americas Stores (H1 25\u219226)', val: `${am25} \u2192 ${am26}`, sub: `+${am26 - am25} stores; sales ${fmtPct(amYoY, 1, true)}` },
+      { label: 'PRC Stores (H1 25\u219226)', val: `${prc25} \u2192 ${prc26}`, sub: `+${prc26 - prc25} stores; sales ${fmtPct(prcYoY, 1, true)}` }
     ]
       .map(
         (s) => `
@@ -719,12 +754,14 @@
     const mon26Share = DATA.lifecycle.find((r) => r.period === '2026-H1' && r.ip === 'the_monsters').share;
     const tw26Share = DATA.lifecycle.find((r) => r.period === '2026-H1' && r.ip === 'twinkle_twinkle').share;
 
+    const cr3Delta = cr3_26 - cr3_25;
+
     document.getElementById('metrics-03').innerHTML = [
-      { label: 'Top-1 IP Share (CR1)', val: `${fmtPct(cr1_25)} \u2192 ${fmtPct(cr1_26)}`, cls: '', sub: 'THE MONSTERS share narrowed' },
-      { label: 'Top-3 Share (CR3)', val: `${fmtPct(cr3_25)} \u2192 ${fmtPct(cr3_26)}`, cls: '', sub: 'Slipped 2.39 pp YoY' },
-      { label: 'Focal Pair Combined', val: `${fmtPct(mon25Share + tw25Share)} \u2192 ${fmtPct(mon26Share + tw26Share)}`, cls: 'neg', sub: 'THE MONSTERS + Twinkle Twinkle' },
-      { label: 'Ex-Twinkle YoY', val: fmtPct(exTw, 2, true), cls: 'pos', sub: `Ex-Monsters: ${fmtPct(exMon, 2, true)}` },
-      { label: 'Ex-Both Focal IPs YoY', val: fmtPct(exBoth, 2, true), cls: 'pos', sub: 'Six of eight comparable IPs grew' }
+      { label: 'Top-1 Share (CR1 \u00B7 H1 25 vs H1 26)', val: `${fmtPct(cr1_25)} \u2192 ${fmtPct(cr1_26)}`, cls: '', sub: `THE MONSTERS (${fmtPp(cr1_26 - cr1_25)})` },
+      { label: 'Top-3 Share (CR3 \u00B7 H1 25 vs H1 26)', val: `${fmtPct(cr3_25)} \u2192 ${fmtPct(cr3_26)}`, cls: '', sub: `Change: ${fmtPp(cr3Delta)} YoY` },
+      { label: 'Focal Pair (H1 25 vs H1 26)', val: `${fmtPct(mon25Share + tw25Share)} \u2192 ${fmtPct(mon26Share + tw26Share)}`, cls: 'neg', sub: 'THE MONSTERS + Twinkle Twinkle' },
+      { label: 'Ex-Twinkle YoY (H1 2026)', val: fmtPct(exTw, 2, true), cls: 'pos', sub: `Ex-Monsters: ${fmtPct(exMon, 2, true)}` },
+      { label: 'Ex-Both Focal IPs YoY (H1 2026)', val: fmtPct(exBoth, 2, true), cls: 'pos', sub: 'Six of eight comparable IPs grew' }
     ]
       .map(
         (m) => `
@@ -903,7 +940,7 @@
             <div class="tt-row"><span>Revenue</span><strong>${fmtBn(pt.row.revenue)}</strong></div>
             <div class="tt-row"><span>Group Share</span><strong>${fmtPct(pt.row.share)}</strong></div>
             <div class="tt-row"><span>Rank</span><strong>#${pt.row.rank}</strong></div>
-            <div class="tt-row"><span>Retention vs Entry/Peak</span><strong>${pt.row.retention !== null ? fmtPct(pt.row.retention, 1) : '—'}</strong></div>
+            <div class="tt-row"><span>Revenue vs. Prior Disclosed Peak</span><strong>${pt.row.retention !== null ? fmtPct(pt.row.retention, 1) : '—'}</strong></div>
             <div class="tt-row"><span>Stage</span><strong>${pt.row.stage}</strong></div>
           `);
           svg += `<circle cx="${cx}" cy="${cy}" r="${isSelected ? 4.5 : 3}" fill="${stroke}" fill-opacity="${isSelected ? 1 : 0.5}" stroke="${COLORS.white}" stroke-width="${isSelected ? 1.5 : 0.8}" class="svg-interactive" data-tip="${tip}" />`;
@@ -929,6 +966,7 @@
       .map((slug) => {
         const cells = periods.map((per) => DATA.lifecycle.find((r) => r.period === per && r.ip === slug));
         const r25 = cells[4];
+        const disclosedCount = cells.filter((c) => c && c.share !== null).length;
         const hitCount = cells.filter((c) => c && (c[m03HitKey] === 1 || c[m03HitKey] === true)).length;
         const stage = r25 ? r25.stage : 'undisclosed';
         const stageCls = stage === 'growth' ? 'stage-growth' : stage === 'decline' ? 'stage-decline' : stage === 'stable' ? 'stage-stable' : 'stage-muted';
@@ -937,7 +975,7 @@
             <td><strong>${ipLabel(slug)}</strong></td>
             ${cells.map((c) => `<td class="num">${c && c.share !== null ? fmtPct(c.share, 1) : '<span class="muted-dash">&mdash;</span>'}</td>`).join('')}
             <td class="num">${r25 && r25.retention !== null ? fmtPct(r25.retention, 0) : '<span class="muted-dash">&mdash;</span>'}</td>
-            <td class="num">${hitCount} / 5</td>
+            <td class="num">${disclosedCount > 0 ? `${hitCount} / ${disclosedCount}` : '<span class="muted-dash">&mdash;</span>'}</td>
             <td><span class="stage-tag ${stageCls}">${stage.replace('_', ' ')}</span></td>
           </tr>
         `;
@@ -954,9 +992,9 @@
             <th class="num">FY2023</th>
             <th class="num">FY2024</th>
             <th class="num">FY2025</th>
-            <th class="num">FY25 Retention</th>
-            <th class="num">Years &ge; ${Math.round(thresholdVal * 100)}%</th>
-            <th>FY25 Stage</th>
+            <th class="num">FY25 vs. Prior Peak</th>
+            <th class="num">Hit Years (&ge;${Math.round(thresholdVal * 100)}%)</th>
+            <th>FY25 Stage (&plusmn;20% YoY)</th>
           </tr>
         </thead>
         <tbody>${rowsHtml}</tbody>
@@ -990,13 +1028,16 @@
     const lease25 = getFact('06_Financial_Quality', 'G20').value;
     const lease26 = getFact('06_Financial_Quality', 'H20').value;
 
+    const fcf25 = getFact('06_Financial_Quality', 'G16').value;
+    const fcf26 = getFact('06_Financial_Quality', 'H16').value;
+
     document.getElementById('metrics-04').innerHTML = [
       { label: 'Gross Margin', val: `${fmtPct(gm25, 1)} \u2192 ${fmtPct(gm26, 1)}`, cls: '', sub: 'H1 2025 vs H1 2026' },
-      { label: 'Operating Margin', val: `${fmtPct(om25, 1)} \u2192 ${fmtPct(om26, 1)}`, cls: 'neg', sub: 'Down 4.40 pp YoY' },
-      { label: 'Cash Conversion', val: `${fmtPct(cc25, 1)} \u2192 ${fmtPct(cc26, 1)}`, cls: 'neg', sub: 'OCF / Consolidated Profit' },
-      { label: 'FCF Margin', val: `${fmtPct(fcfm25, 1)} \u2192 ${fmtPct(fcfm26, 1)}`, cls: 'neg', sub: 'FCF RMB 5.60bn \u2192 2.91bn' },
-      { label: 'Inventory Days', val: `${inv25} \u2192 ${inv26}`, cls: 'neg', sub: 'Stock build began pre-Jan' },
-      { label: 'Lease Liabilities', val: `${fmtBn(lease25)} \u2192 ${fmtBn(lease26)}`, cls: 'neg', sub: 'Store network commitments' }
+      { label: 'Operating Margin', val: `${fmtPct(om25, 1)} \u2192 ${fmtPct(om26, 1)}`, cls: om26 >= om25 ? 'pos' : 'neg', sub: `${fmtPp(om26 - om25)} YoY` },
+      { label: 'Cash Conversion', val: `${fmtPct(cc25, 1)} \u2192 ${fmtPct(cc26, 1)}`, cls: cc26 >= cc25 ? 'pos' : 'neg', sub: 'OCF / Consolidated Profit' },
+      { label: 'FCF Margin', val: `${fmtPct(fcfm25, 1)} \u2192 ${fmtPct(fcfm26, 1)}`, cls: fcfm26 >= fcfm25 ? 'pos' : 'neg', sub: `FCF ${fmtBn(fcf25)} \u2192 ${fmtBn(fcf26)}` },
+      { label: 'Inventory Days', val: `${inv25} \u2192 ${inv26}`, cls: inv26 <= inv25 ? 'pos' : 'neg', sub: 'Stock build began pre-Jan' },
+      { label: 'Lease Liabilities', val: `${fmtBn(lease25)} \u2192 ${fmtBn(lease26)}`, cls: lease26 <= lease25 ? 'pos' : 'neg', sub: 'Store network commitments' }
     ]
       .map(
         (m) => `
@@ -1254,6 +1295,24 @@
     document.getElementById('sim-new-share').textContent = fmtPct(newShare, 2);
     document.getElementById('sim-other-base').textContent = fmtBn(base.otherBase, 2);
     document.getElementById('sim-other-target').textContent = fmtBn(otherTarget, 2);
+    document.getElementById('sim-fy25-rev').textContent = fmtBn(base.revenue, 2);
+    document.getElementById('sim-fy25-monsters').textContent = fmtBn(base.monsters, 2);
+    document.getElementById('sim-fy25-share').textContent = fmtPct(base.monsters / base.revenue, 2);
+
+    // Populate Bear / Base / Bull preset summaries dynamically from 08_Scenarios
+    const caseSummaryMap = [
+      { id: 'case-meta-bear', revCell: 'C9', opCell: 'C12' },
+      { id: 'case-meta-base', revCell: 'D9', opCell: 'D12' },
+      { id: 'case-meta-bull', revCell: 'E9', opCell: 'E12' }
+    ];
+    caseSummaryMap.forEach(({ id, revCell, opCell }) => {
+      const el = document.getElementById(id);
+      if (el) {
+        const rYoY = getFact('08_Scenarios', revCell).value;
+        const oYoY = getFact('08_Scenarios', opCell).value;
+        el.textContent = `Rev ${fmtPct(rYoY, 1, true)} \u00B7 OP ${fmtPct(oYoY, 1, true)}`;
+      }
+    });
 
     document.querySelectorAll('#sim-presets .preset-btn').forEach((btn) => {
       const val = Number(btn.getAttribute('data-decline'));
@@ -1363,15 +1422,16 @@
 
     const simRev = base.monsters * (1 + mG) + base.twinkle * (1 + tG) + base.rest * (1 + rG);
     const simRevYoY = simRev / base.revenue - 1;
-    const simMargin = Math.max(0.05, base.opMargin + mD);
+    const simMargin = base.opMargin + mD;
     const simOp = simRev * simMargin;
     const simOpYoY = simOp / base.opProfit - 1;
+    const leverageGap = simOpYoY - simRevYoY;
 
     document.getElementById('scenario-kpis').innerHTML = [
       { label: 'Simulated FY2026 Revenue', val: fmtBn(simRev), cls: simRevYoY >= 0 ? 'pos' : 'neg', note: `${fmtPct(simRevYoY, 1, true)} vs FY2025` },
       { label: 'Simulated Operating Profit', val: fmtBn(simOp), cls: simOpYoY >= 0 ? 'pos' : 'neg', note: `${fmtPct(simOpYoY, 1, true)} vs FY2025` },
       { label: 'Operating Margin', val: fmtPct(simMargin, 1), cls: '', note: `FY2025 actual: ${fmtPct(base.opMargin, 1)}` },
-      { label: 'Operating Leverage Gap', val: fmtPp(simOpYoY - simRevYoY, 1), cls: 'neg', note: 'Profit YoY minus Revenue YoY' }
+      { label: 'Operating Leverage Gap', val: fmtPp(leverageGap, 1), cls: leverageGap >= 0 ? 'pos' : 'neg', note: 'Profit YoY minus Revenue YoY' }
     ]
       .map(
         (k) => `
@@ -1490,30 +1550,45 @@
     const methHtml = `
       <div class="method-list">
         ${COPY.modules
-          .map(
-            (m) => `
+          .map((m) => {
+            const meta = PUBLIC_MODULE_META[m.id] || { method: m.method_note, sources: m.sources };
+            return `
           <div class="method-item">
-            <h4>Module ${escapeHtml(m.id)} &middot; ${escapeHtml(m.label)} (${escapeHtml(m.status)})</h4>
-            <p>${escapeHtml(m.method_note)}</p>
-            <div class="method-src"><strong>Citations:</strong> ${escapeHtml(m.sources.join(' \u00B7 '))}</div>
-          </div>`
-          )
+            <h4>Module ${escapeHtml(m.id)} &middot; ${escapeHtml(m.label)}</h4>
+            <p>${escapeHtml(meta.method)}</p>
+            <div class="method-src"><strong>Citations:</strong> ${escapeHtml(meta.sources.join(' \u00B7 '))}</div>
+          </div>`;
+          })
           .join('')}
       </div>
     `;
     document.getElementById('appendix-methodology').innerHTML = methHtml;
 
-    // 3. Accounting Basis & Data Integrity
+    // 3. Accounting Basis, Units & Analytical Conventions
+    const asOf = COPY.as_of || '2026-10-27';
+    const asOfPretty = new Date(`${asOf}T00:00:00Z`).toLocaleDateString('en-GB', {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+      timeZone: 'UTC'
+    });
     document.getElementById('appendix-integrity').innerHTML = `
       <div class="method-list">
         <div class="method-item">
-          <h4>Data Binding &amp; Units</h4>
-          <p>${escapeHtml(COPY.binding)}</p>
+          <h4>Reporting Currency &amp; Financial Basis</h4>
+          <p>All monetary amounts are reported in Renminbi (RMB), sourced from statutory HKEX filings in RMB thousands and displayed in RMB billions or millions for readability. Cash conversion uses consolidated profit including non-controlling interests; free cash flow is stated before lease principal repayments.</p>
         </div>
         <div class="method-item">
-          <h4>Snapshot Verification</h4>
-          <p>As-of date: <strong>${escapeHtml(COPY.as_of)}</strong> &middot; Schema version: <strong>${escapeHtml(DATA.schema_version)}</strong> &middot; Total bound facts: <strong>${DATA.facts.length}</strong> &middot; Lifecycle observations: <strong>${DATA.lifecycle.length}</strong>.</p>
-          <p class="mono-hash">Workbook SHA-256: ${escapeHtml(DATA.workbook_sha256)}</p>
+          <h4>Period Separation &amp; Unaudited Ranges</h4>
+          <p>Audited full-year (FY2021&ndash;FY2025) and reviewed interim (H1 2025&ndash;H1 2026) series are presented separately. Unaudited Q3 2026 business-update figures are shown exclusively as disclosed low&ndash;high ranges with no midpoint imputation or IP attribution.</p>
+        </div>
+        <div class="method-item">
+          <h4>IP Lifecycle &amp; Threshold Conventions</h4>
+          <p>IP coverage begins upon first separate disclosure in statutory filings; undisclosed periods remain blank rather than zero. Hit years are counted against each IP&rsquo;s actual disclosed annual periods under a 10% base share threshold (with 8% and 12% sensitivity checks). Annual lifecycle stages classify YoY revenue growth as Growth (&gt;+20%), Stable (&minus;20% to +20%), or Decline (&lt;&minus;20%).</p>
+        </div>
+        <div class="method-item">
+          <h4>Research Cutoff &amp; Scope</h4>
+          <p>Data cutoff: <strong>${escapeHtml(asOfPretty)}</strong> &middot; Statutory filing coverage: <strong>${DATA.sources.length} HKEX announcements and reports (SRC-01 to SRC-10)</strong>. Illustrative FY2026 stress-test scenarios carry no assigned probabilities.</p>
         </div>
       </div>
     `;

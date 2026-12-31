@@ -202,7 +202,7 @@
             </div>
             <div class="segmented-control" role="group" aria-label="Module 04 chart view">
               <button type="button" class="seg-btn active" id="m04-tab-bridge" data-tab="bridge">H1 Cash Bridge</button>
-              <button type="button" class="seg-btn" id="m04-tab-margins" data-tab="margins">Margins &amp; Conversion</button>
+              <button type="button" class="seg-btn" id="m04-tab-margins" data-tab="margins">Profitability &amp; FCF Margins</button>
               <button type="button" class="seg-btn" id="m04-tab-working" data-tab="working">Inventory &amp; Leases</button>
             </div>
           </div>
@@ -270,23 +270,23 @@
               <div class="sim-readout-grid">
                 <div class="sim-kpi primary-kpi">
                   <span class="sim-kpi-label" id="sim-output-label">Growth needed elsewhere</span>
-                  <span class="sim-kpi-val" id="sim-required-growth">+18.50%</span>
-                  <span class="sim-kpi-note">To hold FY2025 group sales flat (RMB 37.12bn)</span>
+                  <span class="sim-kpi-val" id="sim-required-growth">&mdash;</span>
+                  <span class="sim-kpi-note">To hold FY2025 group sales flat (<span id="sim-fy25-rev">&mdash;</span>)</span>
                 </div>
                 <div class="sim-kpi">
                   <span class="sim-kpi-label">THE MONSTERS revenue loss</span>
-                  <span class="sim-kpi-val neg" id="sim-rev-loss">&minus;RMB 4.25bn</span>
-                  <span class="sim-kpi-note">From FY2025 base of RMB 14.16bn</span>
+                  <span class="sim-kpi-val neg" id="sim-rev-loss">&mdash;</span>
+                  <span class="sim-kpi-note">From FY2025 base of <span id="sim-fy25-monsters">&mdash;</span></span>
                 </div>
                 <div class="sim-kpi">
                   <span class="sim-kpi-label">Implied THE MONSTERS share</span>
-                  <span class="sim-kpi-val" id="sim-new-share">26.70%</span>
-                  <span class="sim-kpi-note">Down from 38.15% in FY2025</span>
+                  <span class="sim-kpi-val" id="sim-new-share">&mdash;</span>
+                  <span class="sim-kpi-note">Down from <span id="sim-fy25-share">&mdash;</span> in FY2025</span>
                 </div>
                 <div class="sim-kpi">
                   <span class="sim-kpi-label">Remainder base (incl. Twinkle)</span>
-                  <span class="sim-kpi-val" id="sim-other-base">RMB 22.96bn</span>
-                  <span class="sim-kpi-note">Must reach <strong id="sim-other-target">RMB 27.21bn</strong></span>
+                  <span class="sim-kpi-val" id="sim-other-base">&mdash;</span>
+                  <span class="sim-kpi-note">Must reach <strong id="sim-other-target">&mdash;</strong></span>
                 </div>
               </div>
             </div>
@@ -302,15 +302,15 @@
             <div class="scenario-selector-bar" role="group" aria-label="Illustrative scenario presets">
               <button type="button" class="case-btn" id="case-btn-bear" data-case="bear">
                 <span class="case-name">Bear Case</span>
-                <span class="case-meta">Rev &minus;21.5% &middot; OP &minus;42.2%</span>
+                <span class="case-meta" id="case-meta-bear">&mdash;</span>
               </button>
               <button type="button" class="case-btn active" id="case-btn-base" data-case="base">
                 <span class="case-name">Base Case</span>
-                <span class="case-meta">Rev &minus;2.3% &middot; OP &minus;17.3%</span>
+                <span class="case-meta" id="case-meta-base">&mdash;</span>
               </button>
               <button type="button" class="case-btn" id="case-btn-bull" data-case="bull">
                 <span class="case-name">Bull Case</span>
-                <span class="case-meta">Rev +16.6% &middot; OP +11.4%</span>
+                <span class="case-meta" id="case-meta-bull">&mdash;</span>
               </button>
               <button type="button" class="case-btn" id="case-btn-custom" data-case="custom">
                 <span class="case-name">Custom Stress</span>
@@ -437,7 +437,7 @@
                 </table>
               </div>
               <p class="protocol-note">
-                Cells marked &ldquo;&mdash;&rdquo; denote uncollected observations and must never be interpreted as zero. Scope covers three to four London retail locations across comparable time windows.
+                Cells marked &ldquo;&mdash;&rdquo; denote uncollected observations rather than zero. Scope covers three to four London retail locations across comparable time windows.
               </p>
             </div>
 
@@ -452,7 +452,7 @@
         <p class="eyebrow">Appendix &middot; Verification &amp; Standards</p>
         <h2>Sources, Page Citations &amp; Methodology</h2>
         <p class="appendix-intro">
-          Every figure in this report is bound directly to statutory HKEX filings and processed research tables. Expand the sections below to inspect document provenance, page citations, and analytical definitions.
+          This report distinguishes between statutory figures disclosed in HKEX filings, derived analytical metrics calculated from those disclosures, and illustrative scenario assumptions. Expand the sections below to inspect document provenance, page citations, and analytical conventions.
         </p>
       </div>
 
@@ -477,8 +477,8 @@
 
         <details class="editorial-details">
           <summary>
-            <span class="summary-title">3. Accounting Basis, Units &amp; Data Integrity</span>
-            <span class="summary-meta">Schema v1 &middot; Snapshot Verification</span>
+            <span class="summary-title">3. Accounting Basis, Units &amp; Analytical Conventions</span>
+            <span class="summary-meta">Reporting Standards &amp; Definitions</span>
           </summary>
           <div class="details-body" id="appendix-integrity"></div>
         </details>
