@@ -1,0 +1,418 @@
+{
+  "title": "POP MART beyond the hype",
+  "language": "en-GB",
+  "as_of": "2026-10-27",
+  "source": "03_Data/Processed/popmart.json",
+  "workbook_sha256": "a44b5052941c8b100ffc00bb39087adc98b065dbdb3fc5804fd9c504f939f095",
+  "binding": "Match section and cell in facts. Amounts are RMB thousands. Ratios use decimals. Q3 uses low and high. Keep missing observations null.",
+  "modules": [
+    {
+      "id": "01",
+      "label": "Investment debate",
+      "headline": "How much growth survives the next hit?",
+      "standfirst": "Twinkle Twinkle accounted for 68.6% of net new sales in H1 2026. The business outside the two focal IPs still grew 16.1%.",
+      "paragraphs": [
+        "Twinkle Twinkle added RMB 2.26bn while THE MONSTERS lost RMB 360m. All other business added RMB 1.40bn.",
+        "Watch whether several established IPs can keep growing at the same time as stock turns faster."
+      ],
+      "visual": {
+        "title": "Where the 23.76% growth came from",
+        "alt": "Twinkle Twinkle added 16.29 points, THE MONSTERS subtracted 2.59 and the rest added 10.06.",
+        "series": [
+          {
+            "section": "02_Raw_Financials",
+            "cells": [
+              "G6",
+              "H6"
+            ],
+            "metrics": [
+              "revenue",
+              "revenue"
+            ]
+          },
+          {
+            "section": "03_Raw_IP",
+            "cells": [
+              "G12",
+              "H12",
+              "G6",
+              "H6"
+            ],
+            "metrics": [
+              "twinkle_twinkle",
+              "twinkle_twinkle",
+              "the_monsters",
+              "the_monsters"
+            ]
+          },
+          {
+            "section": "05_IP_Analysis",
+            "cells": [
+              "H29",
+              "H30",
+              "H31",
+              "H34"
+            ],
+            "metrics": [
+              "revenue_yoy",
+              "monsters_contribution",
+              "twinkle_contribution",
+              "ex_both_yoy"
+            ]
+          }
+        ]
+      },
+      "method_note": "Divide each change by prior group revenue for percentage points and by net group change for contribution. Hide contribution if net change is zero.",
+      "sources": [
+        "SRC-07 pp. 2, 30"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "02",
+      "label": "Turning point",
+      "headline": "Online losses outweighed overseas offline growth",
+      "standfirst": "Overseas sales fell 11.1% as the store count rose from 128 to 221.",
+      "paragraphs": [
+        "Offline channels added RMB 549m outside the PRC. Online sales fell RMB 1,127m and wholesale and other sales fell RMB 43m.",
+        "The Americas added 45 stores, yet regional sales fell 16.5%. The MINISO comparison asks how much growth comes from existing stores. Ownership, store age and the distinction between partner orders and consumer sales matter. Comparable productivity remains unmeasured.",
+        "In Q3, group revenue fell an estimated 45-50% year on year. The PRC also contracted, with a sharper decline online."
+      ],
+      "visual": {
+        "title": "H1 channel growth by region and separate Q3 ranges",
+        "alt": "Offline sales rose in all four regions in H1. Online sales rose only in the PRC. All four Q3 regional ranges were negative.",
+        "series": [
+          {
+            "section": "04_Raw_Geography",
+            "cells": [
+              "F13",
+              "F14",
+              "F15",
+              "F16",
+              "F21",
+              "F22",
+              "F23",
+              "F24",
+              "F25",
+              "F26",
+              "F27",
+              "F28",
+              "D34",
+              "E34",
+              "D30",
+              "E30"
+            ],
+            "metrics": [
+              "prc_yoy",
+              "asia_pacific_yoy",
+              "americas_yoy",
+              "europe_other_yoy",
+              "prc_offline_yoy",
+              "prc_online_yoy",
+              "asia_pacific_offline_yoy",
+              "asia_pacific_online_yoy",
+              "americas_offline_yoy",
+              "americas_online_yoy",
+              "europe_other_offline_yoy",
+              "europe_other_online_yoy",
+              "global_stores",
+              "global_stores",
+              "prc_stores",
+              "prc_stores"
+            ]
+          },
+          {
+            "section": "04_Raw_Geography",
+            "cells": [
+              "G13",
+              "G14",
+              "G15",
+              "G16",
+              "G17",
+              "G21",
+              "G22"
+            ],
+            "metrics": [
+              "prc_yoy",
+              "asia_pacific_yoy",
+              "americas_yoy",
+              "europe_other_yoy",
+              "total_yoy",
+              "prc_offline_yoy",
+              "prc_online_yoy"
+            ]
+          }
+        ]
+      },
+      "method_note": "PRC includes Hong Kong, Macao and Taiwan. Keep unaudited Q3 ranges separate. No midpoint or IP attribution.",
+      "sources": [
+        "SRC-07 pp. 25, 27-29",
+        "SRC-08 p. 1"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "03",
+      "label": "IP portfolio",
+      "headline": "The leader lost share. The focal pair gained it.",
+      "standfirst": "The largest named IP fell from 34.69% to 25.94% of sales. THE MONSTERS and Twinkle Twinkle together rose from 37.50% to 41.37%.",
+      "paragraphs": [
+        "Six of eight comparable names grew. Excluding Twinkle Twinkle leaves 7.68% growth. Excluding both focal names leaves 16.09%.",
+        "MOLLY, DIMOO and SKULLPANDA held at least 80% of entry sales for two subsequent years. THE MONSTERS still needs a second annual observation.",
+        "The Sanrio comparison asks whether a character can keep returning across categories. A royalty and the retail price of a licensed product measure different transactions. The archive supports a qualitative comparison only."
+      ],
+      "visual": {
+        "title": "Changing leaders and sales retained",
+        "alt": "CR3 slipped from 53.27% to 50.88%. Twinkle Twinkle climbed from seventh to second.",
+        "series": [
+          {
+            "section": "05_IP_Analysis",
+            "cells": [
+              "G15",
+              "H15",
+              "G16",
+              "H16",
+              "H32",
+              "H33",
+              "H34"
+            ],
+            "metrics": [
+              "cr1",
+              "cr1",
+              "cr3",
+              "cr3",
+              "ex_monsters_yoy",
+              "ex_twinkle_yoy",
+              "ex_both_yoy"
+            ]
+          }
+        ],
+        "lifecycle": {
+          "collection": "lifecycle",
+          "keys": [
+            "period",
+            "ip"
+          ],
+          "fields": [
+            "rank",
+            "revenue",
+            "share",
+            "yoy",
+            "retention",
+            "hit",
+            "stage",
+            "hit_08",
+            "hit_12",
+            "stage_10",
+            "stage_30"
+          ]
+        }
+      },
+      "method_note": "Rank disclosed names against total group sales. Separate FY and H1. A gap means unknown. Coverage begins at first disclosure. The 10% hit threshold is a study convention.",
+      "sources": [
+        "SRC-01 p. 22",
+        "SRC-03 p. 30",
+        "SRC-05 p. 33",
+        "SRC-07 p. 30",
+        "SRC-09 p. 24"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "04",
+      "label": "Earnings quality",
+      "headline": "Cash conversion fell as tax payments rose",
+      "standfirst": "For every RMB 100 in profit, operations generated RMB 71 in cash, down from RMB 128 a year earlier.",
+      "paragraphs": [
+        "The swing from other gains to losses reduced operating margin by 5.30 points. Higher other income softened the impact.",
+        "Higher taxes paid accounted for RMB 2.03bn of the RMB 2.34bn drop in operating cash flow. Free cash flow after equipment and intangible purchases fell to RMB 2.91bn.",
+        "Inventory days rose from 83 to 201. The stock build began before January. Lease liabilities reached RMB 3.73bn."
+      ],
+      "visual": {
+        "title": "From earnings to cash, H1 2025 and H1 2026",
+        "alt": "Operating margin fell from 43.55% to 39.16%. Free cash flow margin fell from 40.38% to 16.96%.",
+        "series": [
+          {
+            "section": "06_Financial_Quality",
+            "cells": [
+              "G6",
+              "H6",
+              "G9",
+              "H9",
+              "G14",
+              "H14",
+              "G16",
+              "H16",
+              "G17",
+              "H17",
+              "G20",
+              "H20",
+              "G22",
+              "H22"
+            ],
+            "metrics": [
+              "gross_margin",
+              "gross_margin",
+              "operating_margin",
+              "operating_margin",
+              "cash_conversion",
+              "cash_conversion",
+              "fcf",
+              "fcf",
+              "fcf_margin",
+              "fcf_margin",
+              "lease_liabilities",
+              "lease_liabilities",
+              "inventory_days",
+              "inventory_days"
+            ]
+          },
+          {
+            "section": "02_Raw_Financials",
+            "cells": [
+              "G48",
+              "H48",
+              "G49",
+              "H49",
+              "G50",
+              "H50",
+              "G40",
+              "H40"
+            ],
+            "metrics": [
+              "cash_generated",
+              "cash_generated",
+              "interest_received",
+              "interest_received",
+              "cash_tax",
+              "cash_tax",
+              "ocf",
+              "ocf"
+            ]
+          }
+        ]
+      },
+      "method_note": "Use consolidated profit including non-controlling interests. Free cash flow precedes lease principal. Cash taxes and accrued tax expense can differ.",
+      "sources": [
+        "SRC-07 pp. 2, 4-5, 35",
+        "SRC-09 pp. 30, 56-57",
+        "SRC-10 p. 70"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "05",
+      "label": "Stress test",
+      "headline": "How much growth would fill the gap?",
+      "standfirst": "A 30% fall in THE MONSTERS would cost RMB 4.25bn. Everything else would need to grow 18.50% to hold FY2025 sales flat.",
+      "paragraphs": [
+        "Every additional ten points of decline raises the hurdle by 6.17 points.",
+        "Under the base assumptions, sales fall 2.3% while operating profit falls 17.3%. Even a small change in revenue can coincide with a large change in earnings."
+      ],
+      "visual": {
+        "title": "Required growth elsewhere",
+        "alt": "At declines from 10% to 50%, the required growth ranges from 6.17% to 30.84%.",
+        "series": [
+          {
+            "section": "08_Scenarios",
+            "cells": [
+              "A16",
+              "A17",
+              "A18",
+              "A19",
+              "A20",
+              "D16",
+              "D17",
+              "D18",
+              "D19",
+              "D20"
+            ],
+            "metrics": [
+              "decline",
+              "decline",
+              "decline",
+              "decline",
+              "decline",
+              "required_growth",
+              "required_growth",
+              "required_growth",
+              "required_growth",
+              "required_growth"
+            ]
+          },
+          {
+            "section": "08_Scenarios",
+            "cells": [
+              "C8",
+              "D8",
+              "E8",
+              "C10",
+              "D10",
+              "E10",
+              "C11",
+              "D11",
+              "E11"
+            ],
+            "metrics": [
+              "revenue",
+              "revenue",
+              "revenue",
+              "operating_margin",
+              "operating_margin",
+              "operating_margin",
+              "operating_profit",
+              "operating_profit",
+              "operating_profit"
+            ]
+          }
+        ]
+      },
+      "method_note": "Revenue breakeven includes Twinkle Twinkle in the remainder. The three illustrative scenarios model it separately. No probabilities assigned.",
+      "sources": [
+        "SRC-05 pp. 2, 33",
+        "07_Assumptions B5:D8",
+        "08_Scenarios B5:E20"
+      ],
+      "status": "published",
+      "control": {
+        "label": "Assumed decline in THE MONSTERS sales",
+        "options": [
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5
+        ],
+        "default": 0.3,
+        "output_label": "Growth needed elsewhere",
+        "cases": [
+          "Bear",
+          "Base",
+          "Bull"
+        ]
+      }
+    },
+    {
+      "id": "06",
+      "label": "London fieldwork",
+      "headline": "Which characters stay on the shelf?",
+      "standfirst": "Repeat visits to three or four London stores are planned.",
+      "paragraphs": [
+        "We will record visible facings, available products, ticket prices, promotions and ten-minute entry counts in comparable time windows.",
+        "Repeated availability can show how broadly a character is stocked. Estimating sales requires transaction data."
+      ],
+      "visual": {
+        "title": "London store observations",
+        "alt": "Fieldwork pending.",
+        "series": []
+      },
+      "method_note": "Show the pending message until observations have been reviewed. Never render missing counts as zero.",
+      "sources": [
+        "Research_Framework.md Module 06"
+      ],
+      "status": "planned",
+      "observations": [],
+      "empty_state": "Fieldwork pending. No store observations have been collected for this study."
+    }
+  ]
+}
