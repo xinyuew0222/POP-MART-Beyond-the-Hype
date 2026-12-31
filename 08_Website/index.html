@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POP MART — Beyond the Hype | Independent Equity &amp; Consumer Research</title>
+  <meta name="description" content="An interactive financial and IP portfolio study of Pop Mart International Group Limited (HKEX: 9992), examining growth concentration, overseas channel divergence, IP retention, earnings quality, and operating stress tests." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231A1A1A'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23FAF8F5'%3EP%3C/text%3E%3C/svg%3E" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Publication Masthead -->
+  <header class="masthead" id="top">
+    <div class="container">
+      <div class="masthead-bar">
+        <span class="masthead-kicker">Independent Equity &amp; Consumer Research &middot; HKEX: 9992</span>
+        <span class="masthead-meta" id="masthead-as-of">Data as of 27 October 2026 &middot; Reporting Currency: RMB</span>
+      </div>
+
+      <div class="masthead-hero">
+        <div class="masthead-title-block">
+          <p class="eyebrow">Special Research Report</p>
+          <h1 id="report-title">POP MART — Beyond the Hype</h1>
+          <p class="masthead-deck" id="report-deck">
+            Decomposing growth concentration, overseas channel divergence, intellectual-property durability, cash conversion, and operating leverage across FY2021–2026 Q3 filings.
+          </p>
+        </div>
+        <aside class="masthead-brief" aria-label="Study Scope">
+          <dl class="brief-list">
+            <div>
+              <dt>Issuer</dt>
+              <dd>Pop Mart International Group Ltd.</dd>
+            </div>
+            <div>
+              <dt>Filing Horizon</dt>
+              <dd>FY2021–FY2025, H1 2025–H1 2026, Q3 2026 Update</dd>
+            </div>
+            <div>
+              <dt>Primary Sources</dt>
+              <dd>10 HKEX Statutory Filings (SRC-01 to SRC-10)</dd>
+            </div>
+            <div>
+              <dt>Basis</dt>
+              <dd>Audited Annuals, Reviewed Interims &amp; Separate Q3 Ranges</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+
+      <!-- Executive Key Figures Strip (populated dynamically from popmart.json) -->
+      <section class="key-figures" id="executive-strip" aria-label="Headline Financial Indicators"></section>
+    </div>
+  </header>
+
+  <!-- Sticky Chapter Navigation -->
+  <nav class="chapter-nav" id="chapter-nav" aria-label="Report Sections">
+    <div class="container chapter-nav-inner">
+      <a href="#module-01" class="nav-link" data-target="module-01"><span class="nav-num">01</span> Investment debate</a>
+      <a href="#module-02" class="nav-link" data-target="module-02"><span class="nav-num">02</span> Turning point</a>
+      <a href="#module-03" class="nav-link" data-target="module-03"><span class="nav-num">03</span> IP portfolio</a>
+      <a href="#module-04" class="nav-link" data-target="module-04"><span class="nav-num">04</span> Earnings quality</a>
+      <a href="#module-05" class="nav-link" data-target="module-05"><span class="nav-num">05</span> Stress test</a>
+      <a href="#module-06" class="nav-link" data-target="module-06"><span class="nav-num">06</span> London fieldwork</a>
+      <a href="#appendix" class="nav-link" data-target="appendix"><span class="nav-num">&sect;</span> Appendix</a>
+    </div>
+  </nav>
+
+  <main id="main-content" class="container main-flow">
+    <!-- MODULE 01: Investment Debate -->
+    <article class="module-section" id="module-01" data-module="01">
+      <div class="module-grid">
+        <div class="module-copy" id="copy-01"></div>
+        <div class="module-visual">
+          <div class="chart-card">
+            <div class="chart-header">
+              <div>
+                <h3 class="chart-title" id="chart-title-01"></h3>
+                <p class="chart-subtitle">H1 2025 to H1 2026 consolidated revenue bridge (RMB billions &amp; growth contribution)</p>
+              </div>
+              <div class="segmented-control" role="group" aria-label="Module 01 chart view">
+                <button type="button" class="seg-btn active" id="m01-mode-rmb" data-mode="rmb">RMB bn</button>
+                <button type="button" class="seg-btn" id="m01-mode-pp" data-mode="pp">Growth pp</button>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-01" role="img" aria-label="H1 2026 revenue growth waterfall chart"></div>
+            <div class="chart-metrics-row" id="metrics-01"></div>
+            <footer class="chart-footer" id="footer-01"></footer>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- MODULE 02: Turning Point -->
+    <article class="module-section" id="module-02" data-module="02">
+      <div class="module-header-full" id="copy-02"></div>
+      <div class="module-visual-full">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div>
+              <h3 class="chart-title" id="chart-title-02"></h3>
+              <p class="chart-subtitle">Reviewed H1 2026 regional &amp; channel YoY growth shown separately from unaudited Q3 2026 estimated ranges</p>
+            </div>
+            <div class="segmented-control" role="group" aria-label="Module 02 channel filter">
+              <button type="button" class="seg-btn active" id="m02-view-split" data-view="split">H1 &amp; Q3 Side-by-Side</button>
+              <button type="button" class="seg-btn" id="m02-view-stores" data-view="stores">Store Footprint</button>
+            </div>
+          </div>
+
+          <div class="m02-panels" id="m02-panels">
+            <div class="m02-panel">
+              <div class="panel-kicker">Panel A &middot; Reviewed H1 2026 YoY (%)</div>
+              <div class="chart-legend" id="legend-02-h1">
+                <span class="legend-item"><i class="swatch swatch-pine"></i> Offline YoY</span>
+                <span class="legend-item"><i class="swatch swatch-claret"></i> Online YoY</span>
+                <span class="legend-item"><i class="swatch swatch-slate"></i> Regional Total YoY</span>
+              </div>
+              <div class="chart-stage" id="chart-02-h1" role="img" aria-label="H1 2026 regional offline and online growth chart"></div>
+            </div>
+            <div class="m02-panel m02-panel-q3">
+              <div class="panel-kicker">Panel B &middot; Unaudited Q3 2026 Ranges (Separate &middot; No Midpoint)</div>
+              <div class="chart-legend">
+                <span class="legend-item"><i class="swatch swatch-range"></i> Disclosed Low–High Estimate Band</span>
+              </div>
+              <div class="chart-stage" id="chart-02-q3" role="img" aria-label="Unaudited Q3 2026 regional estimated YoY range chart"></div>
+            </div>
+          </div>
+
+          <div class="m02-stores-panel hidden" id="m02-stores-panel">
+            <div class="panel-kicker">Physical Retail Network Expansion (FY2024 – H1 2026)</div>
+            <div class="chart-stage" id="chart-02-stores" role="img" aria-label="Store count expansion by region"></div>
+          </div>
+
+          <div class="store-callout-strip" id="store-strip-02"></div>
+          <footer class="chart-footer" id="footer-02"></footer>
+        </div>
+      </div>
+    </article>
+
+    <!-- MODULE 03: IP Portfolio -->
+    <article class="module-section" id="module-03" data-module="03">
+      <div class="module-header-full" id="copy-03"></div>
+      <div class="module-visual-full">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div>
+              <h3 class="chart-title" id="chart-title-03"></h3>
+              <p class="chart-subtitle">Disclosed IP concentration, H1 rank shifts, and separate FY2021–FY2025 annual lifecycle trajectories</p>
+            </div>
+            <div class="segmented-control" role="group" aria-label="Module 03 view selector">
+              <button type="button" class="seg-btn active" id="m03-tab-h1" data-tab="h1">H1 2025 vs H1 2026</button>
+              <button type="button" class="seg-btn" id="m03-tab-fy" data-tab="fy">FY2021–FY2025 Lifecycle</button>
+            </div>
+          </div>
+
+          <!-- Concentration & Exclusion Strip -->
+          <div class="chart-metrics-row" id="metrics-03"></div>
+
+          <!-- H1 Comparison View -->
+          <div id="m03-panel-h1">
+            <div class="chart-stage" id="chart-03-h1" role="img" aria-label="H1 2025 vs H1 2026 IP share and rank shift chart"></div>
+          </div>
+
+          <!-- FY Lifecycle View -->
+          <div id="m03-panel-fy" class="hidden">
+            <div class="lifecycle-toolbar">
+              <div class="ip-selector-wrap">
+                <label for="m03-ip-select" class="control-label">Highlight IP:</label>
+                <select id="m03-ip-select" class="editorial-select"></select>
+              </div>
+              <div class="threshold-wrap">
+                <span class="control-label">Hit Threshold Sensitivity:</span>
+                <div class="segmented-control compact" role="group" aria-label="Hit threshold sensitivity">
+                  <button type="button" class="seg-btn" id="m03-hit-08" data-hit="hit_08">8%</button>
+                  <button type="button" class="seg-btn active" id="m03-hit-10" data-hit="hit">10% (Base)</button>
+                  <button type="button" class="seg-btn" id="m03-hit-12" data-hit="hit_12">12%</button>
+                </div>
+              </div>
+            </div>
+            <div class="chart-stage" id="chart-03-fy" role="img" aria-label="FY2021 to FY2025 IP share trajectories"></div>
+            <div class="table-scroll" id="table-03-fy"></div>
+          </div>
+
+          <footer class="chart-footer" id="footer-03"></footer>
+        </div>
+      </div>
+    </article>
+
+    <!-- MODULE 04: Earnings Quality -->
+    <article class="module-section" id="module-04" data-module="04">
+      <div class="module-header-full" id="copy-04"></div>
+      <div class="module-visual-full">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div>
+              <h3 class="chart-title" id="chart-title-04"></h3>
+              <p class="chart-subtitle">Cash flow reconciliation (H1 2025 vs H1 2026) and multi-period profitability, inventory &amp; lease indicators</p>
+            </div>
+            <div class="segmented-control" role="group" aria-label="Module 04 chart view">
+              <button type="button" class="seg-btn active" id="m04-tab-bridge" data-tab="bridge">H1 Cash Bridge</button>
+              <button type="button" class="seg-btn" id="m04-tab-margins" data-tab="margins">Margins &amp; Conversion</button>
+              <button type="button" class="seg-btn" id="m04-tab-working" data-tab="working">Inventory &amp; Leases</button>
+            </div>
+          </div>
+
+          <div class="chart-metrics-row" id="metrics-04"></div>
+
+          <div id="m04-panel-bridge">
+            <div class="chart-stage" id="chart-04-bridge" role="img" aria-label="Operating cash flow to free cash flow comparison H1 2025 vs H1 2026"></div>
+          </div>
+          <div id="m04-panel-margins" class="hidden">
+            <div class="chart-stage" id="chart-04-margins" role="img" aria-label="Multi-period margins and cash conversion trend"></div>
+          </div>
+          <div id="m04-panel-working" class="hidden">
+            <div class="chart-stage" id="chart-04-working" role="img" aria-label="Inventory days and lease liabilities multi-period trend"></div>
+          </div>
+
+          <footer class="chart-footer" id="footer-04"></footer>
+        </div>
+      </div>
+    </article>
+
+    <!-- MODULE 05: Stress Test & Break-Even Simulator -->
+    <article class="module-section" id="module-05" data-module="05">
+      <div class="module-header-full" id="copy-05"></div>
+      <div class="module-visual-full">
+        <div class="chart-card simulator-card">
+          <div class="chart-header">
+            <div>
+              <h3 class="chart-title" id="chart-title-05"></h3>
+              <p class="chart-subtitle">Interactive FY2025 revenue breakeven calculator and illustrative FY2026 operating leverage scenarios</p>
+            </div>
+            <div class="segmented-control" role="group" aria-label="Stress test simulator mode">
+              <button type="button" class="seg-btn active" id="m05-tab-breakeven" data-tab="breakeven">Breakeven Hurdle</button>
+              <button type="button" class="seg-btn" id="m05-tab-scenarios" data-tab="scenarios">FY2026 Scenarios</button>
+            </div>
+          </div>
+
+          <!-- Part A: Breakeven Simulator -->
+          <div id="m05-panel-breakeven" class="sim-grid">
+            <div class="sim-controls-col">
+              <div class="control-block">
+                <div class="control-label-row">
+                  <label for="sim-decline-slider" id="sim-decline-label" class="control-label-lg">Assumed decline in THE MONSTERS sales</label>
+                  <span class="control-value-badge" id="sim-decline-display">&minus;30%</span>
+                </div>
+                <input
+                  type="range"
+                  id="sim-decline-slider"
+                  class="editorial-slider"
+                  min="5"
+                  max="60"
+                  step="1"
+                  value="30"
+                  aria-label="Assumed percentage decline in THE MONSTERS sales"
+                />
+                <div class="preset-pills" id="sim-presets" role="group" aria-label="Preset decline benchmarks">
+                  <button type="button" class="preset-btn" data-decline="10">&minus;10%</button>
+                  <button type="button" class="preset-btn" data-decline="20">&minus;20%</button>
+                  <button type="button" class="preset-btn active" data-decline="30">&minus;30%</button>
+                  <button type="button" class="preset-btn" data-decline="40">&minus;40%</button>
+                  <button type="button" class="preset-btn" data-decline="50">&minus;50%</button>
+                </div>
+              </div>
+
+              <div class="sim-readout-grid">
+                <div class="sim-kpi primary-kpi">
+                  <span class="sim-kpi-label" id="sim-output-label">Growth needed elsewhere</span>
+                  <span class="sim-kpi-val" id="sim-required-growth">+18.50%</span>
+                  <span class="sim-kpi-note">To hold FY2025 group sales flat (RMB 37.12bn)</span>
+                </div>
+                <div class="sim-kpi">
+                  <span class="sim-kpi-label">THE MONSTERS revenue loss</span>
+                  <span class="sim-kpi-val neg" id="sim-rev-loss">&minus;RMB 4.25bn</span>
+                  <span class="sim-kpi-note">From FY2025 base of RMB 14.16bn</span>
+                </div>
+                <div class="sim-kpi">
+                  <span class="sim-kpi-label">Implied THE MONSTERS share</span>
+                  <span class="sim-kpi-val" id="sim-new-share">26.70%</span>
+                  <span class="sim-kpi-note">Down from 38.15% in FY2025</span>
+                </div>
+                <div class="sim-kpi">
+                  <span class="sim-kpi-label">Remainder base (incl. Twinkle)</span>
+                  <span class="sim-kpi-val" id="sim-other-base">RMB 22.96bn</span>
+                  <span class="sim-kpi-note">Must reach <strong id="sim-other-target">RMB 27.21bn</strong></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sim-chart-col">
+              <div class="panel-kicker">Required Growth Elsewhere vs. THE MONSTERS Decline (FY2025 Baseline)</div>
+              <div class="chart-stage" id="chart-05-breakeven" role="img" aria-label="Breakeven required growth curve"></div>
+            </div>
+          </div>
+
+          <!-- Part B: FY2026 Illustrative Scenarios + Custom Sandbox -->
+          <div id="m05-panel-scenarios" class="hidden">
+            <div class="scenario-selector-bar" role="group" aria-label="Illustrative scenario presets">
+              <button type="button" class="case-btn" id="case-btn-bear" data-case="bear">
+                <span class="case-name">Bear Case</span>
+                <span class="case-meta">Rev &minus;21.5% &middot; OP &minus;42.2%</span>
+              </button>
+              <button type="button" class="case-btn active" id="case-btn-base" data-case="base">
+                <span class="case-name">Base Case</span>
+                <span class="case-meta">Rev &minus;2.3% &middot; OP &minus;17.3%</span>
+              </button>
+              <button type="button" class="case-btn" id="case-btn-bull" data-case="bull">
+                <span class="case-name">Bull Case</span>
+                <span class="case-meta">Rev +16.6% &middot; OP +11.4%</span>
+              </button>
+              <button type="button" class="case-btn" id="case-btn-custom" data-case="custom">
+                <span class="case-name">Custom Stress</span>
+                <span class="case-meta">Adjust drivers below</span>
+              </button>
+            </div>
+
+            <div class="sim-grid scenario-layout">
+              <div class="sim-controls-col">
+                <div class="driver-sliders">
+                  <div class="driver-row">
+                    <div class="control-label-row">
+                      <label for="drv-monsters" class="control-label">THE MONSTERS YoY</label>
+                      <span class="driver-val" id="drv-monsters-val">&minus;25%</span>
+                    </div>
+                    <input type="range" id="drv-monsters" class="editorial-slider" min="-60" max="20" step="1" value="-25" />
+                  </div>
+                  <div class="driver-row">
+                    <div class="control-label-row">
+                      <label for="drv-twinkle" class="control-label">Twinkle Twinkle YoY</label>
+                      <span class="driver-val" id="drv-twinkle-val">+80%</span>
+                    </div>
+                    <input type="range" id="drv-twinkle" class="editorial-slider" min="-20" max="200" step="5" value="80" />
+                  </div>
+                  <div class="driver-row">
+                    <div class="control-label-row">
+                      <label for="drv-rest" class="control-label">All Other Portfolio YoY</label>
+                      <span class="driver-val" id="drv-rest-val">+5%</span>
+                    </div>
+                    <input type="range" id="drv-rest" class="editorial-slider" min="-30" max="40" step="1" value="5" />
+                  </div>
+                  <div class="driver-row">
+                    <div class="control-label-row">
+                      <label for="drv-margin" class="control-label">Operating Margin Change vs. FY2025</label>
+                      <span class="driver-val" id="drv-margin-val">&minus;7.0 pp</span>
+                    </div>
+                    <input type="range" id="drv-margin" class="editorial-slider" min="-20" max="5" step="0.5" value="-7" />
+                  </div>
+                </div>
+
+                <div class="sim-readout-grid compact-grid" id="scenario-kpis"></div>
+              </div>
+
+              <div class="sim-chart-col">
+                <div class="panel-kicker">FY2025 Actual vs. Illustrative FY2026 Outcomes (RMB Billions)</div>
+                <div class="chart-stage" id="chart-05-scenarios" role="img" aria-label="FY2026 scenario comparison chart"></div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="chart-footer" id="footer-05"></footer>
+        </div>
+      </div>
+    </article>
+
+    <!-- MODULE 06: London Fieldwork (Planned / Pending) -->
+    <article class="module-section module-planned" id="module-06" data-module="06">
+      <div class="module-header-full" id="copy-06"></div>
+      <div class="module-visual-full">
+        <div class="chart-card fieldwork-card">
+            <div class="chart-header">
+              <div>
+                <h3 class="chart-title" id="chart-title-06"></h3>
+                <p class="chart-subtitle">Structured observation protocol for repeat London store visits</p>
+              </div>
+              <span class="status-tag status-planned">Planned &middot; Pending</span>
+            </div>
+
+            <div class="empty-state-banner" id="fieldwork-empty-state"></div>
+
+            <div class="protocol-section">
+              <div class="panel-kicker">Standardised Field Record Template (Unpopulated)</div>
+              <div class="table-scroll">
+                <table class="editorial-table fieldwork-table">
+                  <thead>
+                    <tr>
+                      <th>Store &amp; Time Window</th>
+                      <th>Character / IP</th>
+                      <th>Visible Facings</th>
+                      <th>Available SKUs</th>
+                      <th>Ticket Price (GBP)</th>
+                      <th>Promotions</th>
+                      <th>10-Min Entry Count</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>London Store A &middot; Visit 1</td>
+                      <td><em>Pending</em></td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                    </tr>
+                    <tr>
+                      <td>London Store B &middot; Visit 1</td>
+                      <td><em>Pending</em></td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                    </tr>
+                    <tr>
+                      <td>London Store C &middot; Visit 1</td>
+                      <td><em>Pending</em></td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                    </tr>
+                    <tr>
+                      <td>London Store D &middot; Visit 1</td>
+                      <td><em>Pending</em></td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                      <td class="muted-dash">&mdash;</td>
+                      <td class="num muted-dash">&mdash;</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="protocol-note">
+                Cells marked &ldquo;&mdash;&rdquo; denote uncollected observations and must never be interpreted as zero. Scope covers three to four London retail locations across comparable time windows.
+              </p>
+            </div>
+
+            <footer class="chart-footer" id="footer-06"></footer>
+          </div>
+        </div>
+    </article>
+
+    <!-- APPENDIX: Sources, Page Citations & Methodology -->
+    <section class="appendix-section" id="appendix" aria-label="Sources and Methodology Appendix">
+      <div class="appendix-header">
+        <p class="eyebrow">Appendix &middot; Verification &amp; Standards</p>
+        <h2>Sources, Page Citations &amp; Methodology</h2>
+        <p class="appendix-intro">
+          Every figure in this report is bound directly to statutory HKEX filings and processed research tables. Expand the sections below to inspect document provenance, page citations, and analytical definitions.
+        </p>
+      </div>
+
+      <div class="accordion-stack">
+        <details class="editorial-details" open>
+          <summary>
+            <span class="summary-title">1. Statutory Source Register (SRC-01 to SRC-10)</span>
+            <span class="summary-meta">10 HKEX Filings &middot; Verified SHA-256</span>
+          </summary>
+          <div class="details-body">
+            <div class="table-scroll" id="appendix-sources-table"></div>
+          </div>
+        </details>
+
+        <details class="editorial-details">
+          <summary>
+            <span class="summary-title">2. Module-by-Module Page Citations &amp; Methodological Notes</span>
+            <span class="summary-meta">Modules 01–06</span>
+          </summary>
+          <div class="details-body" id="appendix-methodology"></div>
+        </details>
+
+        <details class="editorial-details">
+          <summary>
+            <span class="summary-title">3. Accounting Basis, Units &amp; Data Integrity</span>
+            <span class="summary-meta">Schema v1 &middot; Snapshot Verification</span>
+          </summary>
+          <div class="details-body" id="appendix-integrity"></div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">POP MART — Beyond the Hype</p>
+        <p class="footer-disclaimer">
+          Independent financial and consumer research for informational and analytical discussion only. Illustrative stress-test scenarios carry no assigned probabilities and do not constitute investment advice.
+        </p>
+      </div>
+      <div class="footer-meta">
+        <span id="footer-as-of">As of 27 October 2026</span>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Interactive Tooltip -->
+  <div id="chart-tooltip" class="chart-tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <script src="./data-bundle.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
